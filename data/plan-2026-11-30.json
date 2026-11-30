@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-30",
+  "day": "Monday",
+  "status": "open",
+  "headline": "No value bets today; Betfred sign-up offer is the low-risk move; 10 extra-place races on watch",
+  "summary": "1) If you've never had a Betfred account, the Betfred sign-up offer (bet £10, get £30 sports + £20 bet builder free bets, re-checked on betfred.com at 07:35) is worth about £19 locked in by matched betting (example prices). 2) 10 races today pay an extra place (Plumpton, Ayr, Kempton, Wolverhampton). They're on the watch list, not picks. 3) No value bets: across 9 football matches, no named UK book beats the de-vigged Betfair price by 3%+. Practice wallet: 0 paper bets, £100.00.",
+  "updated_london": "2026-11-30 07:40",
+  "matched_betting": [
+    {
+      "offer": "Bet £10, get £30 Sports Free Bets + £20 Bet Builder Free Bets (new customers only)",
+      "book": "Betfred (UK licensed, not part of Flutter/Entain/Evoke)",
+      "steps": [
+        "Only do this if you have NEVER had a Betfred account.",
+        "You need a Betfair Exchange account with about £95 in it (about £29 for the qualifying lay + about £63 for the free-bet lay). You place both bets yourself; I never place anything.",
+        "Join Betfred and deposit £10 with a debit card (the page says debit card and that payment exclusions apply).",
+        "QUALIFYING BET: back £10 at evens (2.0)+ at Betfred. Example: Lecce v Atalanta DRAW @ 3.75 (Betfred, football-data file). LAY the draw on Betfair: £9.19 at 4.1 (liability £28.49). Either way you lose about £0.99. The 4.1 lay is an example; use the live lay price.",
+        "The bet must settle within 7 days. Free bets arrive within 24 hours of settlement and expire after 7 days.",
+        "FREE BET (£30 sports): back at about 3.5-5 with the free bet (stake not returned) and lay on Betfair. Example: 3.75 / lay £20.22 at 4.1 (liability £62.68) keeps about £19.82 whatever happens.",
+        "The £20 Bet Builder (page also says 'Accas') free bets can't be laid cleanly. Treat them as fun-pot bets, not locked profit.",
+        "Calculator: python3 matched_bet_calc.py --mode snr --stake 30 --back X --lay Y --commission 0.05. Re-check both prices just before you place."
+      ],
+      "est_profit": 18.83,
+      "source": "betfred.com homepage offer text, read in browser 07:35 (full T&Cs page not opened; payment exclusions not listed there)",
+      "fetched_london": "07:35"
+    }
+  ],
+  "extra_place": [
+    {
+      "time": "12:45",
+      "race": "Plumpton hcap (7 runners)",
+      "book": "Bet365, Betfred, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5",
+      "standard": "2 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "13:30",
+      "race": "Ayr hcap (15 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "14:12",
+      "race": "Kempton AW hcap (14 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "14:30",
+      "race": "Ayr hcap (15 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "14:50",
+      "race": "Plumpton hcap (7 runners)",
+      "book": "Bet365, Ladbrokes, Coral, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5",
+      "standard": "2 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "17:45",
+      "race": "Kempton AW hcap (12 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "18:15",
+      "race": "Kempton AW hcap (12 runners)",
+      "book": "Bet365, William Hill, Unibet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "19:30",
+      "race": "Wolverhampton AW hcap (13 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "20:00",
+      "race": "Wolverhampton AW hcap (12 runners)",
+      "book": "Bet365, Unibet, Virgin Bet, BoyleSports, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    },
+    {
+      "time": "20:30",
+      "race": "Wolverhampton AW hcap (13 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Extra place at a smaller fraction, so not automatically better. Only back E/W if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off. No pick: no liquid exchange prices this early.",
+      "source": "kickthebookies.com extra-places tracker (terms checked 07:28)",
+      "fetched_london": "07:30"
+    }
+  ],
+  "value_picks": [],
+  "checks": [
+    {
+      "area": "Football: 9 matches today (Serie A/B, Süper Lig, LaLiga 1/2, Primeira Liga)",
+      "events": [
+        "Lecce v Atalanta 17:30: fair Atalanta 1.91, best named book 1.85 (bet365/Betway), EV -3.1%",
+        "Besiktas v Galatasaray 18:00: fair Draw 3.90, bet365 4.00, EV +2.6% (below 3% bar)",
+        "Casa Pia v Braga 20:15: fair Draw 4.27, best named book below fair",
+        "Oviedo v Celta B 19:30: Betfair overround 9.1%, too thin to trust, no value call",
+        "Goztepe v Trabzonspor, Catanzaro v Avellino, Cagliari v Milan, Espanyol v Getafe, Benfica v Famalicao: all named-book prices below fair"
+      ],
+      "result": "No value. 0 spots at 3%+ vs de-vigged Betfair (model estimates).",
+      "source": "football-data.co.uk fixtures file via odds_fetcher.py (prices as at its last refresh, not live)",
+      "fetched_london": "07:29"
+    },
+    {
+      "area": "UK/IRE racing",
+      "events": [
+        "Meetings with extra places: Plumpton, Ayr, Kempton AW, Wolverhampton AW"
+      ],
+      "result": "No value calls: no liquid Betfair Exchange win market available to the desk this early (no Betfair API key).",
+      "source": "kickthebookies.com",
+      "fetched_london": "07:30"
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Bookies change extra-place terms during the day, so confirm E/W terms on the bookie's own race page before betting.",
+    "Football prices come from the football-data.co.uk fixtures file, not a live feed.",
+    "Practice wallet: 0 paper bets today, £100.00."
+  ]
+}

@@ -1,6 +1,13 @@
 {
-  "latest": "2026-11-23",
+  "latest": "2026-11-30",
   "days": [
+    {
+      "date": "2026-11-30",
+      "status": "open",
+      "headline": "No value bets; Betfred offer + 10 extra-place races on watch",
+      "bets": 0,
+      "pnl": 0
+    },
     {
       "date": "2026-11-23",
       "status": "settled",
