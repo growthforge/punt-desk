@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 100.0,
   "note": "Practice (paper) money only. Not real bets.",
-  "updated_london": "2026-11-30 07:40",
+  "updated_london": "2026-12-01 22:40",
   "bets": [],
   "days": [
     {
@@ -15,6 +15,12 @@
     },
     {
       "date": "2026-11-30",
+      "bets": 0,
+      "pnl": 0.0,
+      "balance": 100.0
+    },
+    {
+      "date": "2026-12-01",
       "bets": 0,
       "pnl": 0.0,
       "balance": 100.0
