@@ -3,15 +3,15 @@
   "days": [
     {
       "date": "2026-12-02",
-      "status": "open",
-      "headline": "No value bets today; 9 extra-place races on watch",
+      "status": "settled",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-01",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
@@ -25,7 +25,7 @@
     {
       "date": "2026-11-23",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
