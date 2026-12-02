@@ -1,6 +1,13 @@
 {
-  "latest": "2026-12-01",
+  "latest": "2026-12-02",
   "days": [
+    {
+      "date": "2026-12-02",
+      "status": "open",
+      "headline": "No value bets today; 9 extra-place races on watch",
+      "bets": 0,
+      "pnl": 0
+    },
     {
       "date": "2026-12-01",
       "status": "settled",
