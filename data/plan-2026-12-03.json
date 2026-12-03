@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
   "day": "Thursday",
-  "status": "open",
+  "status": "settled",
   "headline": "No value bets today; 6 extra-place races on watch",
-  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 1 football event / 2 markets for today and 0 beat the 3%/5% bar. 6 races pay an extra place (Thurles, Market Rasen, Leicester, Southwell (AW)): watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: £100.00.",
+  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 1 football event / 2 markets for today and 0 beat the 3%/5% bar. 6 races pay an extra place (Thurles, Market Rasen, Leicester, Southwell (AW)): watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: \u00a3100.00.",
   "updated_london": "2026-12-03 07:36",
   "matched_betting": [],
   "extra_place": [
@@ -101,6 +101,6 @@
   "notes": [
     "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
     "Bookies change extra-place terms during the day, so confirm E/W terms on the bookie's own race page before betting.",
-    "Practice wallet: 0 paper bets today, £100.00."
+    "Practice wallet: 0 paper bets today, \u00a3100.00."
   ]
 }
