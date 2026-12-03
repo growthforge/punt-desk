@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-03",
+  "day": "Thursday",
+  "status": "open",
+  "headline": "No value bets today; 6 extra-place races on watch",
+  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 1 football event / 2 markets for today and 0 beat the 3%/5% bar. 6 races pay an extra place (Thurles, Market Rasen, Leicester, Southwell (AW)): watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: £100.00.",
+  "updated_london": "2026-12-03 07:36",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "12:05",
+      "race": "Thurles (19 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, BetMGM, 10Bet",
+      "places": "5 places at 1/5",
+      "standard": "4 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:34"
+    },
+    {
+      "time": "12:58",
+      "race": "Market Rasen (12 runners)",
+      "book": "Bet365, William Hill, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:34"
+    },
+    {
+      "time": "14:25",
+      "race": "Thurles (18 runners)",
+      "book": "10Bet",
+      "places": "5 places at 1/5",
+      "standard": "4 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:34"
+    },
+    {
+      "time": "14:34",
+      "race": "Leicester (7 runners)",
+      "book": "Bet365",
+      "places": "3 places at 1/5",
+      "standard": "2 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:34"
+    },
+    {
+      "time": "15:33",
+      "race": "Thurles (19 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, BetMGM, 10Bet",
+      "places": "5 places at 1/5",
+      "standard": "4 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:34"
+    },
+    {
+      "time": "20:00",
+      "race": "Southwell (AW) (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:34"
+    }
+  ],
+  "value_picks": [],
+  "checks": [
+    {
+      "area": "Football: 1 event today (2 markets: 1X2, O/U 2.5)",
+      "events": [
+        "Midweek Thursday: only 1 event listed across EPL, Championship, L1, L2, La Liga, Bundesliga, Serie A, Ligue 1, UCL/UEL"
+      ],
+      "result": "No value. 0 spots at the EV bar vs de-vigged Betfair (model estimates).",
+      "source": "The Odds API via daily_card.py",
+      "fetched_london": "07:33"
+    },
+    {
+      "area": "UK/IRE racing",
+      "events": [
+        "Meetings with extra places: Thurles, Market Rasen, Leicester, Southwell (AW)"
+      ],
+      "result": "No value calls: no liquid Betfair Exchange win market available to the desk (no Betfair API key).",
+      "source": "kickthebookies.com",
+      "fetched_london": "07:34"
+    },
+    {
+      "area": "Offers",
+      "events": [
+        "Bookie promo pages block automated reads; no offer verified on the bookie's own site today."
+      ],
+      "result": "None listed.",
+      "source": "-",
+      "fetched_london": "07:36"
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Bookies change extra-place terms during the day, so confirm E/W terms on the bookie's own race page before betting.",
+    "Practice wallet: 0 paper bets today, £100.00."
+  ]
+}
