@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-04",
+  "day": "Friday",
+  "status": "open",
+  "headline": "No value bets today; 9 extra-place races on watch",
+  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 5 football events / 8 markets for today and 0 beat the 3%/5% bar. 9 races pay an extra place (Uttoxeter, Newcastle AW, Dundalk AW): watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: £100.00.",
+  "updated_london": "2026-12-04 07:35",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "14:03",
+      "race": "Uttoxeter (13 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "15:15",
+      "race": "Newcastle (AW) (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "17:15",
+      "race": "Newcastle (AW) (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "17:45",
+      "race": "Newcastle (AW) (13 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "18:15",
+      "race": "Newcastle (AW) (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "18:30",
+      "race": "Dundalk (AW) (17 runners)",
+      "book": "10Bet",
+      "places": "5 places at 1/5",
+      "standard": "4 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "18:45",
+      "race": "Newcastle (AW) (13 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "19:00",
+      "race": "Dundalk (AW) (17 runners)",
+      "book": "10Bet",
+      "places": "5 places at 1/5",
+      "standard": "4 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "20:00",
+      "race": "Dundalk (AW) (17 runners)",
+      "book": "10Bet",
+      "places": "5 places at 1/5",
+      "standard": "4 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    }
+  ],
+  "value_picks": [],
+  "checks": [
+    {
+      "area": "Football: 5 events today (8 markets: 1X2, O/U 2.5)",
+      "events": [
+        "EPL, Championship, L1, L2, La Liga, Bundesliga, Serie A, Ligue 1, UCL/UEL scanned"
+      ],
+      "result": "No value. 0 spots at the EV bar vs de-vigged Betfair (model estimates).",
+      "source": "The Odds API via daily_card.py",
+      "fetched_london": "07:30"
+    },
+    {
+      "area": "UK/IRE racing",
+      "events": [
+        "Extra-place meetings: Uttoxeter, Newcastle (AW), Dundalk (AW)"
+      ],
+      "result": "No value calls: no liquid Betfair Exchange win market available to the desk.",
+      "source": "kickthebookies.com",
+      "fetched_london": "07:31"
+    },
+    {
+      "area": "Offers",
+      "events": [
+        "Bookie promo pages block automated reads; no offer verified on the bookie's own site today."
+      ],
+      "result": "None listed.",
+      "source": "-",
+      "fetched_london": "07:35"
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Bookies change extra-place terms during the day, so confirm E/W terms on the bookie's own race page before betting.",
+    "Practice wallet: 0 paper bets today, £100.00."
+  ]
+}
