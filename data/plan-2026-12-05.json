@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-05",
+  "day": "Saturday",
+  "status": "open",
+  "headline": "No value bets today; 11 extra-place races on watch",
+  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 38 football events / 59 markets (1X2, O/U 2.5) for today and 0 beat the 3%/5% bar. 11 races pay an extra place or better fraction: watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: £100.00.",
+  "updated_london": "2026-12-05 07:35",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "12:35",
+      "race": "Sandown Betfair Supports Racing With Pride Mares' Handicap H (12 runners)",
+      "book": "Bet365, William Hill, Betfred, Virgin Bet, BoyleSports, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "12:50",
+      "race": "Wetherby Happy 18th Birthday Alex Cliffe Handicap Steeple Ch (7 runners)",
+      "book": "Bet365, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5",
+      "standard": "2 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "12:55",
+      "race": "Aintree William Hill Half A Mill Becher Handicap Steeple Cha (11 runners)",
+      "book": "Bet365, William Hill, Midnite",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/5",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "1:10",
+      "race": "Sandown Pertemps Network Handicap Hurdle Race (Pertemps Hurd (10 runners)",
+      "book": "William Hill",
+      "places": "",
+      "standard": "3 places at 1/5",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "1:55",
+      "race": "Navan Bective Stud, Tea Rooms & Apartments Handicap Hurdle ( (20 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "5 places at 1/5",
+      "standard": "4 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "2:30",
+      "race": "Navan Tote 20k Placepot Foxrock Handicap Steeplechase (Liste (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "2:35",
+      "race": "Wetherby Book Boyle Sports Christmas Meeting Online Handicap (6 runners)",
+      "book": "Bet365, Ladbrokes, Coral, Virgin Bet",
+      "places": "",
+      "standard": "2 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "2:40",
+      "race": "Aintree William Hill Grand Sefton Handicap Steeple Chase (GB (13 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "3:00",
+      "race": "Sandown Betfair Backs Opinions Handicap Hurdle Race (GBB Rac (11 runners)",
+      "book": "",
+      "places": "",
+      "standard": "3 places at 1/5",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "3:33",
+      "race": "Sandown Betfair Exchange London National Handicap Steeple Ch (9 runners)",
+      "book": "",
+      "places": "",
+      "standard": "3 places at 1/5",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "4:20",
+      "race": "Newcastle (AW) All-Weather Championship Is Back Nursery Hand (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5",
+      "standard": "3 places at 1/4",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    }
+  ],
+  "value_picks": [],
+  "checks": [
+    {
+      "area": "Football: 38 events today (59 markets: 1X2, O/U 2.5)",
+      "events": [
+        "EPL, Championship, L1, L2, La Liga, Bundesliga, Serie A, Ligue 1, UCL/UEL scanned"
+      ],
+      "result": "No value. 0 spots at the EV bar vs de-vigged Betfair (model estimates).",
+      "source": "The Odds API via daily_card.py",
+      "fetched_london": "07:29"
+    },
+    {
+      "area": "UK/IRE racing",
+      "events": [
+        "Extra-place watch list"
+      ],
+      "result": "No value calls: no liquid Betfair Exchange win market available to the desk.",
+      "source": "kickthebookies.com",
+      "fetched_london": "07:31"
+    },
+    {
+      "area": "Offers",
+      "events": [
+        "Bookie promo pages block automated reads; no offer verified on the bookie's own site today."
+      ],
+      "result": "None listed.",
+      "source": "-",
+      "fetched_london": "07:35"
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Bookies change extra-place terms during the day, so confirm E/W terms on the bookie's own race page before betting.",
+    "Practice wallet: 0 paper bets today, £100.00."
+  ]
+}

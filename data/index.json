@@ -1,6 +1,13 @@
 {
-  "latest": "2026-12-04",
+  "latest": "2026-12-05",
   "days": [
+    {
+      "date": "2026-12-05",
+      "status": "open",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "bets": 0,
+      "pnl": 0
+    },
     {
       "date": "2026-12-04",
       "status": "settled",
