@@ -1,9 +1,9 @@
 {
   "date": "2026-12-06",
   "day": "Sunday",
-  "status": "open",
+  "status": "settled",
   "headline": "No value bets today; 6 extra-place races on watch",
-  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 17 football events / 30 markets (1X2, O/U 2.5) for today and 0 beat the 3%/5% bar. 6 races pay an extra place or better fraction: watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: £100.00.",
+  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 17 football events / 30 markets (1X2, O/U 2.5) for today and 0 beat the 3%/5% bar. 6 races pay an extra place or better fraction: watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: \u00a3100.00.",
   "updated_london": "2026-12-06 07:36",
   "matched_betting": [],
   "extra_place": [

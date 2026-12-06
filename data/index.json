@@ -3,43 +3,43 @@
   "days": [
     {
       "date": "2026-12-06",
-      "status": "open",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "status": "settled",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-05",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-04",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-03",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-02",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-01",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
@@ -53,7 +53,7 @@
     {
       "date": "2026-11-23",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
+      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
       "bets": 0,
       "pnl": 0
     },
