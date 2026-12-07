@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-07",
+  "day": "Monday",
+  "status": "open",
+  "headline": "No value bets today; 13 extra-place races on watch",
+  "summary": "No value bets: The Odds API (UK books vs de-vigged Betfair, model estimates) found 3 football events / 6 markets (1X2, O/U 2.5) for today and 0 beat the 3%/5% bar. 13 races pay an extra place or better fraction: watch list, not picks. No matched-betting offer verified on a bookie's own site today. Practice wallet: \u00a3100.00.",
+  "updated_london": "2026-12-07 07:40",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "11:37",
+      "race": "Lingfield (AW) Midnite It's Actually Pretty Good Handicap Stakes (GBBPlus Race)",
+      "book": "Bet365",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "1:07",
+      "race": "Lingfield (AW) AWC Season 14 Nursery Handicap Stakes",
+      "book": "Bet365, Ladbrokes, Coral, Betfred, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "1:15",
+      "race": "Musselburgh BetGoodwin Best Odds Guaranteed Novices' Limited Handicap Hurdle Race",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "1:37",
+      "race": "Lingfield (AW) All-Weather Championships Season XIV Winter Oaks Trial Fillies' Handicap Stakes (GBBPlus Race)",
+      "book": "Bet365, Virgin Bet",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "2:15",
+      "race": "Musselburgh BetGoodwin Money Back Nose Losers Handicap Hurdle Race",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "2:25",
+      "race": "Ffos Las 3As Leisure Novices' Limited Handicap Hurdle Race",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "2:37",
+      "race": "Lingfield (AW) Make The Move To Midnite Handicap Stakes",
+      "book": "Bet365, William Hill, Unibet, Virgin Bet, Midnite, BetMGM",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "2:45",
+      "race": "Musselburgh BetGoodwin The Traditional British Bookmaker Handicap Steeple Chase",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "2:55",
+      "race": "Ffos Las Barry Murphy Racing Handicap Steeple Chase (GBB Race)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "3:15",
+      "race": "Musselburgh Bet Clever BetGoodwin Handicap Hurdle Race",
+      "book": "Bet365, William Hill, Unibet, Virgin Bet, Midnite, Spreadex, Sporting Index, BetMGM",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "5:00",
+      "race": "Wolverhampton (AW) AWC \u00a31M Bonus Nursery Handicap Stakes",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "6:30",
+      "race": "Wolverhampton (AW) Season 14 Finals Day - Newcastle 26th March 2027 Handicap Stakes",
+      "book": "Bet365, Unibet, Virgin Bet, Midnite, Spreadex, Sporting Index, BetMGM",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    },
+    {
+      "time": "8:00",
+      "race": "Wolverhampton (AW) AWC Season 14 Handicap Stakes",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:33"
+    }
+  ],
+  "value_picks": [],
+  "checks": [
+    {
+      "area": "Football: 3 events today (6 markets: 1X2, O/U 2.5)",
+      "events": [
+        "EPL, Championship, L1, L2, La Liga, Bundesliga, Serie A, Ligue 1, UCL/UEL scanned"
+      ],
+      "result": "No value. 0 spots at the EV bar."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Bookies change extra-place terms during the day, so confirm E/W terms on the bookie's own race page."
+  ]
+}
