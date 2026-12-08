@@ -21,7 +21,7 @@ function tierTable(ts, title) {
   const row = (k, s) => `<tr><td><span class="pill tier-${k}">${tierName(k)}</span></td><td>${s.bets}</td><td>${s.won}-${s.lost}${s.open ? ` <span class="muted">(${s.open} open)</span>` : ''}</td>
     <td>${gbp(s.staked)}</td><td class="${sign(s.pnl)}">${gbp(s.pnl)}</td><td>${s.avg_clv_pct == null ? '—' : (s.avg_clv_pct > 0 ? '+' : '') + s.avg_clv_pct.toFixed(2) + '%'}</td></tr>`;
   return `<h3>${esc(title)}</h3><div class="card"><table><tr><th>Tier</th><th>Bets</th><th>W-L</th><th>Staked</th><th>P&amp;L</th><th>Avg CLV</th></tr>${row('core', ts.core)}${row('learning', ts.learning)}</table>
-  <div class="muted">Core = EV ≥ 3% main / 5% lower leagues, ¼ Kelly 0.5–2%. Learning = paper-only, EV +1% to the core bar, flat £0.50. Practice money.</div></div>`;
+  <div class="muted">Core = EV ≥ 3% main / 5% lower leagues, ¼ Kelly 0.5–2%. Learning = paper-only, EV +0.5% to the core bar, flat £0.50. Practice money.</div></div>`;
 }
 
 function src(x) { return `<div class="muted">Source: ${esc(x.source || '—')} · fetched ${esc(x.fetched_london || '—')} London</div>`; }
@@ -52,14 +52,14 @@ function renderPlan(p) {
       <div><b>${gbp(b.stake)}</b><span>paper stake</span></div><div><b>${esc((b.kickoff_london || '').slice(11))}</b><span>kick-off</span></div>
       <div><b>${b.status === 'open' ? 'open' : esc(b.status) + (b.score ? ' ' + esc(b.score) : '')}</b><span>status</span></div><div><b class="${sign(b.pnl)}">${b.status === 'open' ? '—' : gbp(b.pnl)}</b><span>P&amp;L</span></div></div>
       <div class="muted">Fetched ${esc(b.fetched_london || '—')} London${b.clv != null ? ` · CLV ${(100 * b.clv > 0 ? '+' : '') + (100 * b.clv).toFixed(2)}% vs close ${esc(b.closing_fair)}` : ''}${b.result_source ? ` · result: ${esc(b.result_source)}` : ''}</div></div>`).join('')
-      : '<div class="card muted">No paper bets: no candidate reached +1% EV against the de-vigged Betfair price.</div>';
+      : '<div class="card muted">No paper bets: no candidate reached +0.5% EV against the de-vigged Betfair price.</div>';
   }
   if (p.settlement?.tiers) h += tierTable(p.settlement.tiers, 'Day result by tier');
   if (p.closest_candidates?.length) {
     h += '<h3>Closest candidates (best bookie price vs Betfair fair)</h3><div class="card"><table><tr><th>Kick-off</th><th>Event · selection</th><th>Odds</th><th>Fair</th><th>EV</th></tr>' +
       p.closest_candidates.map(c => c.best_ev_pct == null ? '' : `<tr><td>${esc((c.kickoff_london || '').slice(11))}</td><td>${esc(c.event)}<div class="muted">${esc(c.market)} · ${esc(c.selection)} (${esc(c.book)})</div></td><td>${esc(c.odds)}</td><td>${esc(c.fair)}</td>
       <td class="${c.best_ev_pct >= 1 ? 'pos' : ''}">${c.best_ev_pct > 0 ? '+' : ''}${Number(c.best_ev_pct).toFixed(2)}%<div class="muted">bar ${esc(c.core_bar_pct)}%</div></td></tr>`).join('') +
-      '</table><div class="muted">Learning tier needs EV ≥ +1%; core needs ≥ 3% (main) / 5% (lower leagues). Model estimates.</div></div>';
+      '</table><div class="muted">Learning tier needs EV ≥ +0.5%; core needs ≥ 3% (main) / 5% (lower leagues). Model estimates.</div></div>';
   }
   if (p.scans?.length) {
     h += '<h3>Scans</h3><div class="card"><table>' + p.scans.map(s => `<tr><td>${esc(s.scan_london)}</td><td>${s.event_markets ?? '—'} markets</td><td>best EV ${s.best_ev_pct == null ? '—' : (s.best_ev_pct > 0 ? '+' : '') + Number(s.best_ev_pct).toFixed(2) + '%'}</td><td class="muted">${s.credits_spent ?? 0} credits</td></tr>`).join('') + '</table></div>';
