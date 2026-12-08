@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-08",
+  "day": "Tuesday",
+  "status": "open",
+  "headline": "No paper bets yet: no candidate reached +1% EV",
+  "summary": "No paper bets yet: nothing reached the +1% learning bar. Closest: Viking FK v Feyenoord · Viking FK (home) @ 2.38 (betfred_uk) · fair 2.361 · EV +0.79% (core bar 3.0%). 1 scan(s) today, latest 2026-12-08 00:15 London, 22 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [],
+  "value_picks": [],
+  "checks": [],
+  "notes": [],
+  "paper_bets": [],
+  "scans": [
+    {
+      "scan_london": "2026-12-08 00:15",
+      "window_london": [
+        "Tue 08 Dec 00:25",
+        "Wed 09 Dec 00:00"
+      ],
+      "credits_spent": 3,
+      "event_markets": 22,
+      "with_betfair_ref": 22,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": 0.79
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 0
+  },
+  "updated_london": "2026-12-08 00:23",
+  "closest_candidates": [
+    {
+      "event": "Viking FK v Feyenoord",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-08 17:45",
+      "selection": "Viking FK (home)",
+      "book": "betfred_uk",
+      "odds": 2.38,
+      "fair": 2.361,
+      "best_ev_pct": 0.79,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Carrarese v Pisa",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-08 14:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.3,
+      "fair": 3.282,
+      "best_ev_pct": 0.55,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Ascoli v Juve Stabia",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-08 16:15",
+      "selection": "Ascoli (home)",
+      "book": "grosvenor",
+      "odds": 1.85,
+      "fair": 1.849,
+      "best_ev_pct": 0.04,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Vicenza v Mantova",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-08 14:00",
+      "selection": "Mantova (away)",
+      "book": "grosvenor",
+      "odds": 2.2,
+      "fair": 2.208,
+      "best_ev_pct": -0.38,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Wrexham AFC v Charlton Athletic",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-08 19:45",
+      "selection": "Wrexham AFC (home)",
+      "book": "leovegas",
+      "odds": 1.8,
+      "fair": 1.807,
+      "best_ev_pct": -0.4,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Swansea City v Bolton Wanderers",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-08 19:45",
+      "selection": "Swansea City (home)",
+      "book": "leovegas",
+      "odds": 1.7,
+      "fair": 1.713,
+      "best_ev_pct": -0.78,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "West Bromwich Albion v Cardiff City",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-08 19:45",
+      "selection": "West Bromwich Albion (home)",
+      "book": "leovegas",
+      "odds": 1.67,
+      "fair": 1.684,
+      "best_ev_pct": -0.84,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "AS Roma v Sporting Lisbon",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-08 20:00",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 5.0,
+      "fair": 5.047,
+      "best_ev_pct": -0.93,
+      "core_bar_pct": 3.0
+    }
+  ],
+  "tiers_explained": {
+    "core": "EV ≥ 3% main-league 1X2/O-U 2.5, ≥ 5% lower leagues/props; odds ≤ 8.0; ¼ Kelly clamped 0.5–2%; ≤ 5% per event; ≤ 6 units/day",
+    "learning": "Paper-only: +1% ≤ EV < core bar; flat £0.50; max 5/day; best EV first; odds ≤ 8.0. Builds track record and CLV."
+  }
+}

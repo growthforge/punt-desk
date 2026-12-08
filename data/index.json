@@ -1,52 +1,59 @@
 {
-  "latest": "2026-12-07",
+  "latest": "2026-12-08",
   "days": [
+    {
+      "date": "2026-12-08",
+      "status": "open",
+      "headline": "No paper bets yet: no candidate reached +1% EV",
+      "bets": 0,
+      "pnl": 0
+    },
     {
       "date": "2026-12-07",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-06",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-05",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-04",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-03",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-02",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
     {
       "date": "2026-12-01",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
@@ -60,7 +67,7 @@
     {
       "date": "2026-11-23",
       "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+      "headline": "No paper bets, 0 P&L, wallet £100",
       "bets": 0,
       "pnl": 0
     },
