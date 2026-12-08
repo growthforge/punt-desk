@@ -2,8 +2,8 @@
   "date": "2026-12-08",
   "day": "Tuesday",
   "status": "open",
-  "headline": "0 core + 2 learning paper bets",
-  "summary": "0 core + 2 learning paper bets logged. Closest: Sampdoria v Modena · Draw @ 3.3 (grosvenor) · fair 3.226 · EV +2.29% (core bar 5.0%). 3 scan(s) today, latest 2026-12-08 14:00 London, 4 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "headline": "1 core + 2 learning paper bets",
+  "summary": "1 core + 2 learning paper bets logged. Closest: Aston Villa v Paris Saint Germain · Draw @ 4.0 (skybet) · fair 3.869 · EV +3.40% (core bar 3.0%). 5 scan(s) today, latest 2026-12-08 18:57 London, 15 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -137,7 +137,23 @@
       "fetched_london": "07:35"
     }
   ],
-  "value_picks": [],
+  "value_picks": [
+    {
+      "event": "Aston Villa v Paris Saint Germain",
+      "selection": "Draw",
+      "odds": 4.0,
+      "book": "skybet",
+      "fair": 3.869,
+      "p_est": 0.2585,
+      "ev": 0.034,
+      "stake": "£0.50",
+      "tier": "core",
+      "min_odds": 3.99,
+      "recheck_by": "20:00",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "fetched_london": "2026-12-08 18:57"
+    }
+  ],
   "checks": [
     {
       "area": "Football: 22 fixtures today (free Odds API events list, 0 credits)",
@@ -229,6 +245,34 @@
       "clv": null,
       "result_source": null,
       "score": null
+    },
+    {
+      "id": "PB0003",
+      "date": "2026-12-08",
+      "tier": "core",
+      "event": "Aston Villa v Paris Saint Germain",
+      "event_id": "c37eddcccf96c6e365db48d92361243e",
+      "league": "soccer_uefa_champs_league",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-08 20:00",
+      "book": "skybet",
+      "odds": 4.0,
+      "fair": 3.869,
+      "p_est": 0.2585,
+      "ev": 0.034,
+      "ev_pct": 3.4,
+      "core_bar_pct": 3.0,
+      "stake": 0.5,
+      "fetched_london": "2026-12-08 18:57",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null
     }
   ],
   "scans": [
@@ -270,61 +314,135 @@
       "core_candidates": 0,
       "learning_candidates": 1,
       "best_ev_pct": 2.29
+    },
+    {
+      "scan_london": "2026-12-08 16:50",
+      "window_london": [
+        "Tue 08 Dec 17:00",
+        "Tue 08 Dec 21:50"
+      ],
+      "credits_spent": 3,
+      "event_markets": 18,
+      "with_betfair_ref": 18,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": 0.44
+    },
+    {
+      "scan_london": "2026-12-08 18:57",
+      "window_london": [
+        "Tue 08 Dec 19:07",
+        "Tue 08 Dec 23:57"
+      ],
+      "credits_spent": 2,
+      "event_markets": 15,
+      "with_betfair_ref": 15,
+      "core_candidates": 1,
+      "learning_candidates": 0,
+      "best_ev_pct": 3.4
     }
   ],
   "tier_counts": {
-    "core": 0,
+    "core": 1,
     "learning": 2
   },
-  "updated_london": "2026-12-08 14:00",
+  "updated_london": "2026-12-08 18:57",
   "closest_candidates": [
     {
-      "event": "Sampdoria v Modena",
-      "market": "1X2",
-      "league": "soccer_italy_serie_b",
-      "kickoff_london": "2026-12-08 18:30",
-      "selection": "Draw",
-      "book": "grosvenor",
-      "odds": 3.3,
-      "fair": 3.226,
-      "best_ev_pct": 2.29,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Ascoli v Juve Stabia",
-      "market": "1X2",
-      "league": "soccer_italy_serie_b",
-      "kickoff_london": "2026-12-08 16:15",
-      "selection": "Draw",
-      "book": "grosvenor",
-      "odds": 3.55,
-      "fair": 3.608,
-      "best_ev_pct": -1.61,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Villarreal v Sabah FK",
+      "event": "Aston Villa v Paris Saint Germain",
       "market": "1X2",
       "league": "soccer_uefa_champs_league",
-      "kickoff_london": "2026-12-08 17:45",
-      "selection": "Villarreal (home)",
+      "kickoff_london": "2026-12-08 20:00",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 4.0,
+      "fair": 3.869,
+      "best_ev_pct": 3.4,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "West Ham United v Middlesbrough",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-08 20:00",
+      "selection": "Middlesbrough (away)",
+      "book": "skybet",
+      "odds": 3.0,
+      "fair": 3.01,
+      "best_ev_pct": -0.34,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "AS Roma v Sporting Lisbon",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-08 20:00",
+      "selection": "Draw",
+      "book": "betfred_uk",
+      "odds": 5.0,
+      "fair": 5.032,
+      "best_ev_pct": -0.64,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Napoli v Club Brugge",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-08 20:00",
+      "selection": "Napoli (home)",
+      "book": "skybet",
+      "odds": 1.87,
+      "fair": 1.888,
+      "best_ev_pct": -0.94,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Birmingham City v Watford",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-08 20:00",
+      "selection": "Birmingham City (home)",
+      "book": "livescorebet",
+      "odds": 1.44,
+      "fair": 1.463,
+      "best_ev_pct": -1.55,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Bayern Munich v Slavia Praha",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-08 20:00",
+      "selection": "Bayern Munich (home)",
       "book": "betfred_uk",
       "odds": 1.17,
-      "fair": 1.19,
-      "best_ev_pct": -1.71,
+      "fair": 1.188,
+      "best_ev_pct": -1.55,
       "core_bar_pct": 3.0
     },
     {
-      "event": "Viking FK v Feyenoord",
+      "event": "Blackburn Rovers v Norwich City",
       "market": "1X2",
-      "league": "soccer_uefa_champs_league",
-      "kickoff_london": "2026-12-08 17:45",
-      "selection": "Viking FK (home)",
-      "book": "betfred_uk",
-      "odds": 2.15,
-      "fair": 2.19,
-      "best_ev_pct": -1.82,
-      "core_bar_pct": 3.0
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-08 19:45",
+      "selection": "Norwich City (away)",
+      "book": "livescorebet",
+      "odds": 2.04,
+      "fair": 2.077,
+      "best_ev_pct": -1.79,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Wrexham AFC v Charlton Athletic",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-08 19:45",
+      "selection": "Wrexham AFC (home)",
+      "book": "livescorebet",
+      "odds": 1.71,
+      "fair": 1.743,
+      "best_ev_pct": -1.87,
+      "core_bar_pct": 5.0
     }
   ],
   "tiers_explained": {
