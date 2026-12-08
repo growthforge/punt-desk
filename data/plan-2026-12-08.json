@@ -2,8 +2,8 @@
   "date": "2026-12-08",
   "day": "Tuesday",
   "status": "open",
-  "headline": "0 core + 1 learning paper bets",
-  "summary": "0 core + 1 learning paper bets logged. Closest: Vicenza v Mantova · Mantova (away) @ 2.2 (grosvenor) · fair 2.177 · EV +1.06% (core bar 5.0%). 2 scan(s) today, latest 2026-12-08 11:56 London, 3 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "headline": "0 core + 2 learning paper bets",
+  "summary": "0 core + 2 learning paper bets logged. Closest: Sampdoria v Modena · Draw @ 3.3 (grosvenor) · fair 3.226 · EV +2.29% (core bar 5.0%). 3 scan(s) today, latest 2026-12-08 14:00 London, 4 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -201,6 +201,34 @@
       "clv": null,
       "result_source": null,
       "score": null
+    },
+    {
+      "id": "PB0002",
+      "date": "2026-12-08",
+      "tier": "learning",
+      "event": "Sampdoria v Modena",
+      "event_id": "c864cc38ea603d8823b22046dbe99870",
+      "league": "soccer_italy_serie_b",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-08 18:30",
+      "book": "grosvenor",
+      "odds": 3.3,
+      "fair": 3.226,
+      "p_est": 0.31,
+      "ev": 0.0229,
+      "ev_pct": 2.29,
+      "core_bar_pct": 5.0,
+      "stake": 0.5,
+      "fetched_london": "2026-12-08 14:00",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null
     }
   ],
   "scans": [
@@ -229,36 +257,37 @@
       "core_candidates": 0,
       "learning_candidates": 1,
       "best_ev_pct": 1.06
+    },
+    {
+      "scan_london": "2026-12-08 14:00",
+      "window_london": [
+        "Tue 08 Dec 14:10",
+        "Tue 08 Dec 19:00"
+      ],
+      "credits_spent": 2,
+      "event_markets": 4,
+      "with_betfair_ref": 4,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 2.29
     }
   ],
   "tier_counts": {
     "core": 0,
-    "learning": 1
+    "learning": 2
   },
-  "updated_london": "2026-12-08 11:56",
+  "updated_london": "2026-12-08 14:00",
   "closest_candidates": [
     {
-      "event": "Vicenza v Mantova",
+      "event": "Sampdoria v Modena",
       "market": "1X2",
       "league": "soccer_italy_serie_b",
-      "kickoff_london": "2026-12-08 14:00",
-      "selection": "Mantova (away)",
-      "book": "grosvenor",
-      "odds": 2.2,
-      "fair": 2.177,
-      "best_ev_pct": 1.06,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Carrarese v Pisa",
-      "market": "1X2",
-      "league": "soccer_italy_serie_b",
-      "kickoff_london": "2026-12-08 14:00",
+      "kickoff_london": "2026-12-08 18:30",
       "selection": "Draw",
       "book": "grosvenor",
-      "odds": 3.25,
-      "fair": 3.252,
-      "best_ev_pct": -0.06,
+      "odds": 3.3,
+      "fair": 3.226,
+      "best_ev_pct": 2.29,
       "core_bar_pct": 5.0
     },
     {
@@ -266,12 +295,36 @@
       "market": "1X2",
       "league": "soccer_italy_serie_b",
       "kickoff_london": "2026-12-08 16:15",
-      "selection": "Ascoli (home)",
+      "selection": "Draw",
       "book": "grosvenor",
-      "odds": 1.85,
-      "fair": 1.907,
-      "best_ev_pct": -2.98,
+      "odds": 3.55,
+      "fair": 3.608,
+      "best_ev_pct": -1.61,
       "core_bar_pct": 5.0
+    },
+    {
+      "event": "Villarreal v Sabah FK",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-08 17:45",
+      "selection": "Villarreal (home)",
+      "book": "betfred_uk",
+      "odds": 1.17,
+      "fair": 1.19,
+      "best_ev_pct": -1.71,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Viking FK v Feyenoord",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-08 17:45",
+      "selection": "Viking FK (home)",
+      "book": "betfred_uk",
+      "odds": 2.15,
+      "fair": 2.19,
+      "best_ev_pct": -1.82,
+      "core_bar_pct": 3.0
     }
   ],
   "tiers_explained": {
