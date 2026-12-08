@@ -2,9 +2,9 @@
   "currency": "GBP",
   "start_balance": 100,
   "start_date": "2026-11-23",
-  "balance": 100,
+  "balance": 101.6,
   "note": "Practice (paper) money only. Not real bets.",
-  "updated_london": "2026-12-08 18:57",
+  "updated_london": "2026-12-08 22:44",
   "bets": [
     {
       "id": "PB0001",
@@ -27,12 +27,14 @@
       "stake": 0.5,
       "fetched_london": "2026-12-08 11:56",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null
+      "status": "won",
+      "pnl": 0.6,
+      "closing_fair": 2.177,
+      "clv": 0.0106,
+      "result_source": "ESPN ita.2",
+      "score": "1-4",
+      "settled_london": "2026-12-08 22:44",
+      "closing_scan_london": "2026-12-08 11:56"
     },
     {
       "id": "PB0002",
@@ -55,12 +57,14 @@
       "stake": 0.5,
       "fetched_london": "2026-12-08 14:00",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null
+      "status": "lost",
+      "pnl": -0.5,
+      "closing_fair": 3.235,
+      "clv": 0.0201,
+      "result_source": "ESPN ita.2",
+      "score": "1-0",
+      "settled_london": "2026-12-08 22:44",
+      "closing_scan_london": "2026-12-08 16:50"
     },
     {
       "id": "PB0003",
@@ -83,12 +87,14 @@
       "stake": 0.5,
       "fetched_london": "2026-12-08 18:57",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null
+      "status": "won",
+      "pnl": 1.5,
+      "closing_fair": 3.869,
+      "clv": 0.0339,
+      "result_source": "ESPN uefa.champions",
+      "score": "1-1",
+      "settled_london": "2026-12-08 22:44",
+      "closing_scan_london": "2026-12-08 18:57"
     }
   ],
   "days": [
@@ -145,6 +151,46 @@
       "bets": 0,
       "pnl": 0,
       "balance": 100
+    },
+    {
+      "date": "2026-12-08",
+      "bets": 3,
+      "pnl": 1.6,
+      "balance": 101.6,
+      "core": {
+        "bets": 1,
+        "pnl": 1.5
+      },
+      "learning": {
+        "bets": 2,
+        "pnl": 0.1
+      }
     }
-  ]
+  ],
+  "tiers": {
+    "core": {
+      "bets": 1,
+      "settled": 1,
+      "open": 0,
+      "won": 1,
+      "lost": 0,
+      "staked": 0.5,
+      "pnl": 1.5,
+      "roi_pct": 300.0,
+      "avg_clv_pct": 3.39,
+      "clv_n": 1
+    },
+    "learning": {
+      "bets": 2,
+      "settled": 2,
+      "open": 0,
+      "won": 1,
+      "lost": 1,
+      "staked": 1.0,
+      "pnl": 0.1,
+      "roi_pct": 10.0,
+      "avg_clv_pct": 1.53,
+      "clv_n": 2
+    }
+  }
 }
