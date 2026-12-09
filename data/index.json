@@ -1,6 +1,15 @@
 {
-  "latest": "2026-12-08",
+  "latest": "2026-12-09",
   "days": [
+    {
+      "date": "2026-12-09",
+      "status": "open",
+      "headline": "No morning value call; 13 extra-place races on watch",
+      "bets": 0,
+      "pnl": 0,
+      "core_bets": 0,
+      "learning_bets": 0
+    },
     {
       "date": "2026-12-08",
       "status": "settled",

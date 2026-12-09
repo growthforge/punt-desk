@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-09",
+  "day": "Wednesday",
+  "status": "open",
+  "headline": "No morning value call; 21 scanned football fixtures; 13 extra-place races on watch",
+  "summary": "No morning value call: early prices not refreshed (budget 0). 21 football fixtures in scanned competitions (Championship 4, Champions League 9, Serie B 5, Segunda División 3), plus 1 EFL Trophy match the scanner skips. Pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London log paper bets. 13 extra-place races on watch; no liquid exchange market, so no value call. No matched-betting offer verified on a bookie's own site this morning. Practice wallet £101.60 (core 1 bet, P&L £+1.50; learning 2 bets, P&L £+0.10). Odds API credits left: 419. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "12:54",
+      "race": "Lingfield (AW) Midnite Ain't Your Grandad's Bookie Handicap Stakes (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "13:01",
+      "race": "Hexham Personal & Home Care Handicap Hurdle Race (Go North Cab On Target Series Qualifier) (7 runners)",
+      "book": "Bet365, Ladbrokes, Coral, Virgin Bet",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "13:24",
+      "race": "Lingfield (AW) Midnite A Next Generation Betting App Handicap Stakes (7 runners)",
+      "book": "Bet365, Ladbrokes, Coral",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "13:54",
+      "race": "Lingfield (AW) AWC Finals Day At Newcastle 26th March Handicap Stakes (12 runners)",
+      "book": "Bet365, William Hill, Virgin Bet, Midnite, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "15:24",
+      "race": "Lingfield (AW) Midnite: Built For 2026 Not 2006 Handicap Stakes (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "15:35",
+      "race": "Dundalk (AW) Happy Christmas From All At Dundalk Stadium Handicap (Div I) (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "16:10",
+      "race": "Dundalk (AW) Happy Christmas From All At Dundalk Stadium Handicap (Div II) (14 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "17:30",
+      "race": "Kempton (AW) Bet £20 Get £20 With Unibet Handicap Stakes (13 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "17:45",
+      "race": "Dundalk (AW) Irishinjuredjockeys.com Nursery Handicap (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "18:45",
+      "race": "Dundalk (AW) Book Online At DundalkStadium.com Handicap (17 runners)",
+      "book": "10Bet",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "19:30",
+      "race": "Kempton (AW) Unibet London Stayers' Series (Final) Handicap Stakes (Series Final - Qualified Horses Only) (GBBPlus Race) (14 runners)",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "20:00",
+      "race": "Kempton (AW) Try Unibet's New Racing Bet Builder Handicap Stakes (12 runners)",
+      "book": "Bet365, William Hill, Virgin Bet, Midnite, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    },
+    {
+      "time": "20:30",
+      "race": "Kempton (AW) Try Unibet's New Improved Acca Boosts Handicap Stakes (14 runners)",
+      "book": "Bet365, William Hill, Betfred, Unibet, Bet Victor, Virgin Bet, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:31"
+    }
+  ],
+  "value_picks": [],
+  "checks": [
+    {
+      "area": "Football: 21 fixtures in scanned competitions today (free Odds API events list, 0 credits)",
+      "events": [
+        "Champions League 9: 17:45 Real Betis v Como, ŠK Slovan Bratislava v Shakhtar Donetsk; 20:00 Arsenal v Real Madrid, Borussia Dortmund v Inter Milan, LASK v Fenerbahce, Liverpool v Porto, PSV Eindhoven v Atlético Madrid, RC Lens v Bodø/Glimt, VfB Stuttgart v Lille",
+        "Championship 4: 19:45 Derby County v Bristol City, Lincoln City v Stoke City, Preston North End v Portsmouth; 20:00 Southampton v Burnley",
+        "Serie B 5: 18:00 Hellas Verona v Avellino; 19:00 Arezzo v Cesena FC, Empoli v Südtirol, Palermo v Cremonese, US Catanzaro 1929 v Virtus Entella",
+        "Segunda División 3: 20:00 Andorra CF v Mallorca, CD Castellón v SD Eibar, Granada CF v Tenerife",
+        "EFL Trophy 1 (not scanned): 19:00 Plymouth Argyle v Peterborough United"
+      ],
+      "result": "No morning value call: early prices not refreshed (budget 0). Pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London log paper bets.",
+      "source": "The Odds API /events (free) via scan.py --date today --budget 0",
+      "fetched_london": "07:31"
+    },
+    {
+      "area": "Racing: 13 extra-place races still to run",
+      "events": [
+        "Lingfield (AW)",
+        "Hexham",
+        "Dundalk (AW)",
+        "Kempton (AW)"
+      ],
+      "result": "Watch list only. No liquid exchange market used, so no value call. Highlight: 18:45 Dundalk (AW) Book Online At DundalkStadium.com Handicap (17 runners), 10Bet pays 5 places at 1/5 where 4 places at 1/4 is standard.",
+      "source": "kickthebookies.com extra-places tracker, as at 07:31 London; terms checked 07:28",
+      "fetched_london": "07:31"
+    },
+    {
+      "area": "Matched betting / free-bet offers",
+      "events": [],
+      "result": "No low-risk matched-betting or free-bet offer verified on a bookie's own site this morning.",
+      "source": "Bookie promotion pages not readable this morning (Sky Bet redirected to homepage; Betfred HTTP 462; Paddy Power and William Hill pages were generic shells; Coral and BetVictor had no offer text). Third-party offer blogs were not treated as verification.",
+      "fetched_london": "07:33"
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Bookies change extra-place terms during the day, so confirm E/W terms on the bookie's own race page.",
+    "Practice wallet: £101.60. Core paper bets 1 (P&L £+1.50), learning paper bets 2 (P&L £+0.10). Odds API credits left: 419.",
+    "Learning tier in the scanner is +0.5% EV up to the core bar (flat £0.50, max 5 a day)."
+  ],
+  "paper_bets": [],
+  "scans": [],
+  "tier_counts": {
+    "core": 0,
+    "learning": 0
+  },
+  "updated_london": "2026-12-09 07:33",
+  "football_fixtures": [
+    {
+      "kickoff_london": "17:45",
+      "league": "Champions League",
+      "event": "Real Betis v Como"
+    },
+    {
+      "kickoff_london": "17:45",
+      "league": "Champions League",
+      "event": "ŠK Slovan Bratislava v Shakhtar Donetsk"
+    },
+    {
+      "kickoff_london": "18:00",
+      "league": "Serie B",
+      "event": "Hellas Verona v Avellino"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "EFL Trophy",
+      "event": "Plymouth Argyle v Peterborough United",
+      "scan": "skipped: EFL Trophy not scanned (thin or absent Betfair markets)"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "Serie B",
+      "event": "Arezzo v Cesena FC"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "Serie B",
+      "event": "Empoli v Südtirol"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "Serie B",
+      "event": "Palermo v Cremonese"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "Serie B",
+      "event": "US Catanzaro 1929 v Virtus Entella"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "Championship",
+      "event": "Derby County v Bristol City"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "Championship",
+      "event": "Lincoln City v Stoke City"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "Championship",
+      "event": "Preston North End v Portsmouth"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Championship",
+      "event": "Southampton v Burnley"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Segunda División",
+      "event": "Andorra CF v Mallorca"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Segunda División",
+      "event": "CD Castellón v SD Eibar"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Segunda División",
+      "event": "Granada CF v Tenerife"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Champions League",
+      "event": "Arsenal v Real Madrid"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Champions League",
+      "event": "Borussia Dortmund v Inter Milan"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Champions League",
+      "event": "LASK v Fenerbahce"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Champions League",
+      "event": "Liverpool v Porto"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Champions League",
+      "event": "PSV Eindhoven v Atlético Madrid"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Champions League",
+      "event": "RC Lens v Bodø/Glimt"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "Champions League",
+      "event": "VfB Stuttgart v Lille"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "morning_fixture_scan": {
+    "scan_london": "2026-12-09 07:31",
+    "budget": 0,
+    "credits_spent": 0,
+    "credits_remaining": 419,
+    "competitions_with_kickoffs": {
+      "soccer_efl_champ": 4,
+      "soccer_uefa_champs_league": 9,
+      "soccer_spain_segunda_division": 3,
+      "soccer_italy_serie_b": 5
+    },
+    "note": "Free fixture discovery only. No odds fetched. EFL Trophy (Plymouth Argyle v Peterborough United, 19:00) is on the events list but skipped by the scanner."
+  },
+  "tiers_explained": {
+    "core": "EV ≥ 3% main-league 1X2/O-U 2.5, ≥ 5% lower leagues/props; odds ≤ 8.0; ¼ Kelly clamped 0.5–2%; ≤ 5% per event; ≤ 6 units/day",
+    "learning": "Paper-only: +0.5% ≤ EV < core bar; flat £0.50; max 5/day; best EV first; odds ≤ 8.0. Builds track record and CLV."
+  }
+}
