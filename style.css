@@ -30,3 +30,6 @@ svg{width:100%;height:140px;display:block}
 ol li,ul li{margin:4px 0}
 
 .pill.tier-core{background:#0c4a6e;color:#bae6fd}.pill.tier-learning{background:#3b0764;color:#e9d5ff}
+.pill.tier-fun{background:#713f12;color:#fde68a}.pill.tier-b2l{background:#134e4a;color:#99f6e4}
+.card ul.rules{margin:6px 0 0 18px;padding:0}.card ul.rules li{margin:3px 0;font-size:14px}
+.kv.two{grid-template-columns:repeat(2,1fr)}.kv.four{grid-template-columns:repeat(4,1fr)}

@@ -3,8 +3,8 @@
   "start_balance": 100,
   "start_date": "2026-11-23",
   "balance": 101.6,
-  "note": "Practice (paper) money only. Not real bets.",
-  "updated_london": "2026-12-09 16:58",
+  "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
+  "updated_london": "2026-12-09 17:50",
   "bets": [
     {
       "id": "PB0001",
@@ -34,7 +34,17 @@
       "result_source": "ESPN ita.2",
       "score": "1-4",
       "settled_london": "2026-12-08 22:44",
-      "closing_scan_london": "2026-12-08 11:56"
+      "closing_scan_london": "2026-12-08 11:56",
+      "phase": 1,
+      "bankroll_B": 100.0,
+      "unit": 1.0,
+      "hedge_pnl": -0.0009,
+      "hedge_lay_odds": 2.18,
+      "hedge_lay_stake": 0.509,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-08 11:56",
+      "hedge_mins_before_ko": 123,
+      "hedge_note": null
     },
     {
       "id": "PB0002",
@@ -64,7 +74,17 @@
       "result_source": "ESPN ita.2",
       "score": "1-0",
       "settled_london": "2026-12-08 22:44",
-      "closing_scan_london": "2026-12-08 16:50"
+      "closing_scan_london": "2026-12-08 16:50",
+      "phase": 1,
+      "bankroll_B": 100.0,
+      "unit": 1.0,
+      "hedge_pnl": -0.007,
+      "hedge_lay_odds": 3.3,
+      "hedge_lay_stake": 0.503,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-08 16:50",
+      "hedge_mins_before_ko": 99,
+      "hedge_note": null
     },
     {
       "id": "PB0003",
@@ -94,7 +114,17 @@
       "result_source": "ESPN uefa.champions",
       "score": "1-1",
       "settled_london": "2026-12-08 22:44",
-      "closing_scan_london": "2026-12-08 18:57"
+      "closing_scan_london": "2026-12-08 18:57",
+      "phase": 1,
+      "bankroll_B": 100.0,
+      "unit": 1.0,
+      "hedge_pnl": 0.0052,
+      "hedge_lay_odds": 3.9,
+      "hedge_lay_stake": 0.515,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-08 18:57",
+      "hedge_mins_before_ko": 62,
+      "hedge_note": null
     },
     {
       "id": "PB0004",
@@ -122,7 +152,10 @@
       "closing_fair": null,
       "clv": null,
       "result_source": null,
-      "score": null
+      "score": null,
+      "phase": 1,
+      "bankroll_B": 100.0,
+      "unit": 1.0
     },
     {
       "id": "PB0005",
@@ -150,7 +183,10 @@
       "closing_fair": null,
       "clv": null,
       "result_source": null,
-      "score": null
+      "score": null,
+      "phase": 1,
+      "bankroll_B": 100.0,
+      "unit": 1.0
     },
     {
       "id": "PB0006",
@@ -178,7 +214,10 @@
       "closing_fair": null,
       "clv": null,
       "result_source": null,
-      "score": null
+      "score": null,
+      "phase": 1,
+      "bankroll_B": 100.0,
+      "unit": 1.0
     }
   ],
   "days": [
@@ -275,6 +314,86 @@
       "roi_pct": 10.0,
       "avg_clv_pct": 1.53,
       "clv_n": 2
+    },
+    "back_to_lay": {
+      "bets": 3,
+      "settled": 3,
+      "missing_lay": 0,
+      "total_hedged_pnl": -0.0027,
+      "avg_hedged_pnl": -0.0009,
+      "unhedged_pnl_same_bets": 1.6,
+      "commission_pct": 2.0,
+      "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
     }
+  },
+  "bankroll": {
+    "monthly_budget": 300.0,
+    "base": 100.0,
+    "unit": 1.0,
+    "unit_pct": 0.01,
+    "phase": 1,
+    "phase_label": "phase 1 (£100 practice)",
+    "active_from": "2026-11-23",
+    "month_key": null,
+    "month_start_date": "2026-11-23",
+    "switch_date": "2026-12-10",
+    "switched_london": null,
+    "rules": [
+      "Bankroll B = £300 a month from Thu 10 Dec 2026; unit = 1% of B (£3), recalculated only on the 1st of each month from the balance then.",
+      "Top-up only on the 1st, back up to £300 (never more than £300 new money a month; none if the balance is already £300 or more).",
+      "Core: EV ≥ 3% (main football) / 5% (racing, lower leagues, props), odds ≤ 8.0, ¼ Kelly clamped to 0.5-2% of B (£1.50-£6.00), rounded down to 10p.",
+      "Learning: EV +0.5% up to the core bar, flat 0.5% of B (£1.50), max 8 a day.",
+      "Max 5% of B on one event (£15); total new stakes per day ≤ 6 units (£18); one bet per event+market.",
+      "Stop rules (settled results): day ≤ -5 units = no more bets that day; Mon-Sun week ≤ -10 units = none until Monday; month drawdown ≥ 25% of B = pause.",
+      "Fun pot: 10% of B (£30) tracked separately, accas / Lucky 15s only, max 1 unit a week. No bets yet.",
+      "Back-to-lay test (paper, no extra stake): each settled bet is also scored as if laid at the last pre-kick-off Betfair lay price (2% commission, equal-profit hedge)."
+    ],
+    "stop_rules": {
+      "day_units": 5,
+      "week_units": 10,
+      "month_drawdown_pct": 25.0
+    },
+    "staking": {
+      "core": "¼ Kelly, clamped 0.5-2% of B, down to 10p",
+      "learning": "flat 0.5% of B",
+      "learning_max_per_day": 8,
+      "event_cap_pct": 5.0,
+      "day_max_units": 6
+    }
+  },
+  "topups": [],
+  "phase1": {
+    "label": "phase 1 (£100 practice)",
+    "start_date": "2026-11-23",
+    "start_balance": 100,
+    "status": "in progress"
+  },
+  "fun_pot": {
+    "pct_of_B": 0.1,
+    "amount": 30.0,
+    "balance": 30.0,
+    "active_from": "2026-12-10",
+    "instruments": "accas / Lucky 15s only",
+    "max_units_per_week": 1,
+    "bets": [],
+    "staked": 0,
+    "pnl": 0,
+    "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
+  },
+  "stop_status": {
+    "as_of": "2026-12-09",
+    "B": 100.0,
+    "unit": 1.0,
+    "blocked": false,
+    "reasons": [],
+    "day_pnl": 0,
+    "day_limit": -5.0,
+    "week_pnl": 1.6,
+    "week_limit": -10.0,
+    "month_pnl": 1.6,
+    "month_drawdown_pct": 0.0,
+    "month_limit_pct": 25.0,
+    "week_start": "2026-12-07",
+    "month_start": "2026-11-23"
   }
 }

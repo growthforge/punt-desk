@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '1.1.0';
+const VERSION = '1.2.0';
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const gbp = n => (n < 0 ? '-£' : '£') + Math.abs(Number(n) || 0).toFixed(2);
@@ -14,14 +14,54 @@ document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
 });
 if (location.hash) { const b = document.querySelector(`nav button[data-tab="${location.hash.slice(1)}"]`); if (b) b.click(); }
 
-const tierName = t => t === 'learning' ? 'Learning' : 'Core';
+const tierName = t => t === 'learning' ? 'Learning' : t === 'fun' ? 'Fun pot' : t === 'b2l' ? 'Back-to-lay' : 'Core';
 const tierPill = t => t ? `<span class="pill tier-${esc(t)}">${tierName(t)}</span>` : '';
-function tierTable(ts, title) {
+const sgn = (n, d = 2) => n == null ? '—' : (n > 0 ? '+' : '') + Number(n).toFixed(d);
+function tierTable(ts, title, w) {
   if (!ts) return '';
   const row = (k, s) => `<tr><td><span class="pill tier-${k}">${tierName(k)}</span></td><td>${s.bets}</td><td>${s.won}-${s.lost}${s.open ? ` <span class="muted">(${s.open} open)</span>` : ''}</td>
     <td>${gbp(s.staked)}</td><td class="${sign(s.pnl)}">${gbp(s.pnl)}</td><td>${s.avg_clv_pct == null ? '—' : (s.avg_clv_pct > 0 ? '+' : '') + s.avg_clv_pct.toFixed(2) + '%'}</td></tr>`;
-  return `<h3>${esc(title)}</h3><div class="card"><table><tr><th>Tier</th><th>Bets</th><th>W-L</th><th>Staked</th><th>P&amp;L</th><th>Avg CLV</th></tr>${row('core', ts.core)}${row('learning', ts.learning)}</table>
-  <div class="muted">Core = EV ≥ 3% main / 5% lower leagues, ¼ Kelly 0.5–2%. Learning = paper-only, EV +0.5% to the core bar, flat £0.50. Practice money.</div></div>`;
+  const fp = w && w.fun_pot;
+  const fun = fp ? `<tr><td><span class="pill tier-fun">Fun pot</span></td><td>${(fp.bets || []).length}</td><td>—</td><td>${gbp(fp.staked || 0)}</td><td class="${sign(fp.pnl || 0)}">${gbp(fp.pnl || 0)}</td><td>—</td></tr>` : '';
+  return `<h3>${esc(title)}</h3><div class="card"><table><tr><th>Tier</th><th>Bets</th><th>W-L</th><th>Staked</th><th>P&amp;L</th><th>Avg CLV</th></tr>${row('core', ts.core)}${row('learning', ts.learning)}${fun}</table>
+  <div class="muted">Core = EV ≥ 3% main / 5% lower leagues, ¼ Kelly 0.5–2% of the bankroll. Learning = EV +0.5% to the core bar, flat 0.5%, max 8 a day.${fp ? ` Fun pot = ${gbp(fp.amount)} (10% of B), accas / Lucky 15s only, max 1 unit a week${(fp.bets || []).length ? '' : ', no bets yet'}.` : ''} Tracked money; the desk never places bets.</div></div>`;
+}
+function b2lCard(t) {
+  if (!t) return '';
+  return `<h3>Back-to-lay test (paper, no extra stake)</h3><div class="card"><table><tr><th>Tier</th><th>Hedged bets</th><th>Total hedged P&amp;L</th><th>Average</th><th>Actual P&amp;L (same bets)</th></tr>
+    <tr><td><span class="pill tier-b2l">Back-to-lay</span></td><td>${t.bets}${t.missing_lay ? ` <span class="muted">(+${t.missing_lay} no lay price)</span>` : ''}</td><td class="${sign(t.total_hedged_pnl)}">${gbp(t.total_hedged_pnl)}</td>
+    <td class="${sign(t.avg_hedged_pnl)}">${t.avg_hedged_pnl == null ? '—' : sgn(t.avg_hedged_pnl, 3)}</td><td class="${sign(t.unhedged_pnl_same_bets)}">${gbp(t.unhedged_pnl_same_bets)}</td></tr></table>
+    <div class="muted">Each settled bet is also scored as if it had been laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). That price can be an hour or two before kick-off, and the hedge assumes the lay was matched. If no lay price exists the bet is left out, never guessed. Paper only.</div></div>`;
+}
+function bankrollCards(w) {
+  const br = w.bankroll; if (!br) return '';
+  const ss = w.stop_status, ph = w.phase1, fp = w.fun_pot;
+  const switched = br.phase === 2;
+  let h = `<h3>Bankroll and stake rules</h3><div class="card">
+    <div class="kv four"><div><b>${gbp(switched ? br.base : br.monthly_budget)}</b><span>${switched ? 'bankroll B' : 'B from 10 Dec'}</span></div><div><b>${gbp(switched ? br.unit : 3)}</b><span>unit (1% of B)</span></div>
+    <div><b>${gbp(br.monthly_budget)}</b><span>monthly budget</span></div><div><b>${esc(switched ? '£300 month' : 'phase 1')}</b><span>${esc(br.phase_label)}</span></div></div>
+    <div class="muted" style="margin-top:6px">${switched ? `Switched ${esc(br.switched_london)} London. Month started ${esc(br.month_start_date)}.` : `Right now bets are still sized on the phase-1 £${br.base} base (unit £${br.unit.toFixed(2)}) until tonight's settle; from Thu 10 Dec 2026 B = £300, unit £3.`}</div>
+    <ul class="rules">${(br.rules || []).map(r => `<li>${esc(r)}</li>`).join('')}</ul></div>`;
+  if (ss) {
+    const bar = (label, v, lim) => `<div><b class="${sign(v)}">${gbp(v)}</b><span>${label} (limit ${gbp(lim)})</span></div>`;
+    h += `<h3>Stop-rule status <span class="pill ${ss.blocked ? 'bad' : 'ok'}">${ss.blocked ? 'STOP' : 'clear'}</span></h3><div class="card">
+      <div class="kv">${bar('today', ss.day_pnl, ss.day_limit)}${bar('this week', ss.week_pnl, ss.week_limit)}<div><b>${ss.month_drawdown_pct}%</b><span>month drawdown (limit ${ss.month_limit_pct}%)</span></div></div>
+      ${ss.blocked ? ss.reasons.map(r => `<div class="note">${esc(r)}</div>`).join('') : '<div class="muted">All three rules clear (settled results only). Checked ' + esc(ss.as_of) + '.</div>'}</div>`;
+  }
+  if (ph) {
+    const closed = ph.status === 'closed';
+    h += `<h3>Phase 1 history (£100 practice)</h3><div class="card"><div class="kv"><div><b>${esc(ph.start_date)}${closed ? ' → ' + esc(ph.end_date) : ''}</b><span>${closed ? 'period' : 'started'}</span></div>
+      <div><b>${closed ? gbp(ph.final_balance) : gbp(w.balance)}</b><span>${closed ? 'final balance' : 'balance so far'}</span></div><div><b class="${sign(closed ? ph.profit : w.balance - ph.start_balance)}">${gbp(closed ? ph.profit : w.balance - ph.start_balance)}</b><span>profit</span></div></div>
+      <div class="muted">${closed ? `Closed ${esc(ph.closed_london)} London; ${ph.bets} bets${ph.open ? ', ' + ph.open + ' still open' : ''}.` : 'In progress: closes after tonight\'s settle (9 Dec).'} Started at ${gbp(ph.start_balance)}.</div></div>`;
+  }
+  if ((w.topups || []).length) {
+    h += `<h3>Monthly budget top-ups</h3><div class="card"><table><tr><th>Date</th><th>Added</th><th>Before</th><th>After</th></tr>${w.topups.map(t => `<tr><td>${esc(t.date)}<div class="muted">${esc(t.type)}</div></td><td class="pos">${gbp(t.amount)}</td><td>${gbp(t.balance_before)}</td><td>${gbp(t.balance_after)}</td></tr>`).join('')}</table></div>`;
+  }
+  if (fp) {
+    h += `<h3>Fun pot</h3><div class="card"><div class="kv"><div><b>${gbp(fp.balance)}</b><span>pot (10% of B)</span></div><div><b>${(fp.bets || []).length}</b><span>bets</span></div><div><b>1 unit</b><span>max per week</span></div></div>
+      <div class="muted">${esc(fp.instruments)}. ${esc(fp.note || '')}</div></div>`;
+  }
+  return h;
 }
 
 function src(x) { return `<div class="muted">Source: ${esc(x.source || '—')} · fetched ${esc(x.fetched_london || '—')} London</div>`; }
@@ -83,15 +123,17 @@ function chart(days, start) {
 }
 
 function renderWallet(w) {
-  const pnl = w.balance - w.start_balance;
+  const topped = (w.topups || []).reduce((a, t) => a + t.amount, 0);
+  const pnl = w.balance - w.start_balance - topped;
   const open = w.bets.filter(b => b.status === 'open');
   const settled = w.bets.filter(b => b.status !== 'open');
-  let h = `<h2>Practice wallet</h2><div class="note">${esc(w.note)}</div>
+  let h = `<h2>Main pot · £${w.bankroll ? w.bankroll.monthly_budget : 300} a month</h2><div class="note">${esc(w.note)}</div>
   <div class="card"><div class="muted">Balance</div><div class="big">${gbp(w.balance)}</div>
-  <div class="${sign(pnl)}">${pnl >= 0 ? '+' : ''}${gbp(pnl)} since ${esc(w.start_date)} (started ${gbp(w.start_balance)})</div>
+  <div class="${sign(pnl)}">${pnl >= 0 ? '+' : ''}${gbp(pnl)} profit since ${esc(w.start_date)} (started ${gbp(w.start_balance)}${topped ? `, plus ${gbp(topped)} budget top-up` : ''})</div>
   <div class="muted">Updated ${esc(w.updated_london)} London</div></div>
   <div class="card">${chart(w.days, w.start_balance)}</div>`;
-  const row = b => `<tr><td>${esc(b.date)}<div>${tierPill(b.tier)}</div></td><td>${esc(b.event)}<div class="muted">${esc(b.selection_label || b.selection)} @ ${esc(b.odds)} (${esc(b.book)})</div><div class="muted">fair ${esc(b.fair ?? '—')} · EV ${b.ev_pct != null ? (b.ev_pct > 0 ? '+' : '') + Number(b.ev_pct).toFixed(2) + '%' : '—'}</div></td><td>${gbp(b.stake)}</td>
+  const row = b => `<tr><td>${esc(b.date)}<div>${tierPill(b.tier)}</div></td><td>${esc(b.event)}<div class="muted">${esc(b.selection_label || b.selection)} @ ${esc(b.odds)} (${esc(b.book)})</div><div class="muted">fair ${esc(b.fair ?? '—')} · EV ${b.ev_pct != null ? (b.ev_pct > 0 ? '+' : '') + Number(b.ev_pct).toFixed(2) + '%' : '—'}${b.phase === 1 ? ' · phase 1' : ''}</div>
+    ${b.status !== 'open' ? `<div class="muted">back-to-lay: ${b.hedge_pnl == null ? 'no lay price' : `<span class="${sign(b.hedge_pnl)}">${sgn(b.hedge_pnl, 3)}</span> @ lay ${esc(b.hedge_lay_odds)} (${esc(b.hedge_mins_before_ko)} min before KO)`}</div>` : ''}</td><td>${gbp(b.stake)}</td>
     <td>${b.status === 'open' ? '<span class="pill warn">open</span>' : `<span class="pill ${b.status === 'won' ? 'ok' : b.status === 'lost' ? 'bad' : ''}">${esc(b.status)}</span><div class="${sign(b.pnl)}">${gbp(b.pnl)}</div>`}</td></tr>`;
   h += '<h3>Open paper bets</h3>' + (open.length ? `<div class="card"><table>${open.map(row).join('')}</table></div>` : '<div class="card muted">None.</div>');
   h += '<h3>Settled</h3>' + (settled.length ? `<div class="card"><table>${settled.map(row).join('')}</table></div>` : '<div class="card muted">No settled paper bets yet.</div>');
@@ -99,7 +141,9 @@ function renderWallet(w) {
       const stk = st.reduce((a, b) => a + b.stake, 0), pnl = st.reduce((a, b) => a + (b.pnl || 0), 0); const cl = tb.filter(b => b.clv != null).map(b => b.clv);
       o[k] = {bets: tb.length, settled: st.length, open: tb.filter(b => b.status === 'open').length, won: st.filter(b => b.status === 'won').length, lost: st.filter(b => b.status === 'lost').length,
         staked: stk, pnl, roi_pct: stk ? 100 * pnl / stk : 0, avg_clv_pct: cl.length ? 100 * cl.reduce((a, b) => a + b, 0) / cl.length : null, clv_n: cl.length}; } return o; })();
-  h += tierTable(tiers, 'By tier (all-time)');
+  h += bankrollCards(w);
+  h += tierTable(tiers, 'By tier (all-time)', w);
+  h += b2lCard((w.tiers || {}).back_to_lay);
   h += '<h3>Daily P&amp;L</h3>' + (w.days.length ? `<div class="card"><table><tr><th>Date</th><th>Bets</th><th>P&amp;L</th><th>Core</th><th>Learning</th><th>Balance</th></tr>${w.days.map(d => `<tr><td>${esc(d.date)}</td><td>${d.bets}</td><td class="${sign(d.pnl)}">${gbp(d.pnl)}</td><td>${d.core ? `${d.core.bets} · <span class="${sign(d.core.pnl)}">${gbp(d.core.pnl)}</span>` : '—'}</td><td>${d.learning ? `${d.learning.bets} · <span class="${sign(d.learning.pnl)}">${gbp(d.learning.pnl)}</span>` : '—'}</td><td>${gbp(d.balance)}</td></tr>`).join('')}</table></div>` : '<div class="card muted">No settled days yet.</div>');
   return h;
 }
