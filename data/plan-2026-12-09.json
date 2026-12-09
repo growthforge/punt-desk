@@ -2,8 +2,8 @@
   "date": "2026-12-09",
   "day": "Wednesday",
   "status": "open",
-  "headline": "No morning value call; 21 scanned football fixtures; 13 extra-place races on watch",
-  "summary": "No morning value call: early prices not refreshed (budget 0). 21 football fixtures in scanned competitions (Championship 4, Champions League 9, Serie B 5, Segunda División 3), plus 1 EFL Trophy match the scanner skips. Pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London log paper bets. 13 extra-place races on watch; no liquid exchange market, so no value call. No matched-betting offer verified on a bookie's own site this morning. Practice wallet £101.60 (core 1 bet, P&L £+1.50; learning 2 bets, P&L £+0.10). Odds API credits left: 419. Model estimates. Practice money only.",
+  "headline": "0 core + 3 learning paper bets",
+  "summary": "0 core + 3 learning paper bets logged. Closest: Empoli v Südtirol · Draw @ 3.2 (grosvenor) · fair 3.141 · EV +1.88% (core bar 5.0%). 2 scan(s) today, latest 2026-12-09 16:57 London, 21 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -178,13 +178,125 @@
     "Practice wallet: £101.60. Core paper bets 1 (P&L £+1.50), learning paper bets 2 (P&L £+0.10). Odds API credits left: 419.",
     "Learning tier in the scanner is +0.5% EV up to the core bar (flat £0.50, max 5 a day)."
   ],
-  "paper_bets": [],
-  "scans": [],
+  "paper_bets": [
+    {
+      "id": "PB0004",
+      "date": "2026-12-09",
+      "tier": "learning",
+      "event": "Empoli v Südtirol",
+      "event_id": "f7673435cdb3937617979d5c19766268",
+      "league": "soccer_italy_serie_b",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-09 19:00",
+      "book": "grosvenor",
+      "odds": 3.2,
+      "fair": 3.141,
+      "p_est": 0.3184,
+      "ev": 0.0188,
+      "ev_pct": 1.88,
+      "core_bar_pct": 5.0,
+      "stake": 0.5,
+      "fetched_london": "2026-12-09 16:57",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null
+    },
+    {
+      "id": "PB0005",
+      "date": "2026-12-09",
+      "tier": "learning",
+      "event": "RC Lens v Bodø/Glimt",
+      "event_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+      "league": "soccer_uefa_champs_league",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-09 20:00",
+      "book": "unibet_uk",
+      "odds": 4.0,
+      "fair": 3.971,
+      "p_est": 0.2518,
+      "ev": 0.0073,
+      "ev_pct": 0.73,
+      "core_bar_pct": 3.0,
+      "stake": 0.5,
+      "fetched_london": "2026-12-09 16:57",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null
+    },
+    {
+      "id": "PB0006",
+      "date": "2026-12-09",
+      "tier": "learning",
+      "event": "Arezzo v Cesena FC",
+      "event_id": "56f5a7eabe081a91d1aff21c7c1d257d",
+      "league": "soccer_italy_serie_b",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-09 19:00",
+      "book": "grosvenor",
+      "odds": 3.15,
+      "fair": 3.132,
+      "p_est": 0.3193,
+      "ev": 0.0057,
+      "ev_pct": 0.57,
+      "core_bar_pct": 5.0,
+      "stake": 0.5,
+      "fetched_london": "2026-12-09 16:57",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-09 13:57",
+      "window_london": [
+        "Wed 09 Dec 14:07",
+        "Wed 09 Dec 18:57"
+      ],
+      "credits_spent": 2,
+      "event_markets": 3,
+      "with_betfair_ref": 3,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -2.35
+    },
+    {
+      "scan_london": "2026-12-09 16:57",
+      "window_london": [
+        "Wed 09 Dec 17:07",
+        "Wed 09 Dec 21:57"
+      ],
+      "credits_spent": 4,
+      "event_markets": 21,
+      "with_betfair_ref": 21,
+      "core_candidates": 0,
+      "learning_candidates": 3,
+      "best_ev_pct": 1.88
+    }
+  ],
   "tier_counts": {
     "core": 0,
-    "learning": 0
+    "learning": 3
   },
-  "updated_london": "2026-12-09 07:33",
+  "updated_london": "2026-12-09 16:58",
   "football_fixtures": [
     {
       "kickoff_london": "17:45",
@@ -320,5 +432,103 @@
   "tiers_explained": {
     "core": "EV ≥ 3% main-league 1X2/O-U 2.5, ≥ 5% lower leagues/props; odds ≤ 8.0; ¼ Kelly clamped 0.5–2%; ≤ 5% per event; ≤ 6 units/day",
     "learning": "Paper-only: +0.5% ≤ EV < core bar; flat £0.50; max 5/day; best EV first; odds ≤ 8.0. Builds track record and CLV."
-  }
+  },
+  "closest_candidates": [
+    {
+      "event": "Empoli v Südtirol",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-09 19:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.2,
+      "fair": 3.141,
+      "best_ev_pct": 1.88,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "RC Lens v Bodø/Glimt",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-09 20:00",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 4.0,
+      "fair": 3.971,
+      "best_ev_pct": 0.73,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Arezzo v Cesena FC",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-09 19:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.15,
+      "fair": 3.132,
+      "best_ev_pct": 0.57,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Palermo v Cremonese",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-09 19:00",
+      "selection": "Palermo (home)",
+      "book": "grosvenor",
+      "odds": 1.78,
+      "fair": 1.774,
+      "best_ev_pct": 0.32,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Real Betis v Como",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-09 17:45",
+      "selection": "Draw",
+      "book": "betvictor",
+      "odds": 3.7,
+      "fair": 3.719,
+      "best_ev_pct": -0.51,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Preston North End v Portsmouth",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-09 19:45",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 3.25,
+      "fair": 3.268,
+      "best_ev_pct": -0.56,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Southampton v Burnley",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-09 20:00",
+      "selection": "Southampton (home)",
+      "book": "coral",
+      "odds": 1.7,
+      "fair": 1.713,
+      "best_ev_pct": -0.78,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "VfB Stuttgart v Lille",
+      "market": "1X2",
+      "league": "soccer_uefa_champs_league",
+      "kickoff_london": "2026-12-09 20:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 4.0,
+      "fair": 4.032,
+      "best_ev_pct": -0.78,
+      "core_bar_pct": 3.0
+    }
+  ]
 }
