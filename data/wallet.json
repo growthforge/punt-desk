@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 300.0,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-09 22:46",
+  "updated_london": "2026-12-10 16:54",
   "bets": [
     {
       "id": "PB0001",
@@ -365,6 +365,37 @@
       "hedge_lay_scan_london": "2026-12-09 18:58",
       "hedge_mins_before_ko": 46,
       "hedge_note": null
+    },
+    {
+      "id": "PB0010",
+      "date": "2026-12-10",
+      "tier": "learning",
+      "event": "FC Iberia 1999 v Red Star Belgrade",
+      "event_id": "9ed3808ef7c272c73b32dd262d26ce22",
+      "league": "soccer_uefa_europa_conference_league",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Red Star Belgrade (away)",
+      "kickoff_london": "2026-12-10 17:45",
+      "book": "coral",
+      "odds": 1.4,
+      "fair": 1.383,
+      "p_est": 0.7231,
+      "ev": 0.0123,
+      "ev_pct": 1.23,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-10 16:54",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "days": [
@@ -562,7 +593,7 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
