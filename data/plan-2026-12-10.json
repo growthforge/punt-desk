@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-10",
+ "day": "Thursday",
+ "status": "open",
+ "headline": "No paper bets yet: scans from 11:45 (\u00a3300 budget, unit \u00a33)",
+ "summary": "Morning fixture scan only (0 credits). Europa/Conference League night plus Leicester v Sheff Wed. Paper bets are logged by the pre-kick-off scans if EV clears the bar. Model estimates. Paper money only.",
+ "matched_betting": [],
+ "extra_place": [
+  {
+   "time": "14:05",
+   "race": "Taunton Prestige Travel With Dave Criddle Travel Handicap Hurdle Race (7 runners)",
+   "book": "Bet365, Virgin Bet",
+   "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+   "standard": "2 places at 1/4 (5 to 7 runners)",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:32"
+  },
+  {
+   "time": "14:25",
+   "race": "Warwick Larkshill Engineering Ltd Handicap Hurdle Race (14 runners)",
+   "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:32"
+  },
+  {
+   "time": "14:55",
+   "race": "Warwick Chase Away The Chill With Alpha Handicap Steeple Chase (GBB Race) (14 runners)",
+   "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:32"
+  },
+  {
+   "time": "15:05",
+   "race": "Taunton Christmas Sparkle Mares' Handicap Hurdle Race (7 runners)",
+   "book": "Bet365, Virgin Bet",
+   "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+   "standard": "2 places at 1/4 (5 to 7 runners)",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:32"
+  },
+  {
+   "time": "17:00",
+   "race": "Chelmsford (AW) All-Weather Championship Is Back Nursery Handicap Stakes (12 runners)",
+   "book": "Bet365, William Hill, Betfred, Unibet, BoyleSports, Midnite, BetMGM, 10Bet",
+   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:32"
+  },
+  {
+   "time": "20:30",
+   "race": "Chelmsford (AW) AW Trials Day - Lingfield 2nd Jan 2027 Handicap Stakes (14 runners)",
+   "book": "Bet365, William Hill, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, BetMGM, 10Bet",
+   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:32"
+  }
+ ],
+ "value_picks": [],
+ "football_fixtures": [
+  {
+   "kickoff_london": "15:30",
+   "league": "Conference League",
+   "event": "FC Kairat v Universitatea Craiova"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "FC Copenhagen v FC Lugano"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "FC Iberia 1999 v Red Star Belgrade"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "Getafe v Inter Club d'Escaldes"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "KuPS Kuopio v PFC CSKA Sofia"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "Lincoln Red Imps FC v FC Midtjylland"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "Riga FC v Atalanta BC"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "SC Freiburg v Panathinaikos FC"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "SK Brann v SC Braga"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Conference League",
+   "event": "Trabzonspor v FK Jablonec"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "AZ Alkmaar v SK Sturm Graz"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "Anderlecht v TSG Hoffenheim"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "FC Ararat-Armenia v NEC Nijmegen"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "Hapoel Be'er Sheva v Juventus"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "Jagiellonia Bia\u0142ystok v Crystal Palace"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "Marseille v Celta Vigo"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "NK Celje v Olympiakos Piraeus"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "Omonoia FC v Celtic"
+  },
+  {
+   "kickoff_london": "17:45",
+   "league": "Europa League",
+   "event": "Rennes v Dinamo Zagreb"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "League One",
+   "event": "Leicester City v Sheffield Wednesday"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "AGF Aarhus v FC Twente Enschede"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "Brighton and Hove Albion v AS Monaco"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "FC Thun v Gent"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "Hajduk Split v FC Nordsjaelland"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "Hearts v FK Borac Banja Luka"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "KF Egnatia v FK Kauno \u017dalgiris"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "Mj\u00e4llby AIF v Pafos FC"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Conference League",
+   "event": "Sint Truiden v Ajax"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "AC Milan v Sunderland"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "Bayer Leverkusen v Besiktas JK"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "Benfica v OFI Crete"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "Bournemouth v Viktoria Plze\u0148"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "Lech Pozna\u0144 v Ferencv\u00e1ros TC"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "Lyon v Union Saint-Gilloise"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "PFC Levski Sofia v Lillestrom"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "Real Sociedad v Torreense"
+  },
+  {
+   "kickoff_london": "20:00",
+   "league": "Europa League",
+   "event": "Salzburg v Sparta Prague"
+  }
+ ],
+ "scan_schedule_london": [
+  "11:45",
+  "13:45",
+  "16:45",
+  "18:45"
+ ],
+ "checks": [
+  {
+   "area": "Offers",
+   "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed."
+  },
+  {
+   "area": "Racing",
+   "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
+  }
+ ],
+ "notes": [
+  "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+  "Wallet \u00a3300.00 (\u00a3300 monthly budget from 10 Dec). Odds API credits left: 410.",
+  "Confirm E/W terms on the bookie race page; they change during the day."
+ ],
+ "updated_london": "2026-12-10 07:40"
+}
