@@ -2,8 +2,8 @@
   "date": "2026-12-10",
   "day": "Thursday",
   "status": "open",
-  "headline": "0 core + 1 learning paper bets",
-  "summary": "0 core + 1 learning paper bets logged. Closest: FC Iberia 1999 v Red Star Belgrade · Red Star Belgrade (away) @ 1.4 (coral) · fair 1.383 · EV +1.23% (core bar 5.0%). 3 scan(s) today, latest 2026-12-10 16:54 London, 36 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "headline": "0 core + 2 learning paper bets",
+  "summary": "0 core + 2 learning paper bets logged. Closest: AGF Aarhus v FC Twente Enschede · FC Twente Enschede (away) @ 2.3 (coral) · fair 2.255 · EV +2.01% (core bar 5.0%). 4 scan(s) today, latest 2026-12-10 18:55 London, 18 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -276,7 +276,7 @@
     "Wallet £300.00 (£300 monthly budget from 10 Dec). Odds API credits left: 410.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-10 16:54",
+  "updated_london": "2026-12-10 18:55",
   "paper_bets": [
     {
       "id": "PB0010",
@@ -308,44 +308,63 @@
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0
+    },
+    {
+      "id": "PB0011",
+      "date": "2026-12-10",
+      "tier": "learning",
+      "event": "AGF Aarhus v FC Twente Enschede",
+      "event_id": "53c0f3973337086defe6726f48f1cd98",
+      "league": "soccer_uefa_europa_conference_league",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "FC Twente Enschede (away)",
+      "kickoff_london": "2026-12-10 20:00",
+      "book": "coral",
+      "odds": 2.3,
+      "fair": 2.255,
+      "p_est": 0.4435,
+      "ev": 0.0201,
+      "ev_pct": 2.01,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-10 18:55",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "closest_candidates": [
     {
-      "event": "FC Iberia 1999 v Red Star Belgrade",
+      "event": "AGF Aarhus v FC Twente Enschede",
       "market": "1X2",
       "league": "soccer_uefa_europa_conference_league",
-      "kickoff_london": "2026-12-10 17:45",
-      "selection": "Red Star Belgrade (away)",
+      "kickoff_london": "2026-12-10 20:00",
+      "selection": "FC Twente Enschede (away)",
       "book": "coral",
-      "odds": 1.4,
-      "fair": 1.383,
-      "best_ev_pct": 1.23,
+      "odds": 2.3,
+      "fair": 2.255,
+      "best_ev_pct": 2.01,
       "core_bar_pct": 5.0
     },
     {
-      "event": "NK Celje v Olympiakos Piraeus",
+      "event": "Lech Poznań v Ferencváros TC",
       "market": "1X2",
       "league": "soccer_uefa_europa_league",
-      "kickoff_london": "2026-12-10 17:45",
-      "selection": "Olympiakos Piraeus (away)",
-      "book": "betfred_uk",
-      "odds": 1.5,
-      "fair": 1.5,
-      "best_ev_pct": -0.01,
+      "kickoff_london": "2026-12-10 20:00",
+      "selection": "Lech Poznań (home)",
+      "book": "livescorebet",
+      "odds": 2.85,
+      "fair": 2.867,
+      "best_ev_pct": -0.59,
       "core_bar_pct": 3.0
-    },
-    {
-      "event": "Lincoln Red Imps FC v FC Midtjylland",
-      "market": "1X2",
-      "league": "soccer_uefa_europa_conference_league",
-      "kickoff_london": "2026-12-10 17:45",
-      "selection": "FC Midtjylland (away)",
-      "book": "betway",
-      "odds": 1.29,
-      "fair": 1.299,
-      "best_ev_pct": -0.67,
-      "core_bar_pct": 5.0
     },
     {
       "event": "Bournemouth v Viktoria Plzeň",
@@ -354,33 +373,45 @@
       "kickoff_london": "2026-12-10 20:00",
       "selection": "Bournemouth (home)",
       "book": "coral",
-      "odds": 1.33,
-      "fair": 1.343,
-      "best_ev_pct": -1.0,
+      "odds": 1.4,
+      "fair": 1.408,
+      "best_ev_pct": -0.6,
       "core_bar_pct": 3.0
     },
     {
-      "event": "Trabzonspor v FK Jablonec",
+      "event": "Real Sociedad v Torreense",
       "market": "1X2",
-      "league": "soccer_uefa_europa_conference_league",
-      "kickoff_london": "2026-12-10 17:45",
-      "selection": "Draw",
-      "book": "betway",
-      "odds": 5.5,
-      "fair": 5.561,
-      "best_ev_pct": -1.09,
-      "core_bar_pct": 5.0
+      "league": "soccer_uefa_europa_league",
+      "kickoff_london": "2026-12-10 20:00",
+      "selection": "Real Sociedad (home)",
+      "book": "coral",
+      "odds": 1.17,
+      "fair": 1.183,
+      "best_ev_pct": -1.06,
+      "core_bar_pct": 3.0
     },
     {
-      "event": "Getafe v Inter Club d'Escaldes",
+      "event": "Bayer Leverkusen v Besiktas JK",
+      "market": "1X2",
+      "league": "soccer_uefa_europa_league",
+      "kickoff_london": "2026-12-10 20:00",
+      "selection": "Bayer Leverkusen (home)",
+      "book": "coral",
+      "odds": 1.44,
+      "fair": 1.462,
+      "best_ev_pct": -1.47,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Brighton and Hove Albion v AS Monaco",
       "market": "1X2",
       "league": "soccer_uefa_europa_conference_league",
-      "kickoff_london": "2026-12-10 17:45",
-      "selection": "Getafe (home)",
-      "book": "coral",
-      "odds": 1.15,
-      "fair": 1.163,
-      "best_ev_pct": -1.11,
+      "kickoff_london": "2026-12-10 20:00",
+      "selection": "Brighton and Hove Albion (home)",
+      "book": "williamhill",
+      "odds": 1.5,
+      "fair": 1.527,
+      "best_ev_pct": -1.79,
       "core_bar_pct": 5.0
     },
     {
@@ -388,24 +419,24 @@
       "market": "1X2",
       "league": "soccer_uefa_europa_conference_league",
       "kickoff_london": "2026-12-10 20:00",
-      "selection": "Ajax (away)",
+      "selection": "Draw",
       "book": "coral",
-      "odds": 2.2,
-      "fair": 2.237,
-      "best_ev_pct": -1.66,
+      "odds": 3.8,
+      "fair": 3.88,
+      "best_ev_pct": -2.06,
       "core_bar_pct": 5.0
     },
     {
-      "event": "Salzburg v Sparta Prague",
+      "event": "Hearts v FK Borac Banja Luka",
       "market": "1X2",
-      "league": "soccer_uefa_europa_league",
+      "league": "soccer_uefa_europa_conference_league",
       "kickoff_london": "2026-12-10 20:00",
-      "selection": "Salzburg (home)",
-      "book": "betfred_uk",
-      "odds": 2.0,
-      "fair": 2.034,
-      "best_ev_pct": -1.69,
-      "core_bar_pct": 3.0
+      "selection": "Hearts (home)",
+      "book": "coral",
+      "odds": 1.6,
+      "fair": 1.634,
+      "best_ev_pct": -2.1,
+      "core_bar_pct": 5.0
     }
   ],
   "scans": [
@@ -447,10 +478,23 @@
       "core_candidates": 0,
       "learning_candidates": 1,
       "best_ev_pct": 1.23
+    },
+    {
+      "scan_london": "2026-12-10 18:55",
+      "window_london": [
+        "Thu 10 Dec 19:04",
+        "Thu 10 Dec 23:54"
+      ],
+      "credits_spent": 3,
+      "event_markets": 18,
+      "with_betfair_ref": 18,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 2.01
     }
   ],
   "tier_counts": {
     "core": 0,
-    "learning": 1
+    "learning": 2
   }
 }
