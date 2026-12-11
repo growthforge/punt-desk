@@ -1,221 +1,366 @@
 {
- "date": "2026-12-11",
- "day": "Friday",
- "status": "pending",
- "headline": "Plan: 14 football fixtures today, no bets yet (pre-kick-off scans decide), 11 extra-place races on watch",
- "summary": "Early prices show no value, so no Odds API credits spent this morning. Bets are logged by pre-kick-off scans. Model estimates only. Practice money only.",
- "matched_betting": [],
- "extra_place": [
-  {
-   "time": "14:0",
-   "race": "Doncaster M&D Foundations Nationwide Piling Contractors Handicap Hurdle Race",
-   "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "2 places at 1/4 (5 to 7 runners)",
-   "runners": "7 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
+  "date": "2026-12-11",
+  "day": "Friday",
+  "status": "pending",
+  "headline": "0 core + 1 learning paper bets",
+  "summary": "0 core + 1 learning paper bets logged. Closest: Udinese v Frosinone · Udinese (home) @ 3.05 (livescorebet) · fair 3.01 · EV +1.34% (core bar 3.0%). 2 scan(s) today, latest 2026-12-11 18:51 London, 7 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "14:0",
+      "race": "Doncaster M&D Foundations Nationwide Piling Contractors Handicap Hurdle Race",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "14:10",
+      "race": "Bangor-on-Dee Virgin Bet Handicap Steeple Chase (GBB Race)",
+      "places": "4 places at 1/5+1 place",
+      "standard": "3 places at 1/5 (a handicap of 8 to 11 runners)",
+      "runners": "11 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "14:25",
+      "race": "Cheltenham Angry Birds Movie 3 Coming Soon Handicap Steeple Chase (Premier Handicap) (Registered As The George Stevens) (GBB Race)",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "6 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "15:35",
+      "race": "Cheltenham Citipost Handicap Hurdle Race (GBB Race)",
+      "places": "4 places at 1/5+1 place",
+      "standard": "3 places at 1/5 (a handicap of 8 to 11 runners)",
+      "runners": "11 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "17:0",
+      "race": "Southwell (AW) Midnite A Next Generation Betting App Handicap Stakes",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "17:45",
+      "race": "Dundalk (AW) BAR 1 Betting Festive Season Handicap",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "16 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "18:15",
+      "race": "Dundalk (AW) Gift Vouchers Available Online Handicap",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "17 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "18:30",
+      "race": "Southwell (AW) All-Weather Championship Is Back Handicap Stakes",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "14 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "19:45",
+      "race": "Dundalk (AW) Ampion Electrical & Solar Apprentice Handicap",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "17 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "20:15",
+      "race": "Dundalk (AW) Happy Christmas From All At Dundalk Stadium Handicap",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "17 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    },
+    {
+      "time": "20:30",
+      "race": "Southwell (AW) Southwell Racecourse Handicap Stakes",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28"
+    }
+  ],
+  "value_picks": [],
+  "football_fixtures": [
+    {
+      "kickoff_london": "17:30",
+      "league": "germany bundesliga2",
+      "event": "Arminia Bielefeld v 1. FC Kaiserslautern"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "germany bundesliga2",
+      "event": "1. FC Magdeburg v 1. FC Nürnberg"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "france ligue two",
+      "event": "Nantes v Annecy FC"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "france ligue two",
+      "event": "Boulogne v Rodez AF"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "france ligue two",
+      "event": "Nancy v Clermont"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "france ligue two",
+      "event": "Guingamp v Dijon"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "france ligue two",
+      "event": "Stade Lavallois v USL Dunkerque"
+    },
+    {
+      "kickoff_london": "19:30",
+      "league": "germany bundesliga",
+      "event": "Hamburger SV v FC Schalke 04"
+    },
+    {
+      "kickoff_london": "19:30",
+      "league": "spain segunda division",
+      "event": "Almería v Albacete"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "italy serie a",
+      "event": "Udinese v Frosinone"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "france ligue one",
+      "event": "Auxerre v Toulouse"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "efl champ",
+      "event": "Bolton Wanderers v Wrexham AFC"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain la liga",
+      "event": "Elche CF v Sevilla"
+    },
+    {
+      "kickoff_london": "20:15",
+      "league": "portugal primeira liga",
+      "event": "Académico de Viseu v Arouca"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £299.10 (£300 monthly budget). Odds API credits left: 401.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-11 18:51",
+  "paper_bets": [
+    {
+      "id": "PB0012",
+      "date": "2026-12-11",
+      "tier": "learning",
+      "event": "Udinese v Frosinone",
+      "event_id": "1b63a3566be0565c98f62582f98a34e3",
+      "league": "soccer_italy_serie_a",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Udinese (home)",
+      "kickoff_london": "2026-12-11 19:45",
+      "book": "livescorebet",
+      "odds": 3.05,
+      "fair": 3.01,
+      "p_est": 0.3323,
+      "ev": 0.0134,
+      "ev_pct": 1.34,
+      "core_bar_pct": 3.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-11 18:51",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-11 16:53",
+      "window_london": [
+        "Fri 11 Dec 17:03",
+        "Fri 11 Dec 21:53"
+      ],
+      "credits_spent": 7,
+      "event_markets": 7,
+      "with_betfair_ref": 7,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -0.72
+    },
+    {
+      "scan_london": "2026-12-11 18:51",
+      "window_london": [
+        "Fri 11 Dec 19:01",
+        "Fri 11 Dec 23:51"
+      ],
+      "credits_spent": 7,
+      "event_markets": 7,
+      "with_betfair_ref": 7,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 1.34
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 1
   },
-  {
-   "time": "14:10",
-   "race": "Bangor-on-Dee Virgin Bet Handicap Steeple Chase (GBB Race)",
-   "places": "4 places at 1/5+1 place",
-   "standard": "3 places at 1/5 (a handicap of 8 to 11 runners)",
-   "runners": "11 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "14:25",
-   "race": "Cheltenham Angry Birds Movie 3 Coming Soon Handicap Steeple Chase (Premier Handicap) (Registered As The George Stevens) (GBB Race)",
-   "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "2 places at 1/4 (5 to 7 runners)",
-   "runners": "6 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "15:35",
-   "race": "Cheltenham Citipost Handicap Hurdle Race (GBB Race)",
-   "places": "4 places at 1/5+1 place",
-   "standard": "3 places at 1/5 (a handicap of 8 to 11 runners)",
-   "runners": "11 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "17:0",
-   "race": "Southwell (AW) Midnite A Next Generation Betting App Handicap Stakes",
-   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
-   "runners": "12 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "17:45",
-   "race": "Dundalk (AW) BAR 1 Betting Festive Season Handicap",
-   "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
-   "runners": "16 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "18:15",
-   "race": "Dundalk (AW) Gift Vouchers Available Online Handicap",
-   "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
-   "runners": "17 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "18:30",
-   "race": "Southwell (AW) All-Weather Championship Is Back Handicap Stakes",
-   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
-   "runners": "14 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "19:45",
-   "race": "Dundalk (AW) Ampion Electrical & Solar Apprentice Handicap",
-   "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
-   "runners": "17 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "20:15",
-   "race": "Dundalk (AW) Happy Christmas From All At Dundalk Stadium Handicap",
-   "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
-   "runners": "17 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  },
-  {
-   "time": "20:30",
-   "race": "Southwell (AW) Southwell Racecourse Handicap Stakes",
-   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
-   "runners": "12 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:28"
-  }
- ],
- "value_picks": [],
- "football_fixtures": [
-  {
-   "kickoff_london": "17:30",
-   "league": "germany bundesliga2",
-   "event": "Arminia Bielefeld v 1. FC Kaiserslautern"
-  },
-  {
-   "kickoff_london": "17:30",
-   "league": "germany bundesliga2",
-   "event": "1. FC Magdeburg v 1. FC N\u00fcrnberg"
-  },
-  {
-   "kickoff_london": "19:00",
-   "league": "france ligue two",
-   "event": "Nantes v Annecy FC"
-  },
-  {
-   "kickoff_london": "19:00",
-   "league": "france ligue two",
-   "event": "Boulogne v Rodez AF"
-  },
-  {
-   "kickoff_london": "19:00",
-   "league": "france ligue two",
-   "event": "Nancy v Clermont"
-  },
-  {
-   "kickoff_london": "19:00",
-   "league": "france ligue two",
-   "event": "Guingamp v Dijon"
-  },
-  {
-   "kickoff_london": "19:00",
-   "league": "france ligue two",
-   "event": "Stade Lavallois v USL Dunkerque"
-  },
-  {
-   "kickoff_london": "19:30",
-   "league": "germany bundesliga",
-   "event": "Hamburger SV v FC Schalke 04"
-  },
-  {
-   "kickoff_london": "19:30",
-   "league": "spain segunda division",
-   "event": "Almer\u00eda v Albacete"
-  },
-  {
-   "kickoff_london": "19:45",
-   "league": "italy serie a",
-   "event": "Udinese v Frosinone"
-  },
-  {
-   "kickoff_london": "19:45",
-   "league": "france ligue one",
-   "event": "Auxerre v Toulouse"
-  },
-  {
-   "kickoff_london": "20:00",
-   "league": "efl champ",
-   "event": "Bolton Wanderers v Wrexham AFC"
-  },
-  {
-   "kickoff_london": "20:00",
-   "league": "spain la liga",
-   "event": "Elche CF v Sevilla"
-  },
-  {
-   "kickoff_london": "20:15",
-   "league": "portugal primeira liga",
-   "event": "Acad\u00e9mico de Viseu v Arouca"
-  }
- ],
- "scan_schedule_london": [
-  "11:45",
-  "13:45",
-  "16:45",
-  "18:45"
- ],
- "checks": [
-  {
-   "area": "Offers",
-   "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed."
-  },
-  {
-   "area": "Racing",
-   "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
-  }
- ],
- "notes": [
-  "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
-  "Wallet \u00a3299.10 (\u00a3300 monthly budget). Odds API credits left: 401.",
-  "Confirm E/W terms on the bookie race page; they change during the day."
- ],
- "updated_london": "2026-12-11 07:35",
- "paper_bets": [],
- "scans": [],
- "tier_counts": {
-  "core": 0,
-  "learning": 0
- }
+  "closest_candidates": [
+    {
+      "event": "Udinese v Frosinone",
+      "market": "1X2",
+      "league": "soccer_italy_serie_a",
+      "kickoff_london": "2026-12-11 19:45",
+      "selection": "Udinese (home)",
+      "book": "livescorebet",
+      "odds": 3.05,
+      "fair": 3.01,
+      "best_ev_pct": 1.34,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Académico de Viseu v Arouca",
+      "market": "1X2",
+      "league": "soccer_portugal_primeira_liga",
+      "kickoff_london": "2026-12-11 20:15",
+      "selection": "Draw",
+      "book": "virginbet",
+      "odds": 3.35,
+      "fair": 3.374,
+      "best_ev_pct": -0.72,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Bolton Wanderers v Wrexham AFC",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-11 20:00",
+      "selection": "Draw",
+      "book": "leovegas",
+      "odds": 3.2,
+      "fair": 3.265,
+      "best_ev_pct": -1.99,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Almería v Albacete",
+      "market": "1X2",
+      "league": "soccer_spain_segunda_division",
+      "kickoff_london": "2026-12-11 19:30",
+      "selection": "Draw",
+      "book": "betway",
+      "odds": 3.75,
+      "fair": 3.844,
+      "best_ev_pct": -2.43,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Elche CF v Sevilla",
+      "market": "1X2",
+      "league": "soccer_spain_la_liga",
+      "kickoff_london": "2026-12-11 20:00",
+      "selection": "Sevilla (away)",
+      "book": "ladbrokes_uk",
+      "odds": 1.95,
+      "fair": 2.001,
+      "best_ev_pct": -2.53,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Hamburger SV v FC Schalke 04",
+      "market": "1X2",
+      "league": "soccer_germany_bundesliga",
+      "kickoff_london": "2026-12-11 19:30",
+      "selection": "Draw",
+      "book": "betfred_uk",
+      "odds": 3.6,
+      "fair": 3.711,
+      "best_ev_pct": -2.99,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Auxerre v Toulouse",
+      "market": "1X2",
+      "league": "soccer_france_ligue_one",
+      "kickoff_london": "2026-12-11 19:45",
+      "selection": "Draw",
+      "book": "betway",
+      "odds": 3.75,
+      "fair": 3.871,
+      "best_ev_pct": -3.13,
+      "core_bar_pct": 3.0
+    }
+  ]
 }

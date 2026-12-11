@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 299.1,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-10 22:36",
+  "updated_london": "2026-12-11 18:51",
   "bets": [
     {
       "id": "PB0001",
@@ -445,6 +445,37 @@
       "hedge_lay_scan_london": "2026-12-10 18:55",
       "hedge_mins_before_ko": 64,
       "hedge_note": null
+    },
+    {
+      "id": "PB0012",
+      "date": "2026-12-11",
+      "tier": "learning",
+      "event": "Udinese v Frosinone",
+      "event_id": "1b63a3566be0565c98f62582f98a34e3",
+      "league": "soccer_italy_serie_a",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Udinese (home)",
+      "kickoff_london": "2026-12-11 19:45",
+      "book": "livescorebet",
+      "odds": 3.05,
+      "fair": 3.01,
+      "p_est": 0.3323,
+      "ev": 0.0134,
+      "ev_pct": 1.34,
+      "core_bar_pct": 3.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-11 18:51",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "days": [
@@ -656,12 +687,12 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": -0.9,
+    "day_pnl": 0,
     "day_limit": -15.0,
     "week_pnl": -0.9,
     "week_limit": -30.0,
