@@ -1,518 +1,840 @@
 {
- "date": "2026-12-12",
- "day": "Saturday",
- "status": "planned",
- "headline": "No paper bets yet today; pre-kick-off scans at 11:45, 13:45, 16:45, 18:45 London.",
- "summary": "Plan built 07:32 London. 79 football fixtures today. Early prices show no value so no credits spent; bets are logged by the pre-kick-off scans. Model estimates. Practice money only.",
- "matched_betting": [],
- "extra_place": [
-  {
-   "time": "12:40",
-   "race": "Cheltenham Michael Eakins Senior Novices' Limited Handicap Steeple Chase (GBB Race)",
-   "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "2 places at 1/4 (5 to 7 runners)",
-   "runners": "7 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "12:57",
-   "race": "Doncaster bet365 Pennine Handicap Steeple Chase (GBB Race)",
-   "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "2 places at 1/4 (5 to 7 runners)",
-   "runners": "7 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "13:05",
-   "race": "Fairyhouse William Hill Challenge Series Handicap Hurdle",
-   "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
-   "runners": "19 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "13:15",
-   "race": "Cheltenham Quintessentially Mares' Handicap Steeple Chase (Challenger Mares' Steeple Chase Series Qualifier) (GBB Race)",
-   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
-   "runners": "13 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "13:22",
-   "race": "Lingfield Download The At The Races App Novices' Limited Handicap Hurdle Race",
-   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
-   "runners": "15 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "14:10",
-   "race": "Fairyhouse William Hill Challenge Series Handicap Hurdle (Div I)",
-   "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
-   "runners": "19 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "14:47",
-   "race": "Fairyhouse William Hill Challenge Series Handicap Hurdle (Div II)",
-   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
-   "runners": "19 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "15:10",
-   "race": "Newcastle (AW) Make The Move To Midnite Handicap Stakes",
-   "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
-   "runners": "14 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  },
-  {
-   "time": "18:00",
-   "race": "Wolverhampton (AW) AW Trials Day - Lingfield 2nd Jan 2027 Handicap Stakes",
-   "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
-   "standard": "2 places at 1/4 (5 to 7 runners)",
-   "runners": "7 runners",
-   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
-   "source": "kickthebookies.com extra-places tracker",
-   "fetched_london": "07:32"
-  }
- ],
- "football_fixtures": [
-  {
-   "kickoff_london": "12:00",
-   "league": "germany bundesliga2",
-   "event": "Eintracht Braunschweig v Karlsruher SC"
-  },
-  {
-   "kickoff_london": "12:00",
-   "league": "germany bundesliga2",
-   "event": "Holstein Kiel v Hannover 96"
-  },
-  {
-   "kickoff_london": "12:00",
-   "league": "germany bundesliga2",
-   "event": "Hertha Berlin v SV Darmstadt 98"
-  },
-  {
-   "kickoff_london": "12:30",
-   "league": "efl champ",
-   "event": "Preston North End v Middlesbrough"
-  },
-  {
-   "kickoff_london": "12:30",
-   "league": "efl champ",
-   "event": "Queens Park Rangers v Watford"
-  },
-  {
-   "kickoff_london": "12:30",
-   "league": "efl champ",
-   "event": "Stoke City v West Bromwich Albion"
-  },
-  {
-   "kickoff_london": "12:30",
-   "league": "england league1",
-   "event": "Burton Albion v Reading"
-  },
-  {
-   "kickoff_london": "12:30",
-   "league": "england league1",
-   "event": "Stevenage v Stockport County FC"
-  },
-  {
-   "kickoff_london": "12:30",
-   "league": "england league2",
-   "event": "Chesterfield FC v Grimsby Town"
-  },
-  {
-   "kickoff_london": "12:30",
-   "league": "england league2",
-   "event": "Tranmere Rovers v York City"
-  },
-  {
-   "kickoff_london": "13:00",
-   "league": "spain la liga",
-   "event": "Levante v Alav\u00e9s"
-  },
-  {
-   "kickoff_london": "13:00",
-   "league": "spain segunda division",
-   "event": "Legan\u00e9s v AD Ceuta FC"
-  },
-  {
-   "kickoff_london": "13:00",
-   "league": "france ligue two",
-   "event": "Red Star v Grenoble"
-  },
-  {
-   "kickoff_london": "13:00",
-   "league": "france ligue two",
-   "event": "Pau FC v Saint Etienne"
-  },
-  {
-   "kickoff_london": "14:00",
-   "league": "italy serie a",
-   "event": "Cagliari v Venezia"
-  },
-  {
-   "kickoff_london": "14:00",
-   "league": "italy serie b",
-   "event": "Pisa v Ascoli"
-  },
-  {
-   "kickoff_london": "14:00",
-   "league": "italy serie b",
-   "event": "Mantova v Benevento"
-  },
-  {
-   "kickoff_london": "14:00",
-   "league": "italy serie b",
-   "event": "Juve Stabia v Padova"
-  },
-  {
-   "kickoff_london": "14:30",
-   "league": "germany bundesliga",
-   "event": "1. FC K\u00f6ln v RB Leipzig"
-  },
-  {
-   "kickoff_london": "14:30",
-   "league": "germany bundesliga",
-   "event": "Borussia Dortmund v Augsburg"
-  },
-  {
-   "kickoff_london": "14:30",
-   "league": "germany bundesliga",
-   "event": "SC Paderborn v Elversberg"
-  },
-  {
-   "kickoff_london": "14:30",
-   "league": "germany bundesliga",
-   "event": "VfB Stuttgart v Union Berlin"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "epl",
-   "event": "Fulham v Brentford"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "epl",
-   "event": "Ipswich Town v Newcastle United"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "epl",
-   "event": "Liverpool v Leeds United"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "efl champ",
-   "event": "Portsmouth v Birmingham City"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "efl champ",
-   "event": "Blackburn Rovers v Derby County"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "efl champ",
-   "event": "West Ham United v Bristol City"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "efl champ",
-   "event": "Sheffield United v Burnley"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "efl champ",
-   "event": "Cardiff City v Southampton"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "efl champ",
-   "event": "Charlton Athletic v Swansea City"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "efl champ",
-   "event": "Wolverhampton Wanderers v Millwall"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Peterborough United v Barnsley"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Oxford United v Blackpool"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Bradford City v Wimbledon"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Doncaster Rovers v Bromley FC"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Milton Keynes Dons v Cambridge United"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Huddersfield Town v Leyton Orient"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Luton v Wigan Athletic"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Mansfield Town v Wycombe Wanderers"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league1",
-   "event": "Notts County v Plymouth Argyle"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Bristol Rovers v Accrington Stanley"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Barnet v Northampton Town"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Cheltenham Town v Crewe Alexandra"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Salford City v Colchester United"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Crawley Town v Newport County"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Exeter City v Rochdale"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Fleetwood Town v Swindon Town"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Oldham Athletic v Gillingham"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Shrewsbury Town v Port Vale"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "england league2",
-   "event": "Rotherham United v Walsall"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "spl",
-   "event": "Falkirk F.C. v Aberdeen"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "spl",
-   "event": "Kilmarnock v Dundee FC"
-  },
-  {
-   "kickoff_london": "15:00",
-   "league": "spl",
-   "event": "Dundee United v St Mirren"
-  },
-  {
-   "kickoff_london": "15:15",
-   "league": "spain la liga",
-   "event": "Villarreal v Rayo Vallecano"
-  },
-  {
-   "kickoff_london": "15:15",
-   "league": "spain segunda division",
-   "event": "C\u00e1diz CF v Sabadell FC"
-  },
-  {
-   "kickoff_london": "15:30",
-   "league": "netherlands eredivisie",
-   "event": "FC Utrecht v Fortuna Sittard"
-  },
-  {
-   "kickoff_london": "15:30",
-   "league": "portugal primeira liga",
-   "event": "Estoril v Santa Clara"
-  },
-  {
-   "kickoff_london": "16:15",
-   "league": "france ligue one",
-   "event": "Paris Saint Germain v Paris FC"
-  },
-  {
-   "kickoff_london": "16:15",
-   "league": "italy serie b",
-   "event": "Cesena FC v Palermo"
-  },
-  {
-   "kickoff_london": "17:00",
-   "league": "italy serie a",
-   "event": "Lecce v Sassuolo"
-  },
-  {
-   "kickoff_london": "17:30",
-   "league": "epl",
-   "event": "Manchester City v Chelsea"
-  },
-  {
-   "kickoff_london": "17:30",
-   "league": "spain la liga",
-   "event": "M\u00e1laga v Barcelona"
-  },
-  {
-   "kickoff_london": "17:30",
-   "league": "germany bundesliga",
-   "event": "Borussia Monchengladbach v Eintracht Frankfurt"
-  },
-  {
-   "kickoff_london": "17:30",
-   "league": "spain segunda division",
-   "event": "Oviedo v Real Sociedad B"
-  },
-  {
-   "kickoff_london": "17:45",
-   "league": "netherlands eredivisie",
-   "event": "Heerenveen v Go Ahead Eagles"
-  },
-  {
-   "kickoff_london": "18:00",
-   "league": "portugal primeira liga",
-   "event": "CS Maritimo v Rio Ave FC"
-  },
-  {
-   "kickoff_london": "18:30",
-   "league": "italy serie b",
-   "event": "Sampdoria v Vicenza"
-  },
-  {
-   "kickoff_london": "19:00",
-   "league": "france ligue two",
-   "event": "Metz v Stade de Reims"
-  },
-  {
-   "kickoff_london": "19:30",
-   "league": "germany bundesliga2",
-   "event": "Dynamo Dresden v FC Energie Cottbus"
-  },
-  {
-   "kickoff_london": "19:45",
-   "league": "italy serie a",
-   "event": "Como v Bologna"
-  },
-  {
-   "kickoff_london": "19:45",
-   "league": "france ligue one",
-   "event": "Angers v Strasbourg"
-  },
-  {
-   "kickoff_london": "19:45",
-   "league": "france ligue one",
-   "event": "Brest v Troyes"
-  },
-  {
-   "kickoff_london": "19:45",
-   "league": "france ligue one",
-   "event": "Le Havre v Le Mans FC"
-  },
-  {
-   "kickoff_london": "19:45",
-   "league": "france ligue one",
-   "event": "Nice v RC Lens"
-  },
-  {
-   "kickoff_london": "20:00",
-   "league": "spain la liga",
-   "event": "Real Betis v Real Racing Club de Santander"
-  },
-  {
-   "kickoff_london": "20:00",
-   "league": "netherlands eredivisie",
-   "event": "FC Zwolle v Excelsior"
-  },
-  {
-   "kickoff_london": "20:00",
-   "league": "spain segunda division",
-   "event": "Las Palmas v Celta Fortuna"
-  },
-  {
-   "kickoff_london": "20:30",
-   "league": "portugal primeira liga",
-   "event": "Gil Vicente v Sporting Lisbon"
-  }
- ],
- "scan_schedule_london": [
-  "11:45",
-  "13:45",
-  "16:45",
-  "18:45"
- ],
- "checks": [
-  {
-   "area": "Offers",
-   "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed."
-  },
-  {
-   "area": "Racing",
-   "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
-  }
- ],
- "notes": [
-  "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
-  "Wallet \u00a3297.6 (\u00a3300 monthly budget). Odds API credits left: 387.",
-  "Confirm E/W terms on the bookie race page; they change during the day."
- ],
- "updated_london": "2026-12-12 07:33"
+  "date": "2026-12-12",
+  "day": "Saturday",
+  "status": "planned",
+  "headline": "1 core + 5 learning paper bets",
+  "summary": "1 core + 5 learning paper bets logged. Closest: Fleetwood Town v Swindon Town · Draw @ 4.2 (skybet) · fair 3.994 · EV +5.17% (core bar 5.0%). 1 scan(s) today, latest 2026-12-12 11:49 London, 47 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "12:40",
+      "race": "Cheltenham Michael Eakins Senior Novices' Limited Handicap Steeple Chase (GBB Race)",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "12:57",
+      "race": "Doncaster bet365 Pennine Handicap Steeple Chase (GBB Race)",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "13:05",
+      "race": "Fairyhouse William Hill Challenge Series Handicap Hurdle",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "19 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "13:15",
+      "race": "Cheltenham Quintessentially Mares' Handicap Steeple Chase (Challenger Mares' Steeple Chase Series Qualifier) (GBB Race)",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "13 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "13:22",
+      "race": "Lingfield Download The At The Races App Novices' Limited Handicap Hurdle Race",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "15 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "14:10",
+      "race": "Fairyhouse William Hill Challenge Series Handicap Hurdle (Div I)",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "19 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "14:47",
+      "race": "Fairyhouse William Hill Challenge Series Handicap Hurdle (Div II)",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "19 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "15:10",
+      "race": "Newcastle (AW) Make The Move To Midnite Handicap Stakes",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "14 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "18:00",
+      "race": "Wolverhampton (AW) AW Trials Day - Lingfield 2nd Jan 2027 Handicap Stakes",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    }
+  ],
+  "football_fixtures": [
+    {
+      "kickoff_london": "12:00",
+      "league": "germany bundesliga2",
+      "event": "Eintracht Braunschweig v Karlsruher SC"
+    },
+    {
+      "kickoff_london": "12:00",
+      "league": "germany bundesliga2",
+      "event": "Holstein Kiel v Hannover 96"
+    },
+    {
+      "kickoff_london": "12:00",
+      "league": "germany bundesliga2",
+      "event": "Hertha Berlin v SV Darmstadt 98"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "efl champ",
+      "event": "Preston North End v Middlesbrough"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "efl champ",
+      "event": "Queens Park Rangers v Watford"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "efl champ",
+      "event": "Stoke City v West Bromwich Albion"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "england league1",
+      "event": "Burton Albion v Reading"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "england league1",
+      "event": "Stevenage v Stockport County FC"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "england league2",
+      "event": "Chesterfield FC v Grimsby Town"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "england league2",
+      "event": "Tranmere Rovers v York City"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "spain la liga",
+      "event": "Levante v Alavés"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "spain segunda division",
+      "event": "Leganés v AD Ceuta FC"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "france ligue two",
+      "event": "Red Star v Grenoble"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "france ligue two",
+      "event": "Pau FC v Saint Etienne"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie a",
+      "event": "Cagliari v Venezia"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie b",
+      "event": "Pisa v Ascoli"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie b",
+      "event": "Mantova v Benevento"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie b",
+      "event": "Juve Stabia v Padova"
+    },
+    {
+      "kickoff_london": "14:30",
+      "league": "germany bundesliga",
+      "event": "1. FC Köln v RB Leipzig"
+    },
+    {
+      "kickoff_london": "14:30",
+      "league": "germany bundesliga",
+      "event": "Borussia Dortmund v Augsburg"
+    },
+    {
+      "kickoff_london": "14:30",
+      "league": "germany bundesliga",
+      "event": "SC Paderborn v Elversberg"
+    },
+    {
+      "kickoff_london": "14:30",
+      "league": "germany bundesliga",
+      "event": "VfB Stuttgart v Union Berlin"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "epl",
+      "event": "Fulham v Brentford"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "epl",
+      "event": "Ipswich Town v Newcastle United"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "epl",
+      "event": "Liverpool v Leeds United"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Portsmouth v Birmingham City"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Blackburn Rovers v Derby County"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "West Ham United v Bristol City"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Sheffield United v Burnley"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Cardiff City v Southampton"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Charlton Athletic v Swansea City"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Wolverhampton Wanderers v Millwall"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Peterborough United v Barnsley"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Oxford United v Blackpool"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Bradford City v Wimbledon"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Doncaster Rovers v Bromley FC"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Milton Keynes Dons v Cambridge United"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Huddersfield Town v Leyton Orient"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Luton v Wigan Athletic"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Mansfield Town v Wycombe Wanderers"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Notts County v Plymouth Argyle"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Bristol Rovers v Accrington Stanley"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Barnet v Northampton Town"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Cheltenham Town v Crewe Alexandra"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Salford City v Colchester United"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Crawley Town v Newport County"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Exeter City v Rochdale"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Fleetwood Town v Swindon Town"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Oldham Athletic v Gillingham"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Shrewsbury Town v Port Vale"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Rotherham United v Walsall"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "Falkirk F.C. v Aberdeen"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "Kilmarnock v Dundee FC"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "Dundee United v St Mirren"
+    },
+    {
+      "kickoff_london": "15:15",
+      "league": "spain la liga",
+      "event": "Villarreal v Rayo Vallecano"
+    },
+    {
+      "kickoff_london": "15:15",
+      "league": "spain segunda division",
+      "event": "Cádiz CF v Sabadell FC"
+    },
+    {
+      "kickoff_london": "15:30",
+      "league": "netherlands eredivisie",
+      "event": "FC Utrecht v Fortuna Sittard"
+    },
+    {
+      "kickoff_london": "15:30",
+      "league": "portugal primeira liga",
+      "event": "Estoril v Santa Clara"
+    },
+    {
+      "kickoff_london": "16:15",
+      "league": "france ligue one",
+      "event": "Paris Saint Germain v Paris FC"
+    },
+    {
+      "kickoff_london": "16:15",
+      "league": "italy serie b",
+      "event": "Cesena FC v Palermo"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "italy serie a",
+      "event": "Lecce v Sassuolo"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "epl",
+      "event": "Manchester City v Chelsea"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "spain la liga",
+      "event": "Málaga v Barcelona"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "germany bundesliga",
+      "event": "Borussia Monchengladbach v Eintracht Frankfurt"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "spain segunda division",
+      "event": "Oviedo v Real Sociedad B"
+    },
+    {
+      "kickoff_london": "17:45",
+      "league": "netherlands eredivisie",
+      "event": "Heerenveen v Go Ahead Eagles"
+    },
+    {
+      "kickoff_london": "18:00",
+      "league": "portugal primeira liga",
+      "event": "CS Maritimo v Rio Ave FC"
+    },
+    {
+      "kickoff_london": "18:30",
+      "league": "italy serie b",
+      "event": "Sampdoria v Vicenza"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "france ligue two",
+      "event": "Metz v Stade de Reims"
+    },
+    {
+      "kickoff_london": "19:30",
+      "league": "germany bundesliga2",
+      "event": "Dynamo Dresden v FC Energie Cottbus"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "italy serie a",
+      "event": "Como v Bologna"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "france ligue one",
+      "event": "Angers v Strasbourg"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "france ligue one",
+      "event": "Brest v Troyes"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "france ligue one",
+      "event": "Le Havre v Le Mans FC"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "france ligue one",
+      "event": "Nice v RC Lens"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain la liga",
+      "event": "Real Betis v Real Racing Club de Santander"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "netherlands eredivisie",
+      "event": "FC Zwolle v Excelsior"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain segunda division",
+      "event": "Las Palmas v Celta Fortuna"
+    },
+    {
+      "kickoff_london": "20:30",
+      "league": "portugal primeira liga",
+      "event": "Gil Vicente v Sporting Lisbon"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £297.6 (£300 monthly budget). Odds API credits left: 387.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-12 11:49",
+  "paper_bets": [
+    {
+      "id": "PB0013",
+      "date": "2026-12-12",
+      "tier": "core",
+      "event": "Fleetwood Town v Swindon Town",
+      "event_id": "ac99ce4455b2cac087f3493021b35cb3",
+      "league": "soccer_england_league2",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-12 15:00",
+      "book": "skybet",
+      "odds": 4.2,
+      "fair": 3.994,
+      "p_est": 0.2504,
+      "ev": 0.0517,
+      "ev_pct": 5.17,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-12 11:49",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    },
+    {
+      "id": "PB0014",
+      "date": "2026-12-12",
+      "tier": "learning",
+      "event": "Shrewsbury Town v Port Vale",
+      "event_id": "418fd862093b35d066f67f65f6e5ab0c",
+      "league": "soccer_england_league2",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Port Vale (away)",
+      "kickoff_london": "2026-12-12 15:00",
+      "book": "virginbet",
+      "odds": 2.48,
+      "fair": 2.377,
+      "p_est": 0.4207,
+      "ev": 0.0434,
+      "ev_pct": 4.34,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-12 11:49",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    },
+    {
+      "id": "PB0015",
+      "date": "2026-12-12",
+      "tier": "learning",
+      "event": "Rotherham United v Walsall",
+      "event_id": "60f6e4a301a32550f379d0825b8782bf",
+      "league": "soccer_england_league2",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Walsall (away)",
+      "kickoff_london": "2026-12-12 15:00",
+      "book": "virginbet",
+      "odds": 2.8,
+      "fair": 2.687,
+      "p_est": 0.3721,
+      "ev": 0.0419,
+      "ev_pct": 4.19,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-12 11:49",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    },
+    {
+      "id": "PB0016",
+      "date": "2026-12-12",
+      "tier": "learning",
+      "event": "Preston North End v Middlesbrough",
+      "event_id": "4a78f8f8558fc3875cacace824040b2d",
+      "league": "soccer_efl_champ",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-12 12:30",
+      "book": "skybet",
+      "odds": 5.0,
+      "fair": 4.924,
+      "p_est": 0.2031,
+      "ev": 0.0155,
+      "ev_pct": 1.55,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-12 11:49",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    },
+    {
+      "id": "PB0017",
+      "date": "2026-12-12",
+      "tier": "learning",
+      "event": "Barnet v Northampton Town",
+      "event_id": "d0a9547947ef4c068b87564afea011cb",
+      "league": "soccer_england_league2",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Barnet (home)",
+      "kickoff_london": "2026-12-12 15:00",
+      "book": "virginbet",
+      "odds": 1.68,
+      "fair": 1.664,
+      "p_est": 0.601,
+      "ev": 0.0097,
+      "ev_pct": 0.97,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-12 11:49",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    },
+    {
+      "id": "PB0018",
+      "date": "2026-12-12",
+      "tier": "learning",
+      "event": "Burton Albion v Reading",
+      "event_id": "84ed0760f119373dc77da1c712015fd3",
+      "league": "soccer_england_league1",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-12 12:30",
+      "book": "skybet",
+      "odds": 4.4,
+      "fair": 4.373,
+      "p_est": 0.2287,
+      "ev": 0.0063,
+      "ev_pct": 0.63,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-12 11:49",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Fleetwood Town v Swindon Town",
+      "market": "1X2",
+      "league": "soccer_england_league2",
+      "kickoff_london": "2026-12-12 15:00",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 4.2,
+      "fair": 3.994,
+      "best_ev_pct": 5.17,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Shrewsbury Town v Port Vale",
+      "market": "1X2",
+      "league": "soccer_england_league2",
+      "kickoff_london": "2026-12-12 15:00",
+      "selection": "Port Vale (away)",
+      "book": "virginbet",
+      "odds": 2.48,
+      "fair": 2.377,
+      "best_ev_pct": 4.34,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Rotherham United v Walsall",
+      "market": "1X2",
+      "league": "soccer_england_league2",
+      "kickoff_london": "2026-12-12 15:00",
+      "selection": "Walsall (away)",
+      "book": "virginbet",
+      "odds": 2.8,
+      "fair": 2.687,
+      "best_ev_pct": 4.19,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Preston North End v Middlesbrough",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-12 12:30",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 5.0,
+      "fair": 4.924,
+      "best_ev_pct": 1.55,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Barnet v Northampton Town",
+      "market": "1X2",
+      "league": "soccer_england_league2",
+      "kickoff_london": "2026-12-12 15:00",
+      "selection": "Barnet (home)",
+      "book": "virginbet",
+      "odds": 1.68,
+      "fair": 1.664,
+      "best_ev_pct": 0.97,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Burton Albion v Reading",
+      "market": "1X2",
+      "league": "soccer_england_league1",
+      "kickoff_london": "2026-12-12 12:30",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 4.4,
+      "fair": 4.373,
+      "best_ev_pct": 0.63,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Oldham Athletic v Gillingham",
+      "market": "1X2",
+      "league": "soccer_england_league2",
+      "kickoff_london": "2026-12-12 15:00",
+      "selection": "Gillingham (away)",
+      "book": "virginbet",
+      "odds": 3.85,
+      "fair": 3.837,
+      "best_ev_pct": 0.35,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Crawley Town v Newport County",
+      "market": "1X2",
+      "league": "soccer_england_league2",
+      "kickoff_london": "2026-12-12 15:00",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 3.7,
+      "fair": 3.688,
+      "best_ev_pct": 0.32,
+      "core_bar_pct": 5.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-12 11:49",
+      "window_london": [
+        "Sat 12 Dec 11:59",
+        "Sat 12 Dec 16:49"
+      ],
+      "credits_spent": 9,
+      "event_markets": 47,
+      "with_betfair_ref": 47,
+      "core_candidates": 1,
+      "learning_candidates": 5,
+      "best_ev_pct": 5.17
+    }
+  ],
+  "tier_counts": {
+    "core": 1,
+    "learning": 5
+  },
+  "value_picks": [
+    {
+      "event": "Fleetwood Town v Swindon Town",
+      "selection": "Draw",
+      "odds": 4.2,
+      "book": "skybet",
+      "fair": 3.994,
+      "p_est": 0.2504,
+      "ev": 0.0517,
+      "stake": "£1.50",
+      "tier": "core",
+      "min_odds": 4.19,
+      "recheck_by": "15:00",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "fetched_london": "2026-12-12 11:49"
+    }
+  ]
 }
