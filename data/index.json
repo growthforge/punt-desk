@@ -1,111 +1,118 @@
 {
-  "latest": "2026-12-11",
-  "days": [
-    {
-      "date": "2026-12-11",
-      "status": "settled",
-      "headline": "1 paper bets (0 core, 1 learning), day P&L £-1.50, wallet £297.60",
-      "bets": 1,
-      "pnl": -1.5,
-      "core_bets": 0,
-      "learning_bets": 1
-    },
-    {
-      "date": "2026-12-10",
-      "status": "settled",
-      "headline": "2 paper bets (0 core, 2 learning), day P&L £-0.90, wallet £299.10",
-      "bets": 2,
-      "pnl": -0.9,
-      "core_bets": 0,
-      "learning_bets": 2
-    },
-    {
-      "date": "2026-12-09",
-      "status": "settled",
-      "headline": "6 paper bets (0 core, 6 learning), day P&L £-0.95, wallet £100.65",
-      "bets": 6,
-      "pnl": -0.95,
-      "core_bets": 0,
-      "learning_bets": 6
-    },
-    {
-      "date": "2026-12-08",
-      "status": "settled",
-      "headline": "3 paper bets (1 core, 2 learning), day P&L £+1.60, wallet £101.60",
-      "bets": 3,
-      "pnl": 1.6,
-      "core_bets": 1,
-      "learning_bets": 2
-    },
-    {
-      "date": "2026-12-07",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-12-06",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-12-05",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-12-04",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-12-03",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-12-02",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-12-01",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-11-30",
-      "status": "settled",
-      "headline": "No value bets; Betfred offer + 10 extra-place races on watch",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-11-23",
-      "status": "settled",
-      "headline": "No paper bets, 0 P&L, wallet £100",
-      "bets": 0,
-      "pnl": 0
-    },
-    {
-      "date": "2026-11-22",
-      "status": "settled",
-      "headline": "No-value night, 0 bets (football + greyhound checks)",
-      "bets": 0,
-      "pnl": 0
-    }
-  ]
+ "latest": "2026-12-12",
+ "days": [
+  {
+   "date": "2026-12-12",
+   "status": "planned",
+   "headline": "No paper bets yet today; pre-kick-off scans at 11:45, 13:45, 16:45, 18:45 London.",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-12-11",
+   "status": "settled",
+   "headline": "1 paper bets (0 core, 1 learning), day P&L \u00a3-1.50, wallet \u00a3297.60",
+   "bets": 1,
+   "pnl": -1.5,
+   "core_bets": 0,
+   "learning_bets": 1
+  },
+  {
+   "date": "2026-12-10",
+   "status": "settled",
+   "headline": "2 paper bets (0 core, 2 learning), day P&L \u00a3-0.90, wallet \u00a3299.10",
+   "bets": 2,
+   "pnl": -0.9,
+   "core_bets": 0,
+   "learning_bets": 2
+  },
+  {
+   "date": "2026-12-09",
+   "status": "settled",
+   "headline": "6 paper bets (0 core, 6 learning), day P&L \u00a3-0.95, wallet \u00a3100.65",
+   "bets": 6,
+   "pnl": -0.95,
+   "core_bets": 0,
+   "learning_bets": 6
+  },
+  {
+   "date": "2026-12-08",
+   "status": "settled",
+   "headline": "3 paper bets (1 core, 2 learning), day P&L \u00a3+1.60, wallet \u00a3101.60",
+   "bets": 3,
+   "pnl": 1.6,
+   "core_bets": 1,
+   "learning_bets": 2
+  },
+  {
+   "date": "2026-12-07",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-12-06",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-12-05",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-12-04",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-12-03",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-12-02",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-12-01",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-11-30",
+   "status": "settled",
+   "headline": "No value bets; Betfred offer + 10 extra-place races on watch",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-11-23",
+   "status": "settled",
+   "headline": "No paper bets, 0 P&L, wallet \u00a3100",
+   "bets": 0,
+   "pnl": 0
+  },
+  {
+   "date": "2026-11-22",
+   "status": "settled",
+   "headline": "No-value night, 0 bets (football + greyhound checks)",
+   "bets": 0,
+   "pnl": 0
+  }
+ ]
 }
