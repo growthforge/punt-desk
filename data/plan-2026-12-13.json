@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-13",
+  "day": "Sunday",
+  "status": "open",
+  "headline": "No value bets yet; 78 football fixtures today, scans from 11:45; 3 extra-place races on watch",
+  "summary": "No bets yet: morning prices are not scanned (no Odds API credits spent). 78 football fixtures today (EPL 14:00 x3, 16:30 Coventry v Aston Villa; Bundesliga 14:30 and 16:30; Serie A 11:30, 14:00, 17:00). Pre-kick-off scans at 11:45, 13:45, 16:45, 18:45 London log any paper bets. 3 extra-place races are a watch list, not picks. No matched-betting offer verified on a bookie's own site today. Wallet \u00a3299.94 of \u00a3300 budget. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "12:10",
+      "race": "Navan Irish Stallion Farms EBF Handicap Hurdle",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "18 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "12:25",
+      "race": "Southwell Festive Fixtures At Southwell Racecourse Mares' Handicap Steeple Chase",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "6 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "12:40",
+      "race": "Navan Irish Stallion Farms EBF Handicap Hurdle",
+      "places": "6 places at 1/5+2 places, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "24 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    }
+  ],
+  "football_fixtures": [
+    {
+      "kickoff_london": "08:00",
+      "league": "australia aleague",
+      "event": "Western Sydney Wanderers v Wellington Phoenix FC"
+    },
+    {
+      "kickoff_london": "10:30",
+      "league": "turkey super league",
+      "event": "Kocaelispor v Genclerbirligi SK"
+    },
+    {
+      "kickoff_london": "11:15",
+      "league": "netherlands eredivisie",
+      "event": "PSV Eindhoven v SC Telstar"
+    },
+    {
+      "kickoff_london": "11:15",
+      "league": "poland ekstraklasa",
+      "event": "Korona Kielce v Jagiellonia Bia\u0142ystok"
+    },
+    {
+      "kickoff_london": "11:30",
+      "league": "italy serie a",
+      "event": "Lazio v AS Roma"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "belgium first div",
+      "event": "Anderlecht v Charleroi"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "germany bundesliga2",
+      "event": "Greuther F\u00fcrth v VfL Wolfsburg"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "germany bundesliga2",
+      "event": "VfL Bochum v 1. FC Heidenheim"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "germany bundesliga2",
+      "event": "VfL Osnabr\u00fcck v FC St. Pauli"
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "germany liga3",
+      "event": "SG Sonnenhof Gro\u00dfaspach v Alemannia Aachen"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "germany bundesliga women",
+      "event": "Union Berlin v FSV Mainz 05"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "spain la liga",
+      "event": "Atl\u00e9tico Madrid v Valencia"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "spain segunda division",
+      "event": "SD Eibar v Sporting Gij\u00f3n"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "switzerland superleague",
+      "event": "FC Luzern v Servette"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "turkey super league",
+      "event": "Goztepe v Torku Konyaspor"
+    },
+    {
+      "kickoff_london": "13:00",
+      "league": "turkey super league",
+      "event": "\u00c7aykur Rizespor v Basaksehir"
+    },
+    {
+      "kickoff_london": "13:30",
+      "league": "austria bundesliga",
+      "event": "Grazer AK v Sturm Graz"
+    },
+    {
+      "kickoff_london": "13:30",
+      "league": "austria bundesliga",
+      "event": "RB Salzburg v Wolfsberger AC"
+    },
+    {
+      "kickoff_london": "13:30",
+      "league": "netherlands eredivisie",
+      "event": "Groningen v Feyenoord"
+    },
+    {
+      "kickoff_london": "13:30",
+      "league": "netherlands eredivisie",
+      "event": "Willem II v ADO Den Haag"
+    },
+    {
+      "kickoff_london": "13:45",
+      "league": "poland ekstraklasa",
+      "event": "Cracovia Krak\u00f3w v Lech Pozna\u0144"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "efl champ",
+      "event": "Lincoln City v Norwich City"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "epl",
+      "event": "Arsenal v Bournemouth"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "epl",
+      "event": "Brighton and Hove Albion v Everton"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "epl",
+      "event": "Sunderland v Nottingham Forest"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "france ligue one",
+      "event": "Lorient v Lille"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie a",
+      "event": "Inter Milan v Torino"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie b",
+      "event": "Cremonese v Carrarese"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie b",
+      "event": "S\u00fcdtirol v Hellas Verona"
+    },
+    {
+      "kickoff_london": "14:00",
+      "league": "italy serie b",
+      "event": "Virtus Entella v Arezzo"
+    },
+    {
+      "kickoff_london": "14:30",
+      "league": "germany bundesliga",
+      "event": "FSV Mainz 05 v SC Freiburg"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "belgium first div",
+      "event": "Club Brugge v Westerlo"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "germany bundesliga women",
+      "event": "SC Freiburg v VfL Wolfsburg"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "greece super league",
+      "event": "Atromitos Athens v Olympiakos Piraeus"
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "Hearts v Motherwell"
+    },
+    {
+      "kickoff_london": "15:15",
+      "league": "spain la liga",
+      "event": "Deportivo La Coru\u00f1a v Athletic Bilbao"
+    },
+    {
+      "kickoff_london": "15:15",
+      "league": "spain segunda division",
+      "event": "Granada CF v Girona FC"
+    },
+    {
+      "kickoff_london": "15:30",
+      "league": "germany liga3",
+      "event": "FC Ingolstadt 04 v SC Fortuna K\u00f6ln"
+    },
+    {
+      "kickoff_london": "15:30",
+      "league": "portugal primeira liga",
+      "event": "Casa Pia v Nacional"
+    },
+    {
+      "kickoff_london": "15:30",
+      "league": "portugal primeira liga",
+      "event": "Moreirense FC v Famalic\u00e3o"
+    },
+    {
+      "kickoff_london": "15:30",
+      "league": "switzerland superleague",
+      "event": "FC Lugano v FC Thun"
+    },
+    {
+      "kickoff_london": "15:30",
+      "league": "switzerland superleague",
+      "event": "FC Sion v FC Basel"
+    },
+    {
+      "kickoff_london": "15:45",
+      "league": "netherlands eredivisie",
+      "event": "AZ Alkmaar v NEC Nijmegen"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "austria bundesliga",
+      "event": "LASK v Austria Wien"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "Bod\u00f8/Glimt v Sarpsborg FK"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "Fredrikstad FK v Molde"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "IK Start v Kristiansund BK"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "Lillestrom v Tromso"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "Rosenborg v KFUM"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "SK Brann v Aalesund"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "Sandefjord v V\u00e5lerenga"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "norway eliteserien",
+      "event": "Viking FK v HamKam"
+    },
+    {
+      "kickoff_london": "16:00",
+      "league": "turkey super league",
+      "event": "Fenerbahce v Trabzonspor"
+    },
+    {
+      "kickoff_london": "16:15",
+      "league": "france ligue one",
+      "event": "Rennes v AS Monaco"
+    },
+    {
+      "kickoff_london": "16:15",
+      "league": "italy serie b",
+      "event": "Avellino v Empoli"
+    },
+    {
+      "kickoff_london": "16:30",
+      "league": "epl",
+      "event": "Coventry City v Aston Villa"
+    },
+    {
+      "kickoff_london": "16:30",
+      "league": "germany bundesliga",
+      "event": "TSG Hoffenheim v Bayern Munich"
+    },
+    {
+      "kickoff_london": "16:30",
+      "league": "poland ekstraklasa",
+      "event": "GKS Katowice v Wis\u0142a Krak\u00f3w"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "greece super league",
+      "event": "AEK Athens v Volos FC"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "italy serie a",
+      "event": "Parma v Fiorentina"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "belgium first div",
+      "event": "KV Mechelen v Union Saint-Gilloise"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "germany bundesliga women",
+      "event": "VfB Stuttgart v RB Leipzig"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "greece super league",
+      "event": "PAOK Thessaloniki v Panathinaikos"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "spain la liga",
+      "event": "Real Sociedad v Getafe"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "spain segunda division",
+      "event": "C\u00f3rdoba v CD Castell\u00f3n"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "spain segunda division",
+      "event": "Mallorca v Burgos CF"
+    },
+    {
+      "kickoff_london": "18:00",
+      "league": "portugal primeira liga",
+      "event": "Vit\u00f3ria SC v Alverca"
+    },
+    {
+      "kickoff_london": "18:15",
+      "league": "belgium first div",
+      "event": "Gent v Sint Truiden"
+    },
+    {
+      "kickoff_london": "18:30",
+      "league": "germany bundesliga",
+      "event": "Werder Bremen v Bayer Leverkusen"
+    },
+    {
+      "kickoff_london": "18:30",
+      "league": "germany liga3",
+      "event": "Hansa Rostock v SC Verl"
+    },
+    {
+      "kickoff_london": "18:30",
+      "league": "italy serie b",
+      "event": "Modena v US Catanzaro 1929"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "epl",
+      "event": "Crystal Palace v Manchester United"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "netherlands eredivisie",
+      "event": "Ajax v SC Cambuur"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "france ligue one",
+      "event": "Lyon v Marseille"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "italy serie a",
+      "event": "Napoli v AC Milan"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain la liga",
+      "event": "Real Madrid v CA Osasuna"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain segunda division",
+      "event": "Real Valladolid CF v Tenerife"
+    },
+    {
+      "kickoff_london": "20:30",
+      "league": "portugal primeira liga",
+      "event": "FC Porto v CF Estrela"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet \u00a3299.94 (\u00a3300 monthly budget). Odds API credits left: 351.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-13 07:35",
+  "paper_bets": [],
+  "closest_candidates": [],
+  "scans": [],
+  "tier_counts": {},
+  "value_picks": [],
+  "settlement": null
+}
