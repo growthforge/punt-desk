@@ -2,8 +2,8 @@
   "date": "2026-12-13",
   "day": "Sunday",
   "status": "open",
-  "headline": "0 core + 1 learning paper bets",
-  "summary": "0 core + 1 learning paper bets logged. Closest: Arsenal v Bournemouth · Bournemouth (away) @ 5.6 (grosvenor) · fair 5.545 · EV +1.00% (core bar 3.0%). 1 scan(s) today, latest 2026-12-13 11:50 London, 18 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "headline": "0 core + 2 learning paper bets",
+  "summary": "0 core + 2 learning paper bets logged. Closest: FC Porto v CF Estrela · FC Porto (home) @ 1.17 (ladbrokes_uk) · fair 1.156 · EV +1.25% (core bar 5.0%). 3 scan(s) today, latest 2026-12-13 16:55 London, 13 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -550,7 +550,7 @@
     "Wallet £299.94 (£300 monthly budget). Odds API credits left: 351.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-13 11:50",
+  "updated_london": "2026-12-13 16:55",
   "paper_bets": [
     {
       "id": "PB0023",
@@ -582,104 +582,135 @@
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0
+    },
+    {
+      "id": "PB0024",
+      "date": "2026-12-13",
+      "tier": "learning",
+      "event": "FC Porto v CF Estrela",
+      "event_id": "42c4e357e6ddcbfa0323f47bdd473cc4",
+      "league": "soccer_portugal_primeira_liga",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "FC Porto (home)",
+      "kickoff_london": "2026-12-13 20:30",
+      "book": "ladbrokes_uk",
+      "odds": 1.17,
+      "fair": 1.156,
+      "p_est": 0.8654,
+      "ev": 0.0125,
+      "ev_pct": 1.25,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-13 16:55",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "closest_candidates": [
     {
-      "event": "Arsenal v Bournemouth",
-      "market": "1X2",
-      "league": "soccer_epl",
-      "kickoff_london": "2026-12-13 14:00",
-      "selection": "Bournemouth (away)",
-      "book": "grosvenor",
-      "odds": 5.6,
-      "fair": 5.545,
-      "best_ev_pct": 1.0,
-      "core_bar_pct": 3.0
-    },
-    {
-      "event": "Inter Milan v Torino",
-      "market": "1X2",
-      "league": "soccer_italy_serie_a",
-      "kickoff_london": "2026-12-13 14:00",
-      "selection": "Inter Milan (home)",
-      "book": "coral",
-      "odds": 1.33,
-      "fair": 1.324,
-      "best_ev_pct": 0.47,
-      "core_bar_pct": 3.0
-    },
-    {
-      "event": "Lincoln City v Norwich City",
-      "market": "1X2",
-      "league": "soccer_efl_champ",
-      "kickoff_london": "2026-12-13 14:00",
-      "selection": "Norwich City (away)",
-      "book": "betfred_uk",
-      "odds": 2.15,
-      "fair": 2.149,
-      "best_ev_pct": 0.04,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Moreirense FC v Famalicão",
+      "event": "FC Porto v CF Estrela",
       "market": "1X2",
       "league": "soccer_portugal_primeira_liga",
-      "kickoff_london": "2026-12-13 15:30",
-      "selection": "Moreirense FC (home)",
-      "book": "grosvenor",
-      "odds": 3.0,
-      "fair": 3.003,
-      "best_ev_pct": -0.09,
+      "kickoff_london": "2026-12-13 20:30",
+      "selection": "FC Porto (home)",
+      "book": "ladbrokes_uk",
+      "odds": 1.17,
+      "fair": 1.156,
+      "best_ev_pct": 1.25,
       "core_bar_pct": 5.0
     },
     {
-      "event": "Hearts v Motherwell",
+      "event": "Real Madrid v CA Osasuna",
       "market": "1X2",
-      "league": "soccer_spl",
-      "kickoff_london": "2026-12-13 15:00",
-      "selection": "Hearts (home)",
+      "league": "soccer_spain_la_liga",
+      "kickoff_london": "2026-12-13 20:00",
+      "selection": "Real Madrid (home)",
+      "book": "ladbrokes_uk",
+      "odds": 1.14,
+      "fair": 1.139,
+      "best_ev_pct": 0.06,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Ajax v SC Cambuur",
+      "market": "1X2",
+      "league": "soccer_netherlands_eredivisie",
+      "kickoff_london": "2026-12-13 19:00",
+      "selection": "Ajax (home)",
       "book": "coral",
-      "odds": 1.44,
-      "fair": 1.448,
-      "best_ev_pct": -0.56,
+      "odds": 1.3,
+      "fair": 1.318,
+      "best_ev_pct": -1.38,
       "core_bar_pct": 5.0
     },
     {
-      "event": "Brighton and Hove Albion v Everton",
+      "event": "Crystal Palace v Manchester United",
       "market": "1X2",
       "league": "soccer_epl",
-      "kickoff_london": "2026-12-13 14:00",
+      "kickoff_london": "2026-12-13 19:00",
       "selection": "Draw",
       "book": "unibet_uk",
       "odds": 3.9,
-      "fair": 3.923,
-      "best_ev_pct": -0.58,
+      "fair": 3.975,
+      "best_ev_pct": -1.88,
       "core_bar_pct": 3.0
     },
     {
-      "event": "Groningen v Feyenoord",
+      "event": "Lyon v Marseille",
       "market": "1X2",
-      "league": "soccer_netherlands_eredivisie",
-      "kickoff_london": "2026-12-13 13:30",
+      "league": "soccer_france_ligue_one",
+      "kickoff_london": "2026-12-13 19:45",
       "selection": "Draw",
-      "book": "unibet_uk",
-      "odds": 4.0,
-      "fair": 4.032,
-      "best_ev_pct": -0.78,
+      "book": "boylesports",
+      "odds": 3.5,
+      "fair": 3.572,
+      "best_ev_pct": -2.03,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Napoli v AC Milan",
+      "market": "1X2",
+      "league": "soccer_italy_serie_a",
+      "kickoff_london": "2026-12-13 19:45",
+      "selection": "Draw",
+      "book": "betfred_uk",
+      "odds": 3.5,
+      "fair": 3.574,
+      "best_ev_pct": -2.08,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Vitória SC v Alverca",
+      "market": "1X2",
+      "league": "soccer_portugal_primeira_liga",
+      "kickoff_london": "2026-12-13 18:00",
+      "selection": "Draw",
+      "book": "coral",
+      "odds": 3.5,
+      "fair": 3.589,
+      "best_ev_pct": -2.48,
       "core_bar_pct": 5.0
     },
     {
-      "event": "Coventry City v Aston Villa",
+      "event": "Córdoba v CD Castellón",
       "market": "1X2",
-      "league": "soccer_epl",
-      "kickoff_london": "2026-12-13 16:30",
-      "selection": "Aston Villa (away)",
-      "book": "betfred_uk",
-      "odds": 1.95,
-      "fair": 1.972,
-      "best_ev_pct": -1.1,
-      "core_bar_pct": 3.0
+      "league": "soccer_spain_segunda_division",
+      "kickoff_london": "2026-12-13 17:30",
+      "selection": "CD Castellón (away)",
+      "book": "betway",
+      "odds": 2.4,
+      "fair": 2.466,
+      "best_ev_pct": -2.69,
+      "core_bar_pct": 5.0
     }
   ],
   "scans": [
@@ -695,11 +726,37 @@
       "core_candidates": 0,
       "learning_candidates": 1,
       "best_ev_pct": 1.0
+    },
+    {
+      "scan_london": "2026-12-13 13:58",
+      "window_london": [
+        "Sun 13 Dec 14:07",
+        "Sun 13 Dec 18:57"
+      ],
+      "credits_spent": 8,
+      "event_markets": 13,
+      "with_betfair_ref": 13,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -0.39
+    },
+    {
+      "scan_london": "2026-12-13 16:55",
+      "window_london": [
+        "Sun 13 Dec 17:04",
+        "Sun 13 Dec 21:54"
+      ],
+      "credits_spent": 9,
+      "event_markets": 13,
+      "with_betfair_ref": 13,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 1.25
     }
   ],
   "tier_counts": {
     "core": 0,
-    "learning": 1
+    "learning": 2
   },
   "value_picks": [],
   "settlement": null
