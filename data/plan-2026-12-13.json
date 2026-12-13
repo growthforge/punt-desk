@@ -1,9 +1,9 @@
 {
   "date": "2026-12-13",
   "day": "Sunday",
-  "status": "open",
-  "headline": "0 core + 2 learning paper bets",
-  "summary": "0 core + 2 learning paper bets logged. Closest: FC Porto v CF Estrela · FC Porto (home) @ 1.17 (ladbrokes_uk) · fair 1.156 · EV +1.25% (core bar 5.0%). 3 scan(s) today, latest 2026-12-13 16:55 London, 13 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "status": "settled",
+  "headline": "2 paper bets (0 core, 2 learning), day P&L £-1.25, wallet £298.69",
+  "summary": "0 core + 2 learning paper bets logged. Closest: FC Porto v CF Estrela · FC Porto (home) @ 1.18 (ladbrokes_uk) · fair 1.156 · EV +2.12% (core bar 5.0%). 4 scan(s) today, latest 2026-12-13 18:53 London, 5 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -550,7 +550,7 @@
     "Wallet £299.94 (£300 monthly budget). Odds API credits left: 351.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-13 16:55",
+  "updated_london": "2026-12-13 22:45",
   "paper_bets": [
     {
       "id": "PB0023",
@@ -573,15 +573,24 @@
       "stake": 1.5,
       "fetched_london": "2026-12-13 11:50",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1.5,
+      "closing_fair": 5.545,
+      "clv": 0.0099,
+      "result_source": "ESPN eng.1",
+      "score": "4-1",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2026-12-13 22:45",
+      "closing_scan_london": "2026-12-13 11:50",
+      "hedge_pnl": -0.0247,
+      "hedge_lay_odds": 5.6,
+      "hedge_lay_stake": 1.505,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-13 11:50",
+      "hedge_mins_before_ko": 129,
+      "hedge_note": null
     },
     {
       "id": "PB0024",
@@ -604,15 +613,24 @@
       "stake": 1.5,
       "fetched_london": "2026-12-13 16:55",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.25,
+      "closing_fair": 1.156,
+      "clv": 0.0121,
+      "result_source": "ESPN por.1",
+      "score": "3-2",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2026-12-13 22:45",
+      "closing_scan_london": "2026-12-13 18:53",
+      "hedge_pnl": 0.0087,
+      "hedge_lay_odds": 1.16,
+      "hedge_lay_stake": 1.539,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-13 18:53",
+      "hedge_mins_before_ko": 96,
+      "hedge_note": null
     }
   ],
   "closest_candidates": [
@@ -623,9 +641,9 @@
       "kickoff_london": "2026-12-13 20:30",
       "selection": "FC Porto (home)",
       "book": "ladbrokes_uk",
-      "odds": 1.17,
+      "odds": 1.18,
       "fair": 1.156,
-      "best_ev_pct": 1.25,
+      "best_ev_pct": 2.12,
       "core_bar_pct": 5.0
     },
     {
@@ -636,32 +654,20 @@
       "selection": "Real Madrid (home)",
       "book": "ladbrokes_uk",
       "odds": 1.14,
-      "fair": 1.139,
-      "best_ev_pct": 0.06,
+      "fair": 1.141,
+      "best_ev_pct": -0.11,
       "core_bar_pct": 3.0
     },
     {
-      "event": "Ajax v SC Cambuur",
+      "event": "Napoli v AC Milan",
       "market": "1X2",
-      "league": "soccer_netherlands_eredivisie",
-      "kickoff_london": "2026-12-13 19:00",
-      "selection": "Ajax (home)",
-      "book": "coral",
-      "odds": 1.3,
-      "fair": 1.318,
-      "best_ev_pct": -1.38,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Crystal Palace v Manchester United",
-      "market": "1X2",
-      "league": "soccer_epl",
-      "kickoff_london": "2026-12-13 19:00",
+      "league": "soccer_italy_serie_a",
+      "kickoff_london": "2026-12-13 19:45",
       "selection": "Draw",
-      "book": "unibet_uk",
-      "odds": 3.9,
-      "fair": 3.975,
-      "best_ev_pct": -1.88,
+      "book": "betfred_uk",
+      "odds": 3.5,
+      "fair": 3.564,
+      "best_ev_pct": -1.79,
       "core_bar_pct": 3.0
     },
     {
@@ -677,39 +683,15 @@
       "core_bar_pct": 3.0
     },
     {
-      "event": "Napoli v AC Milan",
-      "market": "1X2",
-      "league": "soccer_italy_serie_a",
-      "kickoff_london": "2026-12-13 19:45",
-      "selection": "Draw",
-      "book": "betfred_uk",
-      "odds": 3.5,
-      "fair": 3.574,
-      "best_ev_pct": -2.08,
-      "core_bar_pct": 3.0
-    },
-    {
-      "event": "Vitória SC v Alverca",
-      "market": "1X2",
-      "league": "soccer_portugal_primeira_liga",
-      "kickoff_london": "2026-12-13 18:00",
-      "selection": "Draw",
-      "book": "coral",
-      "odds": 3.5,
-      "fair": 3.589,
-      "best_ev_pct": -2.48,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Córdoba v CD Castellón",
+      "event": "Real Valladolid CF v Tenerife",
       "market": "1X2",
       "league": "soccer_spain_segunda_division",
-      "kickoff_london": "2026-12-13 17:30",
-      "selection": "CD Castellón (away)",
-      "book": "betway",
-      "odds": 2.4,
-      "fair": 2.466,
-      "best_ev_pct": -2.69,
+      "kickoff_london": "2026-12-13 20:00",
+      "selection": "Real Valladolid CF (home)",
+      "book": "grosvenor",
+      "odds": 1.82,
+      "fair": 1.889,
+      "best_ev_pct": -3.64,
       "core_bar_pct": 5.0
     }
   ],
@@ -752,6 +734,19 @@
       "core_candidates": 0,
       "learning_candidates": 1,
       "best_ev_pct": 1.25
+    },
+    {
+      "scan_london": "2026-12-13 18:53",
+      "window_london": [
+        "Sun 13 Dec 19:02",
+        "Sun 13 Dec 23:52"
+      ],
+      "credits_spent": 5,
+      "event_markets": 5,
+      "with_betfair_ref": 5,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 2.12
     }
   ],
   "tier_counts": {
@@ -759,5 +754,73 @@
     "learning": 2
   },
   "value_picks": [],
-  "settlement": null
+  "settlement": {
+    "settled_london": "2026-12-13 22:45",
+    "day_pnl": -1.25,
+    "wallet_balance": 298.69,
+    "tiers": {
+      "core": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "learning": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "won": 1,
+        "lost": 1,
+        "staked": 3.0,
+        "pnl": -1.25,
+        "roi_pct": -41.7,
+        "avg_clv_pct": 1.1,
+        "clv_n": 2
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 3,
+        "settled": 3,
+        "open": 0,
+        "won": 2,
+        "lost": 1,
+        "staked": 4.7,
+        "pnl": 4.86,
+        "roi_pct": 103.4,
+        "avg_clv_pct": 4.97,
+        "clv_n": 3
+      },
+      "learning": {
+        "bets": 21,
+        "settled": 21,
+        "open": 0,
+        "won": 8,
+        "lost": 13,
+        "staked": 23.5,
+        "pnl": -5.52,
+        "roi_pct": -23.5,
+        "avg_clv_pct": 1.5,
+        "clv_n": 21
+      },
+      "back_to_lay": {
+        "bets": 24,
+        "settled": 24,
+        "missing_lay": 0,
+        "total_hedged_pnl": -0.0516,
+        "avg_hedged_pnl": -0.0022,
+        "unhedged_pnl_same_bets": -0.66,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+  }
 }
