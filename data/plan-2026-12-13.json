@@ -2,8 +2,8 @@
   "date": "2026-12-13",
   "day": "Sunday",
   "status": "open",
-  "headline": "No value bets yet; 78 football fixtures today, scans from 11:45; 13 extra-place races on watch",
-  "summary": "No bets yet: morning prices are not scanned (no Odds API credits spent). 78 football fixtures today (EPL 14:00 x3, 16:30 Coventry v Aston Villa; Bundesliga 14:30 and 16:30; Serie A 11:30, 14:00, 17:00). Pre-kick-off scans at 11:45, 13:45, 16:45, 18:45 London log any paper bets. 13 extra-place races are a watch list, not picks. No matched-betting offer verified on a bookie's own site today. Wallet \u00a3299.94 of \u00a3300 budget. Model estimates. Practice money only.",
+  "headline": "0 core + 1 learning paper bets",
+  "summary": "0 core + 1 learning paper bets logged. Closest: Arsenal v Bournemouth · Bournemouth (away) @ 5.6 (grosvenor) · fair 5.545 · EV +1.00% (core bar 3.0%). 1 scan(s) today, latest 2026-12-13 11:50 London, 18 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -156,7 +156,7 @@
     {
       "kickoff_london": "11:15",
       "league": "poland ekstraklasa",
-      "event": "Korona Kielce v Jagiellonia Bia\u0142ystok"
+      "event": "Korona Kielce v Jagiellonia Białystok"
     },
     {
       "kickoff_london": "11:30",
@@ -171,7 +171,7 @@
     {
       "kickoff_london": "12:30",
       "league": "germany bundesliga2",
-      "event": "Greuther F\u00fcrth v VfL Wolfsburg"
+      "event": "Greuther Fürth v VfL Wolfsburg"
     },
     {
       "kickoff_london": "12:30",
@@ -181,12 +181,12 @@
     {
       "kickoff_london": "12:30",
       "league": "germany bundesliga2",
-      "event": "VfL Osnabr\u00fcck v FC St. Pauli"
+      "event": "VfL Osnabrück v FC St. Pauli"
     },
     {
       "kickoff_london": "12:30",
       "league": "germany liga3",
-      "event": "SG Sonnenhof Gro\u00dfaspach v Alemannia Aachen"
+      "event": "SG Sonnenhof Großaspach v Alemannia Aachen"
     },
     {
       "kickoff_london": "13:00",
@@ -196,12 +196,12 @@
     {
       "kickoff_london": "13:00",
       "league": "spain la liga",
-      "event": "Atl\u00e9tico Madrid v Valencia"
+      "event": "Atlético Madrid v Valencia"
     },
     {
       "kickoff_london": "13:00",
       "league": "spain segunda division",
-      "event": "SD Eibar v Sporting Gij\u00f3n"
+      "event": "SD Eibar v Sporting Gijón"
     },
     {
       "kickoff_london": "13:00",
@@ -216,7 +216,7 @@
     {
       "kickoff_london": "13:00",
       "league": "turkey super league",
-      "event": "\u00c7aykur Rizespor v Basaksehir"
+      "event": "Çaykur Rizespor v Basaksehir"
     },
     {
       "kickoff_london": "13:30",
@@ -241,7 +241,7 @@
     {
       "kickoff_london": "13:45",
       "league": "poland ekstraklasa",
-      "event": "Cracovia Krak\u00f3w v Lech Pozna\u0144"
+      "event": "Cracovia Kraków v Lech Poznań"
     },
     {
       "kickoff_london": "14:00",
@@ -281,7 +281,7 @@
     {
       "kickoff_london": "14:00",
       "league": "italy serie b",
-      "event": "S\u00fcdtirol v Hellas Verona"
+      "event": "Südtirol v Hellas Verona"
     },
     {
       "kickoff_london": "14:00",
@@ -316,7 +316,7 @@
     {
       "kickoff_london": "15:15",
       "league": "spain la liga",
-      "event": "Deportivo La Coru\u00f1a v Athletic Bilbao"
+      "event": "Deportivo La Coruña v Athletic Bilbao"
     },
     {
       "kickoff_london": "15:15",
@@ -326,7 +326,7 @@
     {
       "kickoff_london": "15:30",
       "league": "germany liga3",
-      "event": "FC Ingolstadt 04 v SC Fortuna K\u00f6ln"
+      "event": "FC Ingolstadt 04 v SC Fortuna Köln"
     },
     {
       "kickoff_london": "15:30",
@@ -336,7 +336,7 @@
     {
       "kickoff_london": "15:30",
       "league": "portugal primeira liga",
-      "event": "Moreirense FC v Famalic\u00e3o"
+      "event": "Moreirense FC v Famalicão"
     },
     {
       "kickoff_london": "15:30",
@@ -361,7 +361,7 @@
     {
       "kickoff_london": "16:00",
       "league": "norway eliteserien",
-      "event": "Bod\u00f8/Glimt v Sarpsborg FK"
+      "event": "Bodø/Glimt v Sarpsborg FK"
     },
     {
       "kickoff_london": "16:00",
@@ -391,7 +391,7 @@
     {
       "kickoff_london": "16:00",
       "league": "norway eliteserien",
-      "event": "Sandefjord v V\u00e5lerenga"
+      "event": "Sandefjord v Vålerenga"
     },
     {
       "kickoff_london": "16:00",
@@ -426,7 +426,7 @@
     {
       "kickoff_london": "16:30",
       "league": "poland ekstraklasa",
-      "event": "GKS Katowice v Wis\u0142a Krak\u00f3w"
+      "event": "GKS Katowice v Wisła Kraków"
     },
     {
       "kickoff_london": "17:00",
@@ -461,7 +461,7 @@
     {
       "kickoff_london": "17:30",
       "league": "spain segunda division",
-      "event": "C\u00f3rdoba v CD Castell\u00f3n"
+      "event": "Córdoba v CD Castellón"
     },
     {
       "kickoff_london": "17:30",
@@ -471,7 +471,7 @@
     {
       "kickoff_london": "18:00",
       "league": "portugal primeira liga",
-      "event": "Vit\u00f3ria SC v Alverca"
+      "event": "Vitória SC v Alverca"
     },
     {
       "kickoff_london": "18:15",
@@ -547,14 +547,160 @@
   ],
   "notes": [
     "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
-    "Wallet \u00a3299.94 (\u00a3300 monthly budget). Odds API credits left: 351.",
+    "Wallet £299.94 (£300 monthly budget). Odds API credits left: 351.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-13 07:35",
-  "paper_bets": [],
-  "closest_candidates": [],
-  "scans": [],
-  "tier_counts": {},
+  "updated_london": "2026-12-13 11:50",
+  "paper_bets": [
+    {
+      "id": "PB0023",
+      "date": "2026-12-13",
+      "tier": "learning",
+      "event": "Arsenal v Bournemouth",
+      "event_id": "2c8e89da011b4cea07b855999e1af51d",
+      "league": "soccer_epl",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Bournemouth (away)",
+      "kickoff_london": "2026-12-13 14:00",
+      "book": "grosvenor",
+      "odds": 5.6,
+      "fair": 5.545,
+      "p_est": 0.1803,
+      "ev": 0.01,
+      "ev_pct": 1.0,
+      "core_bar_pct": 3.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-13 11:50",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Arsenal v Bournemouth",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2026-12-13 14:00",
+      "selection": "Bournemouth (away)",
+      "book": "grosvenor",
+      "odds": 5.6,
+      "fair": 5.545,
+      "best_ev_pct": 1.0,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Inter Milan v Torino",
+      "market": "1X2",
+      "league": "soccer_italy_serie_a",
+      "kickoff_london": "2026-12-13 14:00",
+      "selection": "Inter Milan (home)",
+      "book": "coral",
+      "odds": 1.33,
+      "fair": 1.324,
+      "best_ev_pct": 0.47,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Lincoln City v Norwich City",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-13 14:00",
+      "selection": "Norwich City (away)",
+      "book": "betfred_uk",
+      "odds": 2.15,
+      "fair": 2.149,
+      "best_ev_pct": 0.04,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Moreirense FC v Famalicão",
+      "market": "1X2",
+      "league": "soccer_portugal_primeira_liga",
+      "kickoff_london": "2026-12-13 15:30",
+      "selection": "Moreirense FC (home)",
+      "book": "grosvenor",
+      "odds": 3.0,
+      "fair": 3.003,
+      "best_ev_pct": -0.09,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Hearts v Motherwell",
+      "market": "1X2",
+      "league": "soccer_spl",
+      "kickoff_london": "2026-12-13 15:00",
+      "selection": "Hearts (home)",
+      "book": "coral",
+      "odds": 1.44,
+      "fair": 1.448,
+      "best_ev_pct": -0.56,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Brighton and Hove Albion v Everton",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2026-12-13 14:00",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 3.9,
+      "fair": 3.923,
+      "best_ev_pct": -0.58,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Groningen v Feyenoord",
+      "market": "1X2",
+      "league": "soccer_netherlands_eredivisie",
+      "kickoff_london": "2026-12-13 13:30",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 4.0,
+      "fair": 4.032,
+      "best_ev_pct": -0.78,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Coventry City v Aston Villa",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2026-12-13 16:30",
+      "selection": "Aston Villa (away)",
+      "book": "betfred_uk",
+      "odds": 1.95,
+      "fair": 1.972,
+      "best_ev_pct": -1.1,
+      "core_bar_pct": 3.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-13 11:50",
+      "window_london": [
+        "Sun 13 Dec 11:59",
+        "Sun 13 Dec 16:49"
+      ],
+      "credits_spent": 9,
+      "event_markets": 18,
+      "with_betfair_ref": 18,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 1.0
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 1
+  },
   "value_picks": [],
   "settlement": null
 }
