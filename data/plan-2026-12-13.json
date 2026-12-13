@@ -2,8 +2,8 @@
   "date": "2026-12-13",
   "day": "Sunday",
   "status": "open",
-  "headline": "No value bets yet; 78 football fixtures today, scans from 11:45; 3 extra-place races on watch",
-  "summary": "No bets yet: morning prices are not scanned (no Odds API credits spent). 78 football fixtures today (EPL 14:00 x3, 16:30 Coventry v Aston Villa; Bundesliga 14:30 and 16:30; Serie A 11:30, 14:00, 17:00). Pre-kick-off scans at 11:45, 13:45, 16:45, 18:45 London log any paper bets. 3 extra-place races are a watch list, not picks. No matched-betting offer verified on a bookie's own site today. Wallet \u00a3299.94 of \u00a3300 budget. Model estimates. Practice money only.",
+  "headline": "No value bets yet; 78 football fixtures today, scans from 11:45; 13 extra-place races on watch",
+  "summary": "No bets yet: morning prices are not scanned (no Odds API credits spent). 78 football fixtures today (EPL 14:00 x3, 16:30 Coventry v Aston Villa; Bundesliga 14:30 and 16:30; Serie A 11:30, 14:00, 17:00). Pre-kick-off scans at 11:45, 13:45, 16:45, 18:45 London log any paper bets. 13 extra-place races are a watch list, not picks. No matched-betting offer verified on a bookie's own site today. Wallet \u00a3299.94 of \u00a3300 budget. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -32,6 +32,106 @@
       "places": "6 places at 1/5+2 places, at 1/5 not 1/4",
       "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
       "runners": "24 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "13:10",
+      "race": "Navan Irish Stallion Farms EBF Handicap Hurdle",
+      "places": "",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "14 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "13:33",
+      "race": "Carlisle John Budden Memorial Handicap Steeple Chase (Go North One Man Series Qualifier) (GBB Race)",
+      "places": "",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "13:51",
+      "race": "Wincanton Thatchers Gold Handicap Hurdle Race",
+      "places": "",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "13:59",
+      "race": "Southwell Book The Bistro In Sherwoods Restaurant Handicap Hurdle Race",
+      "places": "",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "14:08",
+      "race": "Carlisle PricedUp Boosted Prices Daily Handicap Hurdle Race (Go North Cab On Target Series Qualifier)",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "14:17",
+      "race": "Navan Irish Stallion Farms EBF Handicap Steeplechase",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "17 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "14:26",
+      "race": "Wincanton South West Tyres Bruton Cup Handicap Hurdle Race (Challenger Two Mile Hurdle Series Qualifier)",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "14:34",
+      "race": "Southwell Southwell Racecourse Hospitality And Sponsorship Novices' Limited Handicap Hurdle Race",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "14:43",
+      "race": "Carlisle PricedUp BOG From 10am Handicap Steeple Chase (Go North Red Rum Series Qualifier)",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:29"
+    },
+    {
+      "time": "14:52",
+      "race": "Navan Irish Stallion Farms EBF Handicap Steeplechase",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "13 runners",
       "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
       "source": "kickthebookies.com extra-places tracker",
       "fetched_london": "07:29"
