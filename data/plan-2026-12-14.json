@@ -1,9 +1,9 @@
 {
   "date": "2026-12-14",
   "day": "Monday",
-  "status": "open",
-  "headline": "Morning plan: no value call yet; 6 extra-place races on watch",
-  "summary": "No odds fetched this morning (budget 0), so no value call yet. 12 football fixtures on the free list (7 in scanned competitions), kick-offs 17:00 to 23:00 London. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. 6 extra-place races on watch. No matched-betting or free-bet offer verified on a bookie site today. Model estimates. Tracked paper bets only.",
+  "status": "settled",
+  "headline": "No paper bets, £0.00 P&L, wallet £298.69",
+  "summary": "No paper bets yet: nothing reached the +0.5% learning bar. Closest: Benfica v Braga · Benfica (home) @ 1.44 (coral) · fair 1.439 · EV +0.09% (core bar 5.0%). 3 scan(s) today, latest 2026-12-14 18:55 London, 6 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -166,7 +166,194 @@
     "No stop rule in force. New week starts Mon 14 Dec.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-14 07:35",
+  "updated_london": "2026-12-14 22:35",
   "paper_bets": [],
-  "scans": []
+  "scans": [
+    {
+      "scan_london": "2026-12-14 13:52",
+      "window_london": [
+        "Mon 14 Dec 14:02",
+        "Mon 14 Dec 18:52"
+      ],
+      "credits_spent": 1,
+      "event_markets": 1,
+      "with_betfair_ref": 1,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -2.82
+    },
+    {
+      "scan_london": "2026-12-14 16:57",
+      "window_london": [
+        "Mon 14 Dec 17:06",
+        "Mon 14 Dec 21:56"
+      ],
+      "credits_spent": 6,
+      "event_markets": 7,
+      "with_betfair_ref": 7,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -0.77
+    },
+    {
+      "scan_london": "2026-12-14 18:55",
+      "window_london": [
+        "Mon 14 Dec 19:05",
+        "Mon 14 Dec 23:55"
+      ],
+      "credits_spent": 6,
+      "event_markets": 6,
+      "with_betfair_ref": 6,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": 0.09
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Benfica v Braga",
+      "market": "1X2",
+      "league": "soccer_portugal_primeira_liga",
+      "kickoff_london": "2026-12-14 20:15",
+      "selection": "Benfica (home)",
+      "book": "coral",
+      "odds": 1.44,
+      "fair": 1.439,
+      "best_ev_pct": 0.09,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Hull City v Tottenham Hotspur",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2026-12-14 20:00",
+      "selection": "Tottenham Hotspur (away)",
+      "book": "unibet_uk",
+      "odds": 1.93,
+      "fair": 1.946,
+      "best_ev_pct": -0.83,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Espanyol v Celta Vigo",
+      "market": "1X2",
+      "league": "soccer_spain_la_liga",
+      "kickoff_london": "2026-12-14 20:00",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 3.25,
+      "fair": 3.289,
+      "best_ev_pct": -1.18,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Sochaux v Montpellier",
+      "market": "1X2",
+      "league": "soccer_france_ligue_two",
+      "kickoff_london": "2026-12-14 19:45",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.4,
+      "fair": 3.457,
+      "best_ev_pct": -1.66,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Juventus v Monza",
+      "market": "1X2",
+      "league": "soccer_italy_serie_a",
+      "kickoff_london": "2026-12-14 19:45",
+      "selection": "Juventus (home)",
+      "book": "livescorebet",
+      "odds": 1.41,
+      "fair": 1.437,
+      "best_ev_pct": -1.91,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "CD Eldense v Andorra CF",
+      "market": "1X2",
+      "league": "soccer_spain_segunda_division",
+      "kickoff_london": "2026-12-14 19:30",
+      "selection": "Draw",
+      "book": "betvictor",
+      "odds": 3.2,
+      "fair": 3.332,
+      "best_ev_pct": -3.97,
+      "core_bar_pct": 5.0
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 0
+  },
+  "settlement": {
+    "settled_london": "2026-12-14 22:35",
+    "day_pnl": 0,
+    "wallet_balance": 298.69,
+    "tiers": {
+      "core": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "learning": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 3,
+        "settled": 3,
+        "open": 0,
+        "won": 2,
+        "lost": 1,
+        "staked": 4.7,
+        "pnl": 4.86,
+        "roi_pct": 103.4,
+        "avg_clv_pct": 4.97,
+        "clv_n": 3
+      },
+      "learning": {
+        "bets": 21,
+        "settled": 21,
+        "open": 0,
+        "won": 8,
+        "lost": 13,
+        "staked": 23.5,
+        "pnl": -5.52,
+        "roi_pct": -23.5,
+        "avg_clv_pct": 1.5,
+        "clv_n": 21
+      },
+      "back_to_lay": {
+        "bets": 24,
+        "settled": 24,
+        "missing_lay": 0,
+        "total_hedged_pnl": -0.0516,
+        "avg_hedged_pnl": -0.0022,
+        "unhedged_pnl_same_bets": -0.66,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+  }
 }

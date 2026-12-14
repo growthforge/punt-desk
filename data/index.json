@@ -3,10 +3,12 @@
   "days": [
     {
       "date": "2026-12-14",
-      "status": "open",
-      "headline": "Morning plan: no value call yet; 6 extra-place races on watch",
+      "status": "settled",
+      "headline": "No paper bets, £0.00 P&L, wallet £298.69",
       "bets": 0,
-      "pnl": 0
+      "pnl": 0,
+      "core_bets": 0,
+      "learning_bets": 0
     },
     {
       "date": "2026-12-13",
