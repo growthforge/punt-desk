@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-14",
+  "day": "Monday",
+  "status": "open",
+  "headline": "Morning plan: no value call yet; 6 extra-place races on watch",
+  "summary": "No odds fetched this morning (budget 0), so no value call yet. 12 football fixtures on the free list (7 in scanned competitions), kick-offs 17:00 to 23:00 London. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. 6 extra-place races on watch. No matched-betting or free-bet offer verified on a bookie site today. Model estimates. Tracked paper bets only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "12:12",
+      "race": "Lingfield (AW) All-Weather Championships Nursery Handicap Stakes",
+      "book": "Bet365, Ladbrokes, Coral, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:26"
+    },
+    {
+      "time": "12:20",
+      "race": "Naas Race Displays Handicap Steeplechase",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "5 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "20 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:26"
+    },
+    {
+      "time": "13:42",
+      "race": "Lingfield (AW) Midnite: Built For 2026 Not 2006 Handicap Stakes",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "14 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:26"
+    },
+    {
+      "time": "14:12",
+      "race": "Lingfield (AW) Midnite A Next Generation Betting App Handicap Stakes",
+      "book": "Bet365, William Hill, Unibet, BoyleSports, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:26"
+    },
+    {
+      "time": "14:42",
+      "race": "Lingfield (AW) AWC Season 14 Handicap Stakes (Div I)",
+      "book": "Bet365, William Hill, Unibet, BoyleSports, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:26"
+    },
+    {
+      "time": "15:20",
+      "race": "Naas John Thomas McNamara Series (Q.R.) Handicap Hurdle",
+      "book": "Bet365, William Hill, Unibet, Virgin Bet, BoyleSports, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:26"
+    }
+  ],
+  "value_picks": [],
+  "football_fixtures": [
+    {
+      "kickoff_london": "17:00",
+      "league": "germany bundesliga women",
+      "event": "Bayer Leverkusen v 1. FC Köln"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "greece super league",
+      "event": "AE Kifisia FC v OFI Crete"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "turkey super league",
+      "event": "Gazişehir Gaziantep v Besiktas JK"
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "italy serie a",
+      "event": "Atalanta BC v Genoa"
+    },
+    {
+      "kickoff_london": "18:00",
+      "league": "poland ekstraklasa",
+      "event": "Piast Gliwice v Zagłębie Lubin"
+    },
+    {
+      "kickoff_london": "19:30",
+      "league": "spain segunda division",
+      "event": "CD Eldense v Andorra CF"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "france ligue two",
+      "event": "Sochaux v Montpellier"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "italy serie a",
+      "event": "Juventus v Monza"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "epl",
+      "event": "Hull City v Tottenham Hotspur"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain la liga",
+      "event": "Espanyol v Celta Vigo"
+    },
+    {
+      "kickoff_london": "20:15",
+      "league": "portugal primeira liga",
+      "event": "Benfica v Braga"
+    },
+    {
+      "kickoff_london": "23:00",
+      "league": "chile campeonato",
+      "event": "Universidad Católica (CHI) v Everton de Viña del Mar"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Ledger",
+      "result": "OK: today loss £0.00 / 5u, week loss £0.00 / 10u."
+    },
+    {
+      "area": "Football",
+      "result": "Free fixture list only (Odds API events endpoint, 0 credits, fetched 07:28 London). Early prices not refreshed, so no value call."
+    },
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Bookmaker promotions pages were geo-blocked from this network (Paddy Power, Sky Bet, Betfred returned 403), so nothing was verified."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £298.69 (£300 monthly budget). Month-to-date from 10 Dec: £-1.31 (core £+3.36, learning £-4.67). Odds API credits left: 320.",
+    "No stop rule in force. New week starts Mon 14 Dec.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-14 07:35",
+  "paper_bets": [],
+  "scans": []
+}
