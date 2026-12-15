@@ -1230,9 +1230,9 @@
       "clv_n": 3
     },
     "learning": {
-      "bets": 21,
+      "bets": 24,
       "settled": 21,
-      "open": 0,
+      "open": 3,
       "won": 8,
       "lost": 13,
       "staked": 23.5,
@@ -1240,6 +1240,18 @@
       "roi_pct": -23.5,
       "avg_clv_pct": 1.5,
       "clv_n": 21
+    },
+    "daily": {
+      "bets": 0,
+      "settled": 0,
+      "open": 0,
+      "won": 0,
+      "lost": 0,
+      "staked": 0,
+      "pnl": 0,
+      "roi_pct": 0.0,
+      "avg_clv_pct": null,
+      "clv_n": 0
     },
     "back_to_lay": {
       "bets": 24,
@@ -1250,6 +1262,38 @@
       "unhedged_pnl_same_bets": -0.66,
       "commission_pct": 2.0,
       "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+    },
+    "back_to_lay_by_tier": {
+      "core": {
+        "bets": 3,
+        "settled": 3,
+        "missing_lay": 0,
+        "total_hedged_pnl": 0.1037,
+        "avg_hedged_pnl": 0.0346,
+        "unhedged_pnl_same_bets": 4.86,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "learning": {
+        "bets": 21,
+        "settled": 21,
+        "missing_lay": 0,
+        "total_hedged_pnl": -0.1553,
+        "avg_hedged_pnl": -0.0074,
+        "unhedged_pnl_same_bets": -5.52,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "daily": {
+        "bets": 0,
+        "settled": 0,
+        "missing_lay": 0,
+        "total_hedged_pnl": 0,
+        "avg_hedged_pnl": null,
+        "unhedged_pnl_same_bets": 0,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      }
     }
   },
   "bankroll": {
@@ -1267,25 +1311,42 @@
     "rules": [
       "Bankroll B = £300 a month from Thu 10 Dec 2026; unit = 1% of B (£3), recalculated only on the 1st of each month from the balance then.",
       "Top-up only on the 1st, back up to £300 (never more than £300 new money a month; none if the balance is already £300 or more).",
-      "Core: EV ≥ 3% (main football) / 5% (racing, lower leagues, props), odds ≤ 8.0, ¼ Kelly clamped to 0.5-2% of B (£1.50-£6.00), rounded down to 10p.",
-      "Learning: EV +0.5% up to the core bar, flat 0.5% of B (£1.50), max 8 a day.",
-      "Max 5% of B on one event (£15); total new stakes per day ≤ 6 units (£18); one bet per event+market.",
-      "Stop rules (settled results): day ≤ -5 units = no more bets that day; Mon-Sun week ≤ -10 units = none until Monday; month drawdown ≥ 25% of B = pause.",
+      "From Wed 16 Dec 2026 (per Hemanth: at least one bet every day, and never fewer than one every two days; £300 total, allocation up to the desk).",
+      "Core: EV ≥ 3% (main football) / 5% (racing, lower leagues, props), odds ≤ 8.0, ¼ Kelly clamped to 1-3.33% of B (£3.00-£10.00), rounded down to 10p.",
+      "Learning: EV +0.5% up to the core bar, flat 1% of B (£3.00), max 10 a day.",
+      "Daily floor: if no bet of any tier is logged for the London date by the last-chance scan (no scanned fixture kicks off later today than the next scheduled scan + 15 min; scans 11:45, 13:45, 16:45, 18:45; after 18:45 = last), log exactly one bet: the 1X2 / O-U price with a liquid Betfair reference, fresh (≤ 6 h), EV ≥ -2%, odds ≤ 4.0, kicking off in the scan window, with the highest EV (tie: shortest odds), flat £3, tier 'daily'. Stops and caps still apply.",
+      "Max 5% of B on one event (£15); at most 10 new bets a day; total new stakes per day ≤ 10 units (£30); one bet per event+market.",
+      "Stop rules (settled results): day ≤ -£20 (6.67 units) = no more bets that day; Mon-Sun week ≤ -£45 (15 units) = none until Monday; month drawdown ≥ 25% of B (£75) = pause.",
       "Fun pot: 10% of B (£30) tracked separately, accas / Lucky 15s only, max 1 unit a week. No bets yet.",
       "Back-to-lay test (paper, no extra stake): each settled bet is also scored as if laid at the last pre-kick-off Betfair lay price (2% commission, equal-profit hedge)."
     ],
     "stop_rules": {
-      "day_units": 5,
-      "week_units": 10,
-      "month_drawdown_pct": 25.0
+      "day_units": 6.6667,
+      "week_units": 15,
+      "month_drawdown_pct": 25.0,
+      "day_gbp_at_B": -20.0,
+      "week_gbp_at_B": -45.0
     },
     "staking": {
-      "core": "¼ Kelly, clamped 0.5-2% of B, down to 10p",
-      "learning": "flat 0.5% of B",
-      "learning_max_per_day": 8,
+      "core": "¼ Kelly, clamped 1-3.33% of B (£3-£10 at B=300), down to 10p",
+      "learning": "flat 1% of B (£3)",
+      "daily": "flat 1% of B (£3), at most one a day, last-chance scan only",
+      "core_min_pct": 1.0,
+      "core_max_pct": 3.3333,
+      "learning_pct": 1.0,
+      "daily_pct": 1.0,
+      "learning_max_per_day": 10,
+      "max_bets_per_day": 10,
       "event_cap_pct": 5.0,
-      "day_max_units": 6
-    }
+      "day_max_units": 10,
+      "day_max_pct_of_B": 10.0
+    },
+    "rule_changes": [
+      {
+        "date": "2026-12-16",
+        "change": "2026-12-16: daily floor + stakes £3 learning / £3–10 core, day cap £30, stops −£20/−£45/−£75, per Hemanth"
+      }
+    ]
   },
   "topups": [
     {
@@ -1333,9 +1394,9 @@
     "blocked": false,
     "reasons": [],
     "day_pnl": 0,
-    "day_limit": -15.0,
+    "day_limit": -20.0,
     "week_pnl": 0,
-    "week_limit": -30.0,
+    "week_limit": -45.0,
     "month_pnl": -1.31,
     "month_drawdown_pct": 0.4,
     "month_limit_pct": 25.0,
