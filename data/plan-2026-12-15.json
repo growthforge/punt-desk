@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-15",
+  "day": "Tuesday",
+  "status": "planned",
+  "headline": "Morning plan: no value call yet; 5 extra-place races on watch",
+  "summary": "No odds fetched this morning (budget 0), so no value call yet. 14 football fixtures on the free list (5 in scanned competitions), kick-offs 08:30 to 20:00 London. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. 5 extra-place races on watch, all at Wolverhampton (AW) from 16:30. No matched-betting or free-bet offer verified on a bookie site today. Model estimates. Tracked paper bets only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "16:30",
+      "race": "Wolverhampton (AW) AWC Apprentice Handicap Stakes",
+      "book": "BoyleSports",
+      "places": "3 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "18:30",
+      "race": "Wolverhampton (AW) All Weather Championships Handicap Stakes (Div I)",
+      "book": "Bet365, Betfred, Unibet, Midnite (4 places at 1/5); 7Bet pays 3 places at 1/4 (better fraction)",
+      "places": "4 places at 1/5+1 place",
+      "standard": "3 places at 1/5 (a handicap of 8 to 11 runners)",
+      "runners": "11 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "19:00",
+      "race": "Wolverhampton (AW) All Weather Championships Handicap Stakes (Div II)",
+      "book": "Bet365, Betfred, Unibet, Midnite",
+      "places": "4 places at 1/5+1 place",
+      "standard": "3 places at 1/5 (a handicap of 8 to 11 runners)",
+      "runners": "11 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "19:30",
+      "race": "Wolverhampton (AW) Midnite: Built For 2026 Not 2006 Handicap Stakes",
+      "book": "Bet365, William Hill, Unibet, Midnite (4 places at 1/5); Ladbrokes, Coral, 7Bet pay 3 places at 1/4 (better fraction)",
+      "places": "4 places at 1/5+1 place",
+      "standard": "3 places at 1/5 (a handicap of 8 to 11 runners)",
+      "runners": "11 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    },
+    {
+      "time": "20:00",
+      "race": "Wolverhampton (AW) AWC 14 Handicap Stakes",
+      "book": "Bet365, William Hill, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5+1 place, at 1/5 not 1/4",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "13 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:32"
+    }
+  ],
+  "football_fixtures": [
+    {
+      "kickoff_london": "08:30",
+      "league": "australia aleague",
+      "event": "Adelaide United v Brisbane Roar"
+    },
+    {
+      "kickoff_london": "14:50",
+      "league": "saudi arabia pro league",
+      "event": "Al-Hazem v Al-Qadsiah"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "saudi arabia pro league",
+      "event": "Al-Ahli v Al-Ettifaq"
+    },
+    {
+      "kickoff_london": "18:00",
+      "league": "spain copa del rey",
+      "event": "CE Europa v Málaga"
+    },
+    {
+      "kickoff_london": "18:00",
+      "league": "spain copa del rey",
+      "event": "Zamora CF v Real Betis"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "england league1",
+      "event": "Barnsley v Milton Keynes Dons"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "england league1",
+      "event": "Doncaster Rovers v Oxford United"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "england league1",
+      "event": "Peterborough United v Notts County"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "england league2",
+      "event": "Colchester United v Port Vale"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "england efl cup",
+      "event": "Manchester City v Bradford City"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "italy coppa italia",
+      "event": "Bologna v Palermo"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain copa del rey",
+      "event": "Antequera CF v Villarreal"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain copa del rey",
+      "event": "Zaragoza v Barcelona"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain copa del rey",
+      "event": "FC Cartagena v Sevilla"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Ledger",
+      "result": "OK: today loss £0.00 / 5u, week loss £0.00 / 10u."
+    },
+    {
+      "area": "Football",
+      "result": "Free fixture list only (Odds API events endpoint, 0 credits, fetched 07:32 London). Early prices not refreshed, so no value call."
+    },
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Bookmaker promotions pages were blocked from this network (Paddy Power, Sky Bet, Betfred, William Hill, bet365, Coral, BoyleSports returned 403) and the Unibet promotions list loads dynamically, so nothing was verified."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: no liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £298.69 (£300 monthly budget). Month-to-date from 10 Dec: £-1.31 (core £+3.36, learning £-4.67). Odds API credits left: 307.",
+    "No stop rule in force.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-15 07:35",
+  "value_picks": [],
+  "paper_bets": []
+}
