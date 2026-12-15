@@ -2,8 +2,8 @@
   "date": "2026-12-15",
   "day": "Tuesday",
   "status": "planned",
-  "headline": "Morning plan: no value call yet; 5 extra-place races on watch",
-  "summary": "No odds fetched this morning (budget 0), so no value call yet. 14 football fixtures on the free list (5 in scanned competitions), kick-offs 08:30 to 20:00 London. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. 5 extra-place races on watch, all at Wolverhampton (AW) from 16:30. No matched-betting or free-bet offer verified on a bookie site today. Model estimates. Tracked paper bets only.",
+  "headline": "0 core + 1 learning paper bets",
+  "summary": "0 core + 1 learning paper bets logged. Closest: Peterborough United v Notts County · Notts County (away) @ 3.0 (livescorebet) · fair 2.947 · EV +1.78% (core bar 5.0%). 1 scan(s) today, latest 2026-12-15 16:50 London, 5 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -164,7 +164,120 @@
     "No stop rule in force.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-15 07:35",
+  "updated_london": "2026-12-15 16:50",
   "value_picks": [],
-  "paper_bets": []
+  "paper_bets": [
+    {
+      "id": "PB0025",
+      "date": "2026-12-15",
+      "tier": "learning",
+      "event": "Peterborough United v Notts County",
+      "event_id": "b452ae73600e99f54b6af40e87d8aea6",
+      "league": "soccer_england_league1",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Notts County (away)",
+      "kickoff_london": "2026-12-15 19:45",
+      "book": "livescorebet",
+      "odds": 3.0,
+      "fair": 2.947,
+      "p_est": 0.3393,
+      "ev": 0.0178,
+      "ev_pct": 1.78,
+      "core_bar_pct": 5.0,
+      "stake": 1.5,
+      "fetched_london": "2026-12-15 16:50",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Peterborough United v Notts County",
+      "market": "1X2",
+      "league": "soccer_england_league1",
+      "kickoff_london": "2026-12-15 19:45",
+      "selection": "Notts County (away)",
+      "book": "livescorebet",
+      "odds": 3.0,
+      "fair": 2.947,
+      "best_ev_pct": 1.78,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Manchester City v Bradford City",
+      "market": "1X2",
+      "league": "soccer_england_efl_cup",
+      "kickoff_london": "2026-12-15 20:00",
+      "selection": "Manchester City (home)",
+      "book": "coral",
+      "odds": 1.18,
+      "fair": 1.186,
+      "best_ev_pct": -0.5,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Barnsley v Milton Keynes Dons",
+      "market": "1X2",
+      "league": "soccer_england_league1",
+      "kickoff_london": "2026-12-15 19:45",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 4.0,
+      "fair": 4.033,
+      "best_ev_pct": -0.81,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Colchester United v Port Vale",
+      "market": "1X2",
+      "league": "soccer_england_league2",
+      "kickoff_london": "2026-12-15 19:45",
+      "selection": "Port Vale (away)",
+      "book": "virginbet",
+      "odds": 2.23,
+      "fair": 2.265,
+      "best_ev_pct": -1.54,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Doncaster Rovers v Oxford United",
+      "market": "1X2",
+      "league": "soccer_england_league1",
+      "kickoff_london": "2026-12-15 19:45",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 3.75,
+      "fair": 3.87,
+      "best_ev_pct": -3.11,
+      "core_bar_pct": 5.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-15 16:50",
+      "window_london": [
+        "Tue 15 Dec 17:00",
+        "Tue 15 Dec 21:50"
+      ],
+      "credits_spent": 3,
+      "event_markets": 5,
+      "with_betfair_ref": 5,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 1.78
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 1
+  }
 }
