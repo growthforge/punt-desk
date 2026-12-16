@@ -2,8 +2,8 @@
   "date": "2026-12-16",
   "day": "Wednesday",
   "status": "planned",
-  "headline": "Morning plan: no value call yet (early prices not refreshed). 2 scanned fixtures, both EFL Cup (19:30, 20:00). 14 extra-place races on watch.",
-  "summary": "Morning plan 07:32 London. Free fixture discovery (0 credits): 26 football fixtures today, of which 2 are in scanned priority competitions: EFL Cup, Crystal Palace v Sunderland 19:30 and Liverpool v Bournemouth 20:00 London. Paper bets are logged by the scans at 11:45, 13:45, 16:45 and 18:45 London. Daily floor (first day of v5 rules): if nothing is logged by the last-chance scan, one £3 nearest-to-fair bet; both cup ties kick off after 18:45, so the 18:45 scan can be the last chance and both are likely floor candidates if their Betfair-referenced prices are within EV −2% and odds 4.0 or less (not yet checked). Model estimates. Practice money only.",
+  "headline": "1 core + 1 learning paper bets",
+  "summary": "1 core + 1 learning paper bets logged. Closest: Liverpool v Bournemouth · Bournemouth (away) @ 3.5 (skybet) · fair 3.282 · EV +6.64% (core bar 5.0%). 2 scan(s) today, latest 2026-12-16 18:50 London, 2 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -324,7 +324,147 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-16 07:32",
-  "value_picks": [],
-  "paper_bets": []
+  "updated_london": "2026-12-16 18:50",
+  "value_picks": [
+    {
+      "event": "Liverpool v Bournemouth",
+      "selection": "Bournemouth (away)",
+      "odds": 3.5,
+      "book": "skybet",
+      "fair": 3.282,
+      "p_est": 0.3047,
+      "ev": 0.0664,
+      "stake": "£3.00",
+      "tier": "core",
+      "min_odds": 3.45,
+      "recheck_by": "20:00",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "fetched_london": "2026-12-16 18:50"
+    }
+  ],
+  "paper_bets": [
+    {
+      "id": "PB0028",
+      "date": "2026-12-16",
+      "tier": "core",
+      "event": "Liverpool v Bournemouth",
+      "event_id": "74cf1b24b3733833e8559ceb41ad061f",
+      "league": "soccer_england_efl_cup",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Bournemouth (away)",
+      "kickoff_london": "2026-12-16 20:00",
+      "book": "skybet",
+      "odds": 3.5,
+      "fair": 3.282,
+      "p_est": 0.3047,
+      "ev": 0.0664,
+      "ev_pct": 6.64,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-16 18:50",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    },
+    {
+      "id": "PB0029",
+      "date": "2026-12-16",
+      "tier": "learning",
+      "event": "Crystal Palace v Sunderland",
+      "event_id": "e45828357c52d8ee17b9c1d1ddb82106",
+      "league": "soccer_england_efl_cup",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-16 19:30",
+      "book": "grosvenor",
+      "odds": 3.65,
+      "fair": 3.571,
+      "p_est": 0.28,
+      "ev": 0.022,
+      "ev_pct": 2.2,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-16 18:50",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Liverpool v Bournemouth",
+      "market": "1X2",
+      "league": "soccer_england_efl_cup",
+      "kickoff_london": "2026-12-16 20:00",
+      "selection": "Bournemouth (away)",
+      "book": "skybet",
+      "odds": 3.5,
+      "fair": 3.282,
+      "best_ev_pct": 6.64,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Crystal Palace v Sunderland",
+      "market": "1X2",
+      "league": "soccer_england_efl_cup",
+      "kickoff_london": "2026-12-16 19:30",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.65,
+      "fair": 3.571,
+      "best_ev_pct": 2.2,
+      "core_bar_pct": 5.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-16 16:51",
+      "window_london": [
+        "Wed 16 Dec 16:59",
+        "Wed 16 Dec 21:49"
+      ],
+      "credits_spent": 1,
+      "event_markets": 2,
+      "with_betfair_ref": 2,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -2.45,
+      "daily_floor": "not-last-chance"
+    },
+    {
+      "scan_london": "2026-12-16 18:50",
+      "window_london": [
+        "Wed 16 Dec 18:59",
+        "Wed 16 Dec 23:49"
+      ],
+      "credits_spent": 1,
+      "event_markets": 2,
+      "with_betfair_ref": 2,
+      "core_candidates": 1,
+      "learning_candidates": 1,
+      "best_ev_pct": 6.64,
+      "daily_floor": "has-bet"
+    }
+  ],
+  "tier_counts": {
+    "core": 1,
+    "learning": 1,
+    "daily": 0
+  }
 }
