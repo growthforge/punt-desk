@@ -1220,7 +1220,7 @@
       "stake": 3.0,
       "fetched_london": "2026-12-17 18:58",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
+      "status": "void",
       "pnl": 0,
       "closing_fair": null,
       "clv": null,
@@ -1228,7 +1228,8 @@
       "score": null,
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "void_reason": "Rule breach: one bet per event+market. PB0030 (draw) was already logged on this match at 16:51 London. Voided before kick-off."
     }
   ],
   "days": [
