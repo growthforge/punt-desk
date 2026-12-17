@@ -1,6 +1,16 @@
 {
-  "latest": "2026-12-16",
+  "latest": "2026-12-17",
   "days": [
+    {
+      "date": "2026-12-17",
+      "status": "planned",
+      "headline": "Morning plan: no value call yet (early prices not refreshed). 20 football fixtures, all 20:00 London. 10 extra-place races on watch. Wallet £294.44.",
+      "bets": 0,
+      "pnl": 0,
+      "core_bets": 0,
+      "learning_bets": 0,
+      "daily_bets": 0
+    },
     {
       "date": "2026-12-16",
       "status": "settled",
