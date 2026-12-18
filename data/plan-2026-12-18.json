@@ -2,8 +2,8 @@
   "date": "2026-12-18",
   "day": "Friday",
   "status": "planned",
-  "headline": "Morning plan: 9 football fixtures, no value call yet (early prices not refreshed); 18 extra-place races on watch",
-  "summary": "Free fixture list only (Odds API events endpoint, 0 credits, fetched 07:35 London): 9 fixtures. Kick-offs 17:30 (Bundesliga 2 x2, Serie A Frosinone v Lazio), 19:00 (Eredivisie), 19:30 (Bundesliga Bayern Munich v Werder Bremen, Serie B), 19:45 (League One, Serie A Lecce v Inter Milan), 20:00 (Championship West Bromwich Albion v Sheffield United). Paper bets are logged by the scans at 11:45, 13:45, 16:45 and 18:45 London. Model estimates. Practice money only.",
+  "headline": "0 core + 1 learning paper bets",
+  "summary": "0 core + 1 learning paper bets logged. Closest: Frosinone v Lazio · Frosinone (home) @ 3.1 (skybet) · fair 3.077 · EV +0.74% (core bar 3.0%). 1 scan(s) today, latest 2026-12-18 16:52 London, 9 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -283,6 +283,158 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-18 07:37",
-  "value_picks": []
+  "updated_london": "2026-12-18 16:52",
+  "value_picks": [],
+  "paper_bets": [
+    {
+      "id": "PB0032",
+      "date": "2026-12-18",
+      "tier": "learning",
+      "event": "Frosinone v Lazio",
+      "event_id": "a59c135ff20f24b122d68dc19653f8b5",
+      "league": "soccer_italy_serie_a",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Frosinone (home)",
+      "kickoff_london": "2026-12-18 17:30",
+      "book": "skybet",
+      "odds": 3.1,
+      "fair": 3.077,
+      "p_est": 0.325,
+      "ev": 0.0074,
+      "ev_pct": 0.74,
+      "core_bar_pct": 3.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-18 16:52",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Frosinone v Lazio",
+      "market": "1X2",
+      "league": "soccer_italy_serie_a",
+      "kickoff_london": "2026-12-18 17:30",
+      "selection": "Frosinone (home)",
+      "book": "skybet",
+      "odds": 3.1,
+      "fair": 3.077,
+      "best_ev_pct": 0.74,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Cambridge United v Stevenage",
+      "market": "1X2",
+      "league": "soccer_england_league1",
+      "kickoff_london": "2026-12-18 19:45",
+      "selection": "Stevenage (away)",
+      "book": "livescorebet",
+      "odds": 3.6,
+      "fair": 3.603,
+      "best_ev_pct": -0.09,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Hellas Verona v Cremonese",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-18 19:30",
+      "selection": "Hellas Verona (home)",
+      "book": "grosvenor",
+      "odds": 1.92,
+      "fair": 1.925,
+      "best_ev_pct": -0.25,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "1. FC Nürnberg v VfL Osnabrück",
+      "market": "1X2",
+      "league": "soccer_germany_bundesliga2",
+      "kickoff_london": "2026-12-18 17:30",
+      "selection": "VfL Osnabrück (away)",
+      "book": "grosvenor",
+      "odds": 3.95,
+      "fair": 3.979,
+      "best_ev_pct": -0.72,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "West Bromwich Albion v Sheffield United",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2026-12-18 20:00",
+      "selection": "West Bromwich Albion (home)",
+      "book": "leovegas",
+      "odds": 2.15,
+      "fair": 2.175,
+      "best_ev_pct": -1.16,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Lecce v Inter Milan",
+      "market": "1X2",
+      "league": "soccer_italy_serie_a",
+      "kickoff_london": "2026-12-18 19:45",
+      "selection": "Inter Milan (away)",
+      "book": "betfred_uk",
+      "odds": 1.29,
+      "fair": 1.311,
+      "best_ev_pct": -1.64,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Bayern Munich v Werder Bremen",
+      "market": "1X2",
+      "league": "soccer_germany_bundesliga",
+      "kickoff_london": "2026-12-18 19:30",
+      "selection": "Bayern Munich (home)",
+      "book": "coral",
+      "odds": 1.35,
+      "fair": 1.373,
+      "best_ev_pct": -1.7,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "SC Telstar v Willem II",
+      "market": "1X2",
+      "league": "soccer_netherlands_eredivisie",
+      "kickoff_london": "2026-12-18 19:00",
+      "selection": "Draw",
+      "book": "betano_uk",
+      "odds": 4.1,
+      "fair": 4.221,
+      "best_ev_pct": -2.88,
+      "core_bar_pct": 5.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-18 16:52",
+      "window_london": [
+        "Fri 18 Dec 17:01",
+        "Fri 18 Dec 21:51"
+      ],
+      "credits_spent": 7,
+      "event_markets": 9,
+      "with_betfair_ref": 9,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 0.74,
+      "daily_floor": "has-bet"
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 1,
+    "daily": 0
+  }
 }

@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 291.44,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-17 22:38",
+  "updated_london": "2026-12-18 16:52",
   "bets": [
     {
       "id": "PB0001",
@@ -1239,6 +1239,37 @@
       "bankroll_B": 300.0,
       "unit": 3.0,
       "void_reason": "Rule breach: one bet per event+market. PB0030 (draw) was already logged on this match at 16:51 London. Voided before kick-off."
+    },
+    {
+      "id": "PB0032",
+      "date": "2026-12-18",
+      "tier": "learning",
+      "event": "Frosinone v Lazio",
+      "event_id": "a59c135ff20f24b122d68dc19653f8b5",
+      "league": "soccer_italy_serie_a",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Frosinone (home)",
+      "kickoff_london": "2026-12-18 17:30",
+      "book": "skybet",
+      "odds": 3.1,
+      "fair": 3.077,
+      "p_est": 0.325,
+      "ev": 0.0074,
+      "ev_pct": 0.74,
+      "core_bar_pct": 3.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-18 16:52",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "days": [
@@ -1624,12 +1655,12 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": -3.0,
+    "day_pnl": 0,
     "day_limit": -20.0,
     "week_pnl": -7.25,
     "week_limit": -45.0,
