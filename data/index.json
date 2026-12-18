@@ -1,6 +1,16 @@
 {
-  "latest": "2026-12-17",
+  "latest": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-18",
+      "status": "planned",
+      "headline": "Morning plan: 9 football fixtures, no value call yet (early prices not refreshed); 18 extra-place races on watch",
+      "bets": 0,
+      "pnl": 0,
+      "core_bets": 0,
+      "learning_bets": 0,
+      "daily_bets": 0
+    },
     {
       "date": "2026-12-17",
       "status": "settled",
