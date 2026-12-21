@@ -2,9 +2,9 @@
   "currency": "GBP",
   "start_balance": 100,
   "start_date": "2026-11-23",
-  "balance": 291.05,
+  "balance": 288.05,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-21 18:56",
+  "updated_london": "2026-12-21 22:40",
   "bets": [
     {
       "id": "PB0001",
@@ -1901,16 +1901,25 @@
       "stake": 3.0,
       "fetched_london": "2026-12-21 18:56",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -3.0,
+      "closing_fair": 3.869,
+      "clv": -0.0049,
+      "result_source": "ESPN eng.1",
+      "score": "0-2",
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0,
-      "floor_reason": "daily activity floor: no bet logged for 2026-12-21; last scheduled scan of the day (18:45 London or later)"
+      "floor_reason": "daily activity floor: no bet logged for 2026-12-21; last scheduled scan of the day (18:45 London or later)",
+      "settled_london": "2026-12-21 22:40",
+      "closing_scan_london": "2026-12-21 18:56",
+      "hedge_pnl": -0.0827,
+      "hedge_lay_odds": 3.9,
+      "hedge_lay_stake": 2.977,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-21 18:56",
+      "hedge_mins_before_ko": 63,
+      "hedge_note": null
     }
   ],
   "days": [
@@ -2173,6 +2182,24 @@
         "bets": 0,
         "pnl": 0
       }
+    },
+    {
+      "date": "2026-12-21",
+      "bets": 1,
+      "pnl": -3.0,
+      "balance": 288.05,
+      "core": {
+        "bets": 0,
+        "pnl": 0
+      },
+      "learning": {
+        "bets": 0,
+        "pnl": 0
+      },
+      "daily": {
+        "bets": 1,
+        "pnl": -3.0
+      }
     }
   ],
   "tiers": {
@@ -2203,25 +2230,25 @@
       "clv_n": 42
     },
     "daily": {
-      "bets": 0,
-      "settled": 0,
+      "bets": 1,
+      "settled": 1,
       "open": 0,
       "void": 0,
       "won": 0,
-      "lost": 0,
-      "staked": 0,
-      "pnl": 0,
-      "roi_pct": 0.0,
-      "avg_clv_pct": null,
-      "clv_n": 0
+      "lost": 1,
+      "staked": 3.0,
+      "pnl": -3.0,
+      "roi_pct": -100.0,
+      "avg_clv_pct": -0.49,
+      "clv_n": 1
     },
     "back_to_lay": {
-      "bets": 46,
-      "settled": 46,
+      "bets": 47,
+      "settled": 47,
       "missing_lay": 0,
-      "total_hedged_pnl": -0.3775,
-      "avg_hedged_pnl": -0.0082,
-      "unhedged_pnl_same_bets": -8.3,
+      "total_hedged_pnl": -0.4602,
+      "avg_hedged_pnl": -0.0098,
+      "unhedged_pnl_same_bets": -11.3,
       "commission_pct": 2.0,
       "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
     },
@@ -2247,12 +2274,12 @@
         "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
       },
       "daily": {
-        "bets": 0,
-        "settled": 0,
+        "bets": 1,
+        "settled": 1,
         "missing_lay": 0,
-        "total_hedged_pnl": 0,
-        "avg_hedged_pnl": null,
-        "unhedged_pnl_same_bets": 0,
+        "total_hedged_pnl": -0.0827,
+        "avg_hedged_pnl": -0.0827,
+        "unhedged_pnl_same_bets": -3.0,
         "commission_pct": 2.0,
         "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
       }
@@ -2355,12 +2382,12 @@
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": 0,
+    "day_pnl": -3.0,
     "day_limit": -20.0,
-    "week_pnl": 0,
+    "week_pnl": -3.0,
     "week_limit": -45.0,
-    "month_pnl": -8.95,
-    "month_drawdown_pct": 3.0,
+    "month_pnl": -11.95,
+    "month_drawdown_pct": 4.0,
     "month_limit_pct": 25.0,
     "week_start": "2026-12-21",
     "month_start": "2026-12-10"
