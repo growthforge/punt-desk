@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-21",
+  "day": "Monday",
+  "status": "planned",
+  "headline": "Morning plan: no value call yet (early prices not refreshed). 11 football fixtures, 9 extra-place races on watch. Wallet £291.05.",
+  "summary": "Morning plan only. Free fixture list, 0 Odds API credits spent this morning. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "13:10",
+      "race": "Musselburgh M&S Elite Roofing And Cladding Handicap Steeple Chase (Go North Monet's Garden Series Qualifier)",
+      "book": "Bet365, Ladbrokes, Coral, Spreadex, Sporting Index",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Spreadex",
+            "Sporting Index"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:40",
+      "race": "Musselburgh BetGoodwin Rated Great On Trustpilot Handicap Hurdle Race (Go North Brindisi Breeze Series Qualifier)",
+      "book": "Coral",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Coral"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:50",
+      "race": "Huntingdon CopyBet Supporting UK Horse Racing Handicap Steeple Chase (GBB Race)",
+      "book": "Bet365, Ladbrokes, Coral, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Virgin Bet",
+            "Spreadex",
+            "Sporting Index"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "race": "Taunton Mavis Brownson Memorial Handicap Hurdle Race",
+      "book": "Bet365, Betfred, Unibet, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "13 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Unibet",
+            "Virgin Bet",
+            "BoyleSports",
+            "Betano",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:20",
+      "race": "Huntingdon CopyBet For Darts Profit Boosts Handicap Hurdle Race",
+      "book": "Bet365, Ladbrokes, Coral, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Virgin Bet",
+            "Spreadex",
+            "Sporting Index"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:40",
+      "race": "Musselburgh Gamble Responsibly With BetGoodwin Handicap Hurdle Race",
+      "book": "Bet365, Spreadex, Sporting Index",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Spreadex",
+            "Sporting Index"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "15:00",
+      "race": "Taunton Savanna Stevens Conditional Jockeys' Handicap Hurdle Race",
+      "book": "Bet365, Ladbrokes, Coral, Virgin Bet, Spreadex, Sporting Index",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Virgin Bet",
+            "Spreadex",
+            "Sporting Index"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "16:30",
+      "race": "Wolverhampton (AW) Midnite: Built For 2026 Not 2006 Handicap Stakes",
+      "book": "Bet365, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Unibet",
+            "Virgin Bet",
+            "BoyleSports",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "race": "Wolverhampton (AW) All Weather Championship Nursery Handicap Stakes",
+      "book": "Bet365, Spreadex, Sporting Index",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:36",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Spreadex",
+            "Sporting Index"
+          ]
+        }
+      ]
+    }
+  ],
+  "football_fixtures": [
+    {
+      "kickoff_london": "08:00",
+      "league": "australia aleague",
+      "event": "Macarthur FC v Central Coast Mariners"
+    },
+    {
+      "kickoff_london": "14:45",
+      "league": "saudi arabia pro league",
+      "event": "Al-Riyadh v Al-Hilal"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "germany bundesliga women",
+      "event": "VfL Wolfsburg v Union Berlin"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "norway eliteserien",
+      "event": "HamKam v Kongsvinger"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "saudi arabia pro league",
+      "event": "Al-Ittihad v Al-Shabab"
+    },
+    {
+      "kickoff_london": "17:00",
+      "league": "turkey super league",
+      "event": "Trabzonspor v Kocaelispor"
+    },
+    {
+      "kickoff_london": "18:45",
+      "league": "portugal primeira liga",
+      "event": "Rio Ave FC v Benfica"
+    },
+    {
+      "kickoff_london": "19:30",
+      "league": "spain segunda division",
+      "event": "Celta Fortuna v CD Eldense"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "epl",
+      "event": "Chelsea v Aston Villa"
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "spain la liga",
+      "event": "Athletic Bilbao v Real Betis"
+    },
+    {
+      "kickoff_london": "20:45",
+      "league": "portugal primeira liga",
+      "event": "Famalicão v FC Porto"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Ledger",
+      "result": "OK: today loss £0.00 / 6.67u, week loss £0.00 / 15u. Wallet stops: day £+0.00 (limit £−20), week £+0.00 (limit £−45), month drawdown 3.0% (limit 25%) → OK."
+    },
+    {
+      "area": "Football",
+      "result": "Free fixture list only (Odds API events endpoint, 0 credits, fetched 07:35 London): 11 fixtures. Kick-offs from 08:00 to 20:45 London. Main windows: 20:00 Premier League Chelsea v Aston Villa and La Liga Athletic Bilbao v Real Betis; also 18:45 Rio Ave v Benfica, 19:30 Celta Fortuna v CD Eldense, 20:45 Famalicão v FC Porto. Early prices not refreshed, so no value call. Daily floor: not checked this morning; the last-chance scan is 18:45 because priority fixtures kick off through 20:45. A floor candidate (EV −2% or better, odds 4.0 or less) is possible if nothing else is logged, but the Monday card is thin (5 priority fixtures) and prices were not checked this morning."
+    },
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Paddy Power, Sky Bet, BoyleSports, bet365, Coral, Betfred, William Hill and Ladbrokes promotions pages returned 403 from this network. The Unibet promotions page loaded and lists welcome offers, acca insurance, boosts and extra places, but no low-risk matched-betting or reload free-bet offer for an existing account was verified."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: 9 races still to run (KTB, terms checked 07:36 London): Musselburgh 13:10, 13:40 and 14:40; Huntingdon 13:50 and 14:20; Taunton 14:00 and 15:00; Wolverhampton (AW) 16:30 and 17:30. No liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £291.05 (£300 monthly budget). Month-to-date from 10 Dec: £−8.95 (core £+0.36, learning £−9.31, daily £0.00). Odds API credits left: 233.",
+    "No stop rule in force.",
+    "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-21 07:37",
+  "value_picks": [],
+  "paper_bets": []
+}
