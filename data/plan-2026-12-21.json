@@ -2,8 +2,8 @@
   "date": "2026-12-21",
   "day": "Monday",
   "status": "planned",
-  "headline": "Morning plan: no value call yet (early prices not refreshed). 11 football fixtures, 9 extra-place races on watch. Wallet £291.05.",
-  "summary": "Morning plan only. Free fixture list, 0 Odds API credits spent this morning. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. Model estimates. Practice money only.",
+  "headline": "0 core + 0 learning + 1 daily paper bets",
+  "summary": "0 core + 0 learning + 1 daily paper bets logged. Closest: Chelsea v Aston Villa · Draw @ 3.85 (grosvenor) · fair 3.869 · EV -0.48% (core bar 3.0%). 3 scan(s) today, latest 2026-12-21 18:56 London, 4 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -316,7 +316,139 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-21 07:37",
+  "updated_london": "2026-12-21 18:56",
   "value_picks": [],
-  "paper_bets": []
+  "paper_bets": [
+    {
+      "id": "PB0048",
+      "date": "2026-12-21",
+      "tier": "daily",
+      "event": "Chelsea v Aston Villa",
+      "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
+      "league": "soccer_epl",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-21 20:00",
+      "book": "grosvenor",
+      "odds": 3.85,
+      "fair": 3.869,
+      "p_est": 0.2585,
+      "ev": -0.0048,
+      "ev_pct": -0.48,
+      "core_bar_pct": 3.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-21 18:56",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0,
+      "floor_reason": "daily activity floor: no bet logged for 2026-12-21; last scheduled scan of the day (18:45 London or later)"
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Chelsea v Aston Villa",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2026-12-21 20:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.85,
+      "fair": 3.869,
+      "best_ev_pct": -0.48,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Famalicão v FC Porto",
+      "market": "1X2",
+      "league": "soccer_portugal_primeira_liga",
+      "kickoff_london": "2026-12-21 20:45",
+      "selection": "FC Porto (away)",
+      "book": "ladbrokes_uk",
+      "odds": 1.36,
+      "fair": 1.368,
+      "best_ev_pct": -0.59,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Celta Fortuna v CD Eldense",
+      "market": "1X2",
+      "league": "soccer_spain_segunda_division",
+      "kickoff_london": "2026-12-21 19:30",
+      "selection": "CD Eldense (away)",
+      "book": "grosvenor",
+      "odds": 2.35,
+      "fair": 2.379,
+      "best_ev_pct": -1.21,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Athletic Bilbao v Real Betis",
+      "market": "1X2",
+      "league": "soccer_spain_la_liga",
+      "kickoff_london": "2026-12-21 20:00",
+      "selection": "Draw",
+      "book": "coral",
+      "odds": 3.9,
+      "fair": 3.979,
+      "best_ev_pct": -1.98,
+      "core_bar_pct": 3.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-21 13:53",
+      "window_london": [
+        "Mon 21 Dec 14:02",
+        "Mon 21 Dec 18:52"
+      ],
+      "credits_spent": 1,
+      "event_markets": 1,
+      "with_betfair_ref": 1,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -1.83,
+      "daily_floor": "not-last-chance"
+    },
+    {
+      "scan_london": "2026-12-21 16:55",
+      "window_london": [
+        "Mon 21 Dec 17:04",
+        "Mon 21 Dec 21:54"
+      ],
+      "credits_spent": 4,
+      "event_markets": 5,
+      "with_betfair_ref": 5,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -0.92,
+      "daily_floor": "not-last-chance"
+    },
+    {
+      "scan_london": "2026-12-21 18:56",
+      "window_london": [
+        "Mon 21 Dec 19:06",
+        "Mon 21 Dec 23:56"
+      ],
+      "credits_spent": 4,
+      "event_markets": 4,
+      "with_betfair_ref": 4,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -0.48,
+      "daily_floor": "logged"
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 0,
+    "daily": 1
+  }
 }

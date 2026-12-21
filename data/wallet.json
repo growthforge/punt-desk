@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 291.05,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-20 22:41",
+  "updated_london": "2026-12-21 18:56",
   "bets": [
     {
       "id": "PB0001",
@@ -1879,6 +1879,38 @@
       "hedge_lay_scan_london": "2026-12-20 11:56",
       "hedge_mins_before_ko": 123,
       "hedge_note": null
+    },
+    {
+      "id": "PB0048",
+      "date": "2026-12-21",
+      "tier": "daily",
+      "event": "Chelsea v Aston Villa",
+      "event_id": "99bda48fd8bed04e7157ac15a1b50a9a",
+      "league": "soccer_epl",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-21 20:00",
+      "book": "grosvenor",
+      "odds": 3.85,
+      "fair": 3.869,
+      "p_est": 0.2585,
+      "ev": -0.0048,
+      "ev_pct": -0.48,
+      "core_bar_pct": 3.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-21 18:56",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0,
+      "floor_reason": "daily activity floor: no bet logged for 2026-12-21; last scheduled scan of the day (18:45 London or later)"
     }
   ],
   "days": [
@@ -2318,19 +2350,19 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": -9.0,
+    "day_pnl": 0,
     "day_limit": -20.0,
-    "week_pnl": -7.64,
+    "week_pnl": 0,
     "week_limit": -45.0,
     "month_pnl": -8.95,
     "month_drawdown_pct": 3.0,
     "month_limit_pct": 25.0,
-    "week_start": "2026-12-14",
+    "week_start": "2026-12-21",
     "month_start": "2026-12-10"
   },
   "skips": [
@@ -2359,5 +2391,13 @@
       "event": "VfL Bochum v 1. FC Magdeburg",
       "reason": "max 10 bets/day"
     }
-  ]
+  ],
+  "daily_floor": {
+    "2026-12-21": {
+      "checked_london": "2026-12-21 18:56",
+      "status": "logged",
+      "reason": "last scheduled scan of the day (18:45 London or later)",
+      "candidates": 4
+    }
+  }
 }
