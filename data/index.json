@@ -1,6 +1,16 @@
 {
-  "latest": "2026-12-21",
+  "latest": "2026-12-22",
   "days": [
+    {
+      "date": "2026-12-22",
+      "status": "planned",
+      "headline": "Morning plan: no value call yet; 7 football fixtures, 1 extra-place race on watch, wallet £288.05",
+      "bets": 0,
+      "pnl": 0,
+      "core_bets": 0,
+      "learning_bets": 0,
+      "daily_bets": 0
+    },
     {
       "date": "2026-12-21",
       "status": "settled",

@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "day": "Tuesday",
+  "status": "planned",
+  "headline": "Morning plan: no value call yet (early prices not refreshed). 7 football fixtures, 1 extra-place race on watch. Wallet £288.05.",
+  "summary": "Morning plan only. Free fixture list, 0 Odds API credits spent this morning. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "15:30",
+      "race": "Lingfield Sky Sports Racing Virgin 512 Handicap Hurdle Race",
+      "book": "Bet365, Ladbrokes, Coral",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral"
+          ]
+        }
+      ]
+    }
+  ],
+  "football_fixtures": [
+    {
+      "kickoff_london": "18:45",
+      "league": "portugal primeira liga",
+      "event": "Braga v Académico de Viseu"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "england efl trophy",
+      "event": "Barnet v Leicester City"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "england efl trophy",
+      "event": "Luton v Crystal Palace U21"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "england efl trophy",
+      "event": "Notts County v Blackpool"
+    },
+    {
+      "kickoff_london": "19:00",
+      "league": "england efl trophy",
+      "event": "Wycombe Wanderers v Arsenal U21"
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "england league1",
+      "event": "Mansfield Town v Leyton Orient"
+    },
+    {
+      "kickoff_london": "20:45",
+      "league": "portugal primeira liga",
+      "event": "Sporting Lisbon v Estoril"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Ledger",
+      "result": "OK: today loss £0.00 / 6.67u, week loss £0.00 / 15u. Wallet stops: day £+0.00 (limit £−20), week £−3.00 (limit £−45), month drawdown 4.0% (limit 25%) → OK."
+    },
+    {
+      "area": "Football",
+      "result": "Free fixture list only (Odds API events endpoint, 0 credits, fetched 07:27 London): 7 fixtures. Kick-offs from 18:45 to 20:45 London. Scanned windows: 18:45 Primeira Liga Braga v Académico de Viseu; 19:45 League One Mansfield Town v Leyton Orient; 20:45 Primeira Liga Sporting Lisbon v Estoril. Four EFL Trophy games at 19:00 are not in the priority scan set. Early prices not refreshed, so no value call. Daily floor: not checked this morning; the last-chance scan is 18:45 because priority fixtures kick off through 20:45. A floor candidate (EV −2% or better, odds 4.0 or less) is possible if nothing else is logged, but the Tuesday card is thin (3 priority fixtures) and prices were not checked this morning."
+    },
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Paddy Power, Sky Bet, bet365, Coral, Betfred, William Hill and Ladbrokes promotions pages returned 403 from this network. BoyleSports returned a country-blocked page. The Unibet promotions page loaded but showed access restricted, so no offer there was verified."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: 1 race still to run (KTB, terms checked 07:28 London): Lingfield 15:30 Sky Sports Racing Virgin 512 Handicap Hurdle, 7 runners. Bet365, Ladbrokes and Coral pay 3 places at 1/5; standard is 2 places at 1/4. No liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £288.05 (£300 monthly budget). Month-to-date from 10 Dec: £−11.95 (core £+0.36, learning £−9.31, daily £−3.00). Odds API credits left: 224.",
+    "No stop rule in force.",
+    "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-22 07:28",
+  "value_picks": [],
+  "paper_bets": []
+}
