@@ -2,8 +2,8 @@
   "date": "2026-12-22",
   "day": "Tuesday",
   "status": "planned",
-  "headline": "Morning plan: no value call yet (early prices not refreshed). 7 football fixtures, 1 extra-place race on watch. Wallet £288.05.",
-  "summary": "Morning plan only. Free fixture list, 0 Odds API credits spent this morning. Paper bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. Model estimates. Practice money only.",
+  "headline": "0 core + 0 learning + 1 daily paper bets",
+  "summary": "0 core + 0 learning + 1 daily paper bets logged. Closest: Sporting Lisbon v Estoril · Sporting Lisbon (home) @ 1.2 (ladbrokes_uk) · fair 1.208 · EV -0.65% (core bar 5.0%). 3 scan(s) today, latest 2026-12-22 18:56 London, 2 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -97,7 +97,115 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-22 07:28",
+  "updated_london": "2026-12-22 18:56",
   "value_picks": [],
-  "paper_bets": []
+  "paper_bets": [
+    {
+      "id": "PB0049",
+      "date": "2026-12-22",
+      "tier": "daily",
+      "event": "Sporting Lisbon v Estoril",
+      "event_id": "4f1841a9aef77583f8479fb1c91b014b",
+      "league": "soccer_portugal_primeira_liga",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Sporting Lisbon (home)",
+      "kickoff_london": "2026-12-22 20:45",
+      "book": "ladbrokes_uk",
+      "odds": 1.2,
+      "fair": 1.208,
+      "p_est": 0.8279,
+      "ev": -0.0065,
+      "ev_pct": -0.65,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-22 18:56",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0,
+      "floor_reason": "daily activity floor: no bet logged for 2026-12-22; last scheduled scan of the day (18:45 London or later)"
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Sporting Lisbon v Estoril",
+      "market": "1X2",
+      "league": "soccer_portugal_primeira_liga",
+      "kickoff_london": "2026-12-22 20:45",
+      "selection": "Sporting Lisbon (home)",
+      "book": "ladbrokes_uk",
+      "odds": 1.2,
+      "fair": 1.208,
+      "best_ev_pct": -0.65,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Mansfield Town v Leyton Orient",
+      "market": "1X2",
+      "league": "soccer_england_league1",
+      "kickoff_london": "2026-12-22 19:45",
+      "selection": "Mansfield Town (home)",
+      "book": "unibet_uk",
+      "odds": 2.1,
+      "fair": 2.15,
+      "best_ev_pct": -2.34,
+      "core_bar_pct": 5.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-22 13:58",
+      "window_london": [
+        "Tue 22 Dec 14:08",
+        "Tue 22 Dec 18:58"
+      ],
+      "credits_spent": 1,
+      "event_markets": 1,
+      "with_betfair_ref": 1,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -0.68,
+      "daily_floor": "not-last-chance"
+    },
+    {
+      "scan_london": "2026-12-22 16:50",
+      "window_london": [
+        "Tue 22 Dec 16:59",
+        "Tue 22 Dec 21:49"
+      ],
+      "credits_spent": 2,
+      "event_markets": 3,
+      "with_betfair_ref": 3,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": 0.15,
+      "daily_floor": "not-last-chance"
+    },
+    {
+      "scan_london": "2026-12-22 18:56",
+      "window_london": [
+        "Tue 22 Dec 19:06",
+        "Tue 22 Dec 23:56"
+      ],
+      "credits_spent": 2,
+      "event_markets": 2,
+      "with_betfair_ref": 2,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -0.65,
+      "daily_floor": "logged"
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 0,
+    "daily": 1
+  }
 }

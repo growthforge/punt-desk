@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 288.05,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-21 22:40",
+  "updated_london": "2026-12-22 18:56",
   "bets": [
     {
       "id": "PB0001",
@@ -1920,6 +1920,38 @@
       "hedge_lay_scan_london": "2026-12-21 18:56",
       "hedge_mins_before_ko": 63,
       "hedge_note": null
+    },
+    {
+      "id": "PB0049",
+      "date": "2026-12-22",
+      "tier": "daily",
+      "event": "Sporting Lisbon v Estoril",
+      "event_id": "4f1841a9aef77583f8479fb1c91b014b",
+      "league": "soccer_portugal_primeira_liga",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Sporting Lisbon (home)",
+      "kickoff_london": "2026-12-22 20:45",
+      "book": "ladbrokes_uk",
+      "odds": 1.2,
+      "fair": 1.208,
+      "p_est": 0.8279,
+      "ev": -0.0065,
+      "ev_pct": -0.65,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-22 18:56",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0,
+      "floor_reason": "daily activity floor: no bet logged for 2026-12-22; last scheduled scan of the day (18:45 London or later)"
     }
   ],
   "days": [
@@ -2377,12 +2409,12 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": -3.0,
+    "day_pnl": 0,
     "day_limit": -20.0,
     "week_pnl": -3.0,
     "week_limit": -45.0,
@@ -2425,6 +2457,12 @@
       "status": "logged",
       "reason": "last scheduled scan of the day (18:45 London or later)",
       "candidates": 4
+    },
+    "2026-12-22": {
+      "checked_london": "2026-12-22 18:56",
+      "status": "logged",
+      "reason": "last scheduled scan of the day (18:45 London or later)",
+      "candidates": 1
     }
   }
 }
