@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
   "day": "Tuesday",
-  "status": "planned",
-  "headline": "0 core + 0 learning + 1 daily paper bets",
+  "status": "settled",
+  "headline": "1 paper bets (0 core, 0 learning, 1 daily), day P&L £+0.60, wallet £288.65",
   "summary": "0 core + 0 learning + 1 daily paper bets logged. Closest: Sporting Lisbon v Estoril · Sporting Lisbon (home) @ 1.2 (ladbrokes_uk) · fair 1.208 · EV -0.65% (core bar 5.0%). 3 scan(s) today, latest 2026-12-22 18:56 London, 2 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
@@ -97,7 +97,7 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-22 18:56",
+  "updated_london": "2026-12-22 23:00",
   "value_picks": [],
   "paper_bets": [
     {
@@ -121,16 +121,25 @@
       "stake": 3.0,
       "fetched_london": "2026-12-22 18:56",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.6,
+      "closing_fair": 1.208,
+      "clv": -0.0066,
+      "result_source": "ESPN por.1",
+      "score": "3-1",
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0,
-      "floor_reason": "daily activity floor: no bet logged for 2026-12-22; last scheduled scan of the day (18:45 London or later)"
+      "floor_reason": "daily activity floor: no bet logged for 2026-12-22; last scheduled scan of the day (18:45 London or later)",
+      "settled_london": "2026-12-22 23:00",
+      "closing_scan_london": "2026-12-22 18:56",
+      "hedge_pnl": -0.0353,
+      "hedge_lay_odds": 1.21,
+      "hedge_lay_stake": 3.025,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-22 18:56",
+      "hedge_mins_before_ko": 108,
+      "hedge_note": null
     }
   ],
   "closest_candidates": [
@@ -207,5 +216,136 @@
     "core": 0,
     "learning": 0,
     "daily": 1
+  },
+  "settlement": {
+    "settled_london": "2026-12-22 23:00",
+    "day_pnl": 0.6,
+    "wallet_balance": 288.65,
+    "tiers": {
+      "core": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "learning": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "daily": {
+        "bets": 1,
+        "settled": 1,
+        "open": 0,
+        "void": 0,
+        "won": 1,
+        "lost": 0,
+        "staked": 3.0,
+        "pnl": 0.6,
+        "roi_pct": 20.0,
+        "avg_clv_pct": -0.66,
+        "clv_n": 1
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 4,
+        "settled": 4,
+        "open": 0,
+        "void": 0,
+        "won": 2,
+        "lost": 2,
+        "staked": 7.7,
+        "pnl": 1.86,
+        "roi_pct": 24.2,
+        "avg_clv_pct": 5.38,
+        "clv_n": 4
+      },
+      "learning": {
+        "bets": 42,
+        "settled": 42,
+        "open": 0,
+        "void": 1,
+        "won": 16,
+        "lost": 26,
+        "staked": 82.0,
+        "pnl": -10.16,
+        "roi_pct": -12.4,
+        "avg_clv_pct": 1.5,
+        "clv_n": 42
+      },
+      "daily": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "void": 0,
+        "won": 1,
+        "lost": 1,
+        "staked": 6.0,
+        "pnl": -2.4,
+        "roi_pct": -40.0,
+        "avg_clv_pct": -0.57,
+        "clv_n": 2
+      },
+      "back_to_lay": {
+        "bets": 48,
+        "settled": 48,
+        "missing_lay": 0,
+        "total_hedged_pnl": -0.4955,
+        "avg_hedged_pnl": -0.0103,
+        "unhedged_pnl_same_bets": -10.7,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "back_to_lay_by_tier": {
+        "core": {
+          "bets": 4,
+          "settled": 4,
+          "missing_lay": 0,
+          "total_hedged_pnl": 0.1938,
+          "avg_hedged_pnl": 0.0485,
+          "unhedged_pnl_same_bets": 1.86,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "learning": {
+          "bets": 42,
+          "settled": 42,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.5713,
+          "avg_hedged_pnl": -0.0136,
+          "unhedged_pnl_same_bets": -10.16,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "daily": {
+          "bets": 2,
+          "settled": 2,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.118,
+          "avg_hedged_pnl": -0.059,
+          "unhedged_pnl_same_bets": -2.4,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        }
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
   }
 }
