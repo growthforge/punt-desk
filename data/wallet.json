@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 288.65,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-22 23:00",
+  "updated_london": "2026-12-23 22:43",
   "bets": [
     {
       "id": "PB0001",
@@ -2259,6 +2259,24 @@
         "bets": 1,
         "pnl": 0.6
       }
+    },
+    {
+      "date": "2026-12-23",
+      "bets": 0,
+      "pnl": 0,
+      "balance": 288.65,
+      "core": {
+        "bets": 0,
+        "pnl": 0
+      },
+      "learning": {
+        "bets": 0,
+        "pnl": 0
+      },
+      "daily": {
+        "bets": 0,
+        "pnl": 0
+      }
     }
   ],
   "tiers": {
@@ -2436,12 +2454,12 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": 0.6,
+    "day_pnl": 0,
     "day_limit": -20.0,
     "week_pnl": -2.4,
     "week_limit": -45.0,
@@ -2476,6 +2494,26 @@
       "london": "2026-12-19 16:59",
       "event": "VfL Bochum v 1. FC Magdeburg",
       "reason": "max 10 bets/day"
+    },
+    {
+      "london": "2026-12-23 11:58",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
+    },
+    {
+      "london": "2026-12-23 13:54",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
+    },
+    {
+      "london": "2026-12-23 17:00",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
+    },
+    {
+      "london": "2026-12-23 18:58",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
     }
   ],
   "daily_floor": {
@@ -2490,6 +2528,12 @@
       "status": "logged",
       "reason": "last scheduled scan of the day (18:45 London or later)",
       "candidates": 1
+    },
+    "2026-12-23": {
+      "checked_london": "2026-12-23 18:58",
+      "status": "no-candidate",
+      "reason": "daily floor: no candidate",
+      "candidates": 0
     }
   }
 }

@@ -1,50 +1,181 @@
 {
- "date": "2026-12-23",
- "day": "Wednesday",
- "status": "planned",
- "headline": "Morning plan: 1 football fixture (Greece Super League 18:00), no priority fixtures; no extra-place races (no UK/Irish racing)",
- "summary": "Free fixture list only, no prices fetched this morning, so no value call yet. 1 fixture today: Olympiakos Piraeus v AEK Athens (Greece Super League) at 18:00 London, which is outside the priority competitions the scans price. No matched-betting offer verified. Model estimates. Practice money only.",
- "matched_betting": [],
- "extra_place": [],
- "football_fixtures": [
-  {
-   "kickoff_london": "18:00",
-   "league": "greece super league",
-   "event": "Olympiakos Piraeus v AEK Athens"
+  "date": "2026-12-23",
+  "day": "Wednesday",
+  "status": "settled",
+  "headline": "No paper bets, £0.00 P&L, wallet £288.65",
+  "summary": "Free fixture list only, no prices fetched this morning, so no value call yet. 1 fixture today: Olympiakos Piraeus v AEK Athens (Greece Super League) at 18:00 London, which is outside the priority competitions the scans price. No matched-betting offer verified. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [],
+  "football_fixtures": [
+    {
+      "kickoff_london": "18:00",
+      "league": "greece super league",
+      "event": "Olympiakos Piraeus v AEK Athens"
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Ledger",
+      "result": "OK: today loss £0.00 / 6.67u, week loss £0.00 / 15u. Wallet stops: day £+0.00 (limit £−20), week £−2.40 (limit £−45), month drawdown 3.8% (limit 25%) → OK."
+    },
+    {
+      "area": "Football",
+      "result": "Free fixture list only (Odds API events endpoint, 0 credits, fetched 07:28 London, all active soccer competitions): 1 fixture. 18:00 Greece Super League Olympiakos Piraeus v AEK Athens, which is not in the priority scan set, so the scheduled scans (priority competitions only) are not expected to price it. No priority fixtures today. Early prices not refreshed, so no value call. Daily floor: unlikely to have a candidate, because no scanned (priority) fixture kicks off today; with no scanned fixture a morning scan counts as last chance but has no priced market to pick from. Tomorrow (Thu 24 Dec) also shows no fixtures on the free list yet."
+    },
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Paddy Power, Sky Bet, bet365, Coral, Betfred, William Hill and Ladbrokes promotions pages returned 403 from this network. BoyleSports returned a country-blocked page. The Unibet promotions page loaded but its offers are filled in by scripts ('Loading promotions'), and the browser could not connect to Unibet, so no offer there was verified."
+    },
+    {
+      "area": "Racing",
+      "result": "No UK or Irish racing today: KTB racecards (07:30 London) show 1 meeting, Deauville (France), 9 races. The KTB extra-places tracker (07:30 London) shows 0 races watched and no GB/Irish each-way terms recorded. Extra-place watch list is empty."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £288.65 (£300 monthly budget). Month-to-date from 10 Dec: £−11.35 (core £+0.36, learning £−9.31, daily £−2.40). Odds API credits left: 219.",
+    "No stop rule in force.",
+    "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-23 22:43",
+  "value_picks": [],
+  "paper_bets": [],
+  "settlement": {
+    "settled_london": "2026-12-23 22:43",
+    "day_pnl": 0,
+    "wallet_balance": 288.65,
+    "tiers": {
+      "core": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "learning": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "daily": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 4,
+        "settled": 4,
+        "open": 0,
+        "void": 0,
+        "won": 2,
+        "lost": 2,
+        "staked": 7.7,
+        "pnl": 1.86,
+        "roi_pct": 24.2,
+        "avg_clv_pct": 5.38,
+        "clv_n": 4
+      },
+      "learning": {
+        "bets": 42,
+        "settled": 42,
+        "open": 0,
+        "void": 1,
+        "won": 16,
+        "lost": 26,
+        "staked": 82.0,
+        "pnl": -10.16,
+        "roi_pct": -12.4,
+        "avg_clv_pct": 1.5,
+        "clv_n": 42
+      },
+      "daily": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "void": 0,
+        "won": 1,
+        "lost": 1,
+        "staked": 6.0,
+        "pnl": -2.4,
+        "roi_pct": -40.0,
+        "avg_clv_pct": -0.57,
+        "clv_n": 2
+      },
+      "back_to_lay": {
+        "bets": 48,
+        "settled": 48,
+        "missing_lay": 0,
+        "total_hedged_pnl": -0.4955,
+        "avg_hedged_pnl": -0.0103,
+        "unhedged_pnl_same_bets": -10.7,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "back_to_lay_by_tier": {
+        "core": {
+          "bets": 4,
+          "settled": 4,
+          "missing_lay": 0,
+          "total_hedged_pnl": 0.1938,
+          "avg_hedged_pnl": 0.0485,
+          "unhedged_pnl_same_bets": 1.86,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "learning": {
+          "bets": 42,
+          "settled": 42,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.5713,
+          "avg_hedged_pnl": -0.0136,
+          "unhedged_pnl_same_bets": -10.16,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "daily": {
+          "bets": 2,
+          "settled": 2,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.118,
+          "avg_hedged_pnl": -0.059,
+          "unhedged_pnl_same_bets": -2.4,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        }
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
   }
- ],
- "scan_schedule_london": [
-  "11:45",
-  "13:45",
-  "16:45",
-  "18:45"
- ],
- "checks": [
-  {
-   "area": "Ledger",
-   "result": "OK: today loss £0.00 / 6.67u, week loss £0.00 / 15u. Wallet stops: day £+0.00 (limit £−20), week £−2.40 (limit £−45), month drawdown 3.8% (limit 25%) → OK."
-  },
-  {
-   "area": "Football",
-   "result": "Free fixture list only (Odds API events endpoint, 0 credits, fetched 07:28 London, all active soccer competitions): 1 fixture. 18:00 Greece Super League Olympiakos Piraeus v AEK Athens, which is not in the priority scan set, so the scheduled scans (priority competitions only) are not expected to price it. No priority fixtures today. Early prices not refreshed, so no value call. Daily floor: unlikely to have a candidate, because no scanned (priority) fixture kicks off today; with no scanned fixture a morning scan counts as last chance but has no priced market to pick from. Tomorrow (Thu 24 Dec) also shows no fixtures on the free list yet."
-  },
-  {
-   "area": "Offers",
-   "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Paddy Power, Sky Bet, bet365, Coral, Betfred, William Hill and Ladbrokes promotions pages returned 403 from this network. BoyleSports returned a country-blocked page. The Unibet promotions page loaded but its offers are filled in by scripts ('Loading promotions'), and the browser could not connect to Unibet, so no offer there was verified."
-  },
-  {
-   "area": "Racing",
-   "result": "No UK or Irish racing today: KTB racecards (07:30 London) show 1 meeting, Deauville (France), 9 races. The KTB extra-places tracker (07:30 London) shows 0 races watched and no GB/Irish each-way terms recorded. Extra-place watch list is empty."
-  }
- ],
- "notes": [
-  "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
-  "Wallet £288.65 (£300 monthly budget). Month-to-date from 10 Dec: £−11.35 (core £+0.36, learning £−9.31, daily £−2.40). Odds API credits left: 219.",
-  "No stop rule in force.",
-  "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
-  "Confirm E/W terms on the bookie race page; they change during the day."
- ],
- "updated_london": "2026-12-23 07:32",
- "value_picks": [],
- "paper_bets": []
 }
