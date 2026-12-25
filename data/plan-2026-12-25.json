@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "day": "Friday",
+  "status": "planned",
+  "headline": "Morning plan: no football today, no value call yet, wallet £288.65",
+  "summary": "Free fixture list only, no prices fetched this morning, so no value call yet. No football fixtures on Friday 25 December (Christmas Day) on the free list across the active soccer competitions checked. The next fixtures are on Saturday 26 December: Australia A-League at 08:40 London, then Premier League and Championship from 12:30 London, with League One, League Two and Scottish Premiership mostly at 15:00. No UK or Irish racing today, so the extra-place watch list is empty. No matched-betting offer verified. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [],
+  "football_fixtures": [],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Ledger",
+      "result": "OK: today loss £0.00 / 6.67u, week loss £0.00 / 15u. Wallet stops: day £+0.00 (limit £−20), week £−2.40 (limit £−45), month drawdown 3.8% (limit 25%) → OK."
+    },
+    {
+      "area": "Football",
+      "result": "Free fixture list only (scan.py --date today --budget 0, Odds API events endpoint, 0 credits, fetched 07:27 London): 0 fixtures today. Tomorrow's free list (07:28 London) has Saturday 26 December: Premier League 7, Championship 12, League One 12, League Two 12, Scottish Premiership 5, Serie B 1. A separate free events check at about 07:30 London also lists Australia A-League, Western Sydney Wanderers v Newcastle Jets, 08:40 London on Saturday. Saturday windows: 08:40, 12:30, 15:00, 16:15, 17:30, 17:45 and 20:00 London. Early prices not refreshed, so no value call. Daily floor: unlikely to have a candidate, because no fixture kicks off today; the morning scan records last chance with 0 candidates and no priced market to pick from. With no football today, today is likely to be a no-bet day."
+    },
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Paddy Power, Sky Bet, bet365, Coral, Betfred, William Hill, Ladbrokes and BoyleSports promotions pages returned 403 from this network (07:28 London). The Unibet promotions page loaded (200) but its offers are filled in by scripts ('Loading promotions'), so no offer there was verified."
+    },
+    {
+      "area": "Racing",
+      "result": "No UK or Irish racing today: KTB racecards (07:28 London) show 1 meeting, Cagnes-Sur-Mer (France), 7 races, 11:00 to 14:32. Sporting Life racecards (07:28 London) also list French meetings only: Cagnes-sur-Mer and Vincennes. The KTB extra-places tracker (07:28 London) shows 0 races watched and no GB/Irish each-way terms recorded. Extra-place watch list is empty."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £288.65 (£300 monthly budget). Month-to-date from 10 Dec: £−11.35 (core £+0.36, learning £−9.31, daily £−2.40). Odds API credits left: 219.",
+    "No stop rule in force.",
+    "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-25 07:29",
+  "value_picks": [],
+  "paper_bets": []
+}
