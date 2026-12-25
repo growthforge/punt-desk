@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
   "day": "Friday",
-  "status": "planned",
-  "headline": "Morning plan: no football today, no value call yet, wallet £288.65",
+  "status": "settled",
+  "headline": "No paper bets, £0.00 P&L, wallet £288.65",
   "summary": "Free fixture list only, no prices fetched this morning, so no value call yet. No football fixtures on Friday 25 December (Christmas Day) on the free list across the active soccer competitions checked. The next fixtures are on Saturday 26 December: Australia A-League at 08:40 London, then Premier League and Championship from 12:30 London, with League One, League Two and Scottish Premiership mostly at 15:00. No UK or Irish racing today, so the extra-place watch list is empty. No matched-betting offer verified. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [],
@@ -38,7 +38,138 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-25 07:29",
+  "updated_london": "2026-12-25 22:45",
   "value_picks": [],
-  "paper_bets": []
+  "paper_bets": [],
+  "settlement": {
+    "settled_london": "2026-12-25 22:45",
+    "day_pnl": 0,
+    "wallet_balance": 288.65,
+    "tiers": {
+      "core": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "learning": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "daily": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 4,
+        "settled": 4,
+        "open": 0,
+        "void": 0,
+        "won": 2,
+        "lost": 2,
+        "staked": 7.7,
+        "pnl": 1.86,
+        "roi_pct": 24.2,
+        "avg_clv_pct": 5.38,
+        "clv_n": 4
+      },
+      "learning": {
+        "bets": 42,
+        "settled": 42,
+        "open": 0,
+        "void": 1,
+        "won": 16,
+        "lost": 26,
+        "staked": 82.0,
+        "pnl": -10.16,
+        "roi_pct": -12.4,
+        "avg_clv_pct": 1.5,
+        "clv_n": 42
+      },
+      "daily": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "void": 0,
+        "won": 1,
+        "lost": 1,
+        "staked": 6.0,
+        "pnl": -2.4,
+        "roi_pct": -40.0,
+        "avg_clv_pct": -0.57,
+        "clv_n": 2
+      },
+      "back_to_lay": {
+        "bets": 48,
+        "settled": 48,
+        "missing_lay": 0,
+        "total_hedged_pnl": -0.4955,
+        "avg_hedged_pnl": -0.0103,
+        "unhedged_pnl_same_bets": -10.7,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "back_to_lay_by_tier": {
+        "core": {
+          "bets": 4,
+          "settled": 4,
+          "missing_lay": 0,
+          "total_hedged_pnl": 0.1938,
+          "avg_hedged_pnl": 0.0485,
+          "unhedged_pnl_same_bets": 1.86,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "learning": {
+          "bets": 42,
+          "settled": 42,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.5713,
+          "avg_hedged_pnl": -0.0136,
+          "unhedged_pnl_same_bets": -10.16,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "daily": {
+          "bets": 2,
+          "settled": 2,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.118,
+          "avg_hedged_pnl": -0.059,
+          "unhedged_pnl_same_bets": -2.4,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        }
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+  }
 }

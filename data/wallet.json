@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 288.65,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-24 22:43",
+  "updated_london": "2026-12-25 22:45",
   "bets": [
     {
       "id": "PB0001",
@@ -2295,6 +2295,24 @@
         "bets": 0,
         "pnl": 0
       }
+    },
+    {
+      "date": "2026-12-25",
+      "bets": 0,
+      "pnl": 0,
+      "balance": 288.65,
+      "core": {
+        "bets": 0,
+        "pnl": 0
+      },
+      "learning": {
+        "bets": 0,
+        "pnl": 0
+      },
+      "daily": {
+        "bets": 0,
+        "pnl": 0
+      }
     }
   ],
   "tiers": {
@@ -2472,7 +2490,7 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
@@ -2552,6 +2570,26 @@
       "london": "2026-12-24 18:52",
       "event": "daily floor",
       "reason": "daily floor: no candidate"
+    },
+    {
+      "london": "2026-12-25 11:50",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
+    },
+    {
+      "london": "2026-12-25 13:55",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
+    },
+    {
+      "london": "2026-12-25 16:57",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
+    },
+    {
+      "london": "2026-12-25 18:58",
+      "event": "daily floor",
+      "reason": "daily floor: no candidate"
     }
   ],
   "daily_floor": {
@@ -2575,6 +2613,12 @@
     },
     "2026-12-24": {
       "checked_london": "2026-12-24 18:52",
+      "status": "no-candidate",
+      "reason": "daily floor: no candidate",
+      "candidates": 0
+    },
+    "2026-12-25": {
+      "checked_london": "2026-12-25 18:58",
       "status": "no-candidate",
       "reason": "daily floor: no candidate",
       "candidates": 0
