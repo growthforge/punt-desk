@@ -1,0 +1,878 @@
+{
+  "date": "2026-12-26",
+  "day": "Saturday",
+  "status": "planned",
+  "headline": "Morning plan: no value call yet, 49 scanned fixtures, 19 extra-place races on watch",
+  "summary": "Free fixture list only, no prices fetched this morning, so no value call yet. Saturday 26 December has 49 fixtures in the priority scan set: Premier League 7, Championship 12, League One 12, League Two 12, Scottish Premiership 5 and Serie B 1, kicking off from 12:30 to 20:00 London. A separate free events check also lists Australia A-League at 08:40 and Belgium First Division at 12:30, 15:00, 17:15 and 19:45, outside the priority scan set. Pre-kick-off scans run at 11:45, 13:45, 16:45 and 18:45 London. The daily floor is likely to have candidates if nothing else is logged, because fixtures run through 20:00 and the 18:45 scan is the last chance, but prices were not checked this morning. 19 extra-place races are on watch. No matched-betting offer verified. Model estimates. Practice money only.",
+  "matched_betting": [],
+  "extra_place": [
+    {
+      "time": "12:48",
+      "race": "Down Royal Adare Manor Opportunity Handicap Hurdle",
+      "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "15 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Betfred",
+            "Unibet",
+            "Bet Victor",
+            "Virgin Bet",
+            "BoyleSports",
+            "Betano",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:00",
+      "race": "Wetherby Boyle Sports Novices' Handicap Hurdle Race (GBB Race)",
+      "book": "Bet365, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Unibet",
+            "Virgin Bet",
+            "BoyleSports",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:35",
+      "race": "Wetherby Boyle Sports Rowland Meyrick Handicap Steeple Chase (Premier Handicap) (GBB Race)",
+      "book": "Bet365, Betfred, Virgin Bet",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Virgin Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:42",
+      "race": "Fontwell tigerbet.co.uk Happy New Year Handicap Steeple Chase",
+      "book": "Bet365, Betfred, Virgin Bet",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Virgin Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:45",
+      "race": "Leopardstown Sandyford House/Panacea Novice Handicap Hurdle",
+      "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet, Dragon Bet",
+      "places": "5 places at 1/5, Extra place, smaller fraction; 3 places at 1/5, Fewer places",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "21 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "5 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Betfred",
+            "Unibet",
+            "Bet Victor",
+            "Virgin Bet",
+            "BoyleSports",
+            "Betano",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        },
+        {
+          "terms": "3 places at 1/5",
+          "against": "Fewer places",
+          "books": [
+            "Dragon Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:50",
+      "race": "Wolverhampton (AW) All Weather Championships Handicap Stakes",
+      "book": "Bet365, Betfred",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "13:58",
+      "race": "Down Royal BAR 1 Betting Handicap Steeplechase",
+      "book": "Bet365, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, BetMGM, 10Bet",
+      "places": "5 places at 1/5, Extra place, smaller fraction",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "16 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "5 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Unibet",
+            "Virgin Bet",
+            "BoyleSports",
+            "Midnite",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:08",
+      "race": "Limerick Mr. Binman Mares Handicap Hurdle",
+      "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "15 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Betfred",
+            "Unibet",
+            "Bet Victor",
+            "Virgin Bet",
+            "BoyleSports",
+            "Betano",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:15",
+      "race": "Aintree William Hill Best Odds Guaranteed Handicap Steeple Chase (Challenger Staying Chase Series Qualifier) (GBB Race)",
+      "book": "Virgin Bet, 10Bet",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Virgin Bet",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:45",
+      "race": "Wetherby Boyle Sports Handicap Steeple Chase (GBB Race)",
+      "book": "Bet365, Ladbrokes, Coral, Betfred, Virgin Bet",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Betfred",
+            "Virgin Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:52",
+      "race": "Fontwell betting.bet Horse Racing Tips Handicap Steeple Chase (Fontwell Chase Series Qualifier)",
+      "book": "Bet365, Betfred, Virgin Bet",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Virgin Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:55",
+      "race": "Leopardstown Racing Post Handicap Steeplechase",
+      "book": "Bet365, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "5 places at 1/5, Extra place, smaller fraction",
+      "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+      "runners": "17 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "5 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Unibet",
+            "Bet Victor",
+            "Virgin Bet",
+            "BoyleSports",
+            "Betano",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "14:57",
+      "race": "Market Rasen Pallinc Lincolnshire National Handicap Steeple Chase (GBB Race)",
+      "book": "Bet365",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "15:09",
+      "race": "Lingfield (AW) Midnite A Next Generation Betting App Handicap Stakes",
+      "book": "Bet365, Betfred",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "15:17",
+      "race": "Wetherby Boyle Sports Back Yourself Handicap Hurdle Race (Go North Sea Pigeon Series Qualifier)",
+      "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Betfred",
+            "Unibet",
+            "Bet Victor",
+            "Virgin Bet",
+            "BoyleSports",
+            "Betano",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "15:20",
+      "race": "Limerick BRC McMahon Reinforcements Handicap Steeplechase",
+      "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "13 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Betfred",
+            "Unibet",
+            "Virgin Bet",
+            "BoyleSports",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "15:39",
+      "race": "Lingfield (AW) Make The Move To Midnite Handicap Stakes",
+      "book": "Bet365, Betfred",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "16:30",
+      "race": "Wolverhampton (AW) Midnite It's Actually Pretty Good Handicap Stakes (GBBPlus Race)",
+      "book": "Bet365, Ladbrokes, Coral, Betfred",
+      "places": "3 places at 1/5, Extra place, smaller fraction",
+      "standard": "2 places at 1/4 (5 to 7 runners)",
+      "runners": "7 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "3 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Ladbrokes",
+            "Coral",
+            "Betfred"
+          ]
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "race": "Wolverhampton (AW) Midnite A Next Generation Betting App Handicap Stakes",
+      "book": "Bet365, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+      "places": "4 places at 1/5, Extra place, smaller fraction",
+      "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+      "runners": "12 runners",
+      "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+      "source": "kickthebookies.com extra-places tracker",
+      "fetched_london": "07:28",
+      "terms_by_group": [
+        {
+          "terms": "4 places at 1/5",
+          "against": "Extra place, smaller fraction",
+          "books": [
+            "Bet365",
+            "Betfred",
+            "Unibet",
+            "Virgin Bet",
+            "BoyleSports",
+            "Midnite",
+            "Spreadex",
+            "Sporting Index",
+            "BetMGM",
+            "10Bet"
+          ]
+        }
+      ]
+    }
+  ],
+  "football_fixtures": [
+    {
+      "kickoff_london": "08:40",
+      "league": "australia aleague",
+      "event": "Western Sydney Wanderers v Newcastle Jets FC",
+      "in_priority_scan": false
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "belgium first div",
+      "event": "Club Brugge v Charleroi",
+      "in_priority_scan": false
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "efl champ",
+      "event": "Bolton Wanderers v Burnley",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "efl champ",
+      "event": "Sheffield United v Middlesbrough",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "12:30",
+      "league": "epl",
+      "event": "Aston Villa v Leeds United",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "belgium first div",
+      "event": "KV Kortrijk v Cercle Brugge KSV",
+      "in_priority_scan": false
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Blackburn Rovers v Birmingham City",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Cardiff City v Millwall",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Charlton Athletic v Southampton",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Lincoln City v West Bromwich Albion",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Portsmouth v Watford",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Preston North End v Derby County",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Queens Park Rangers v Bristol City",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Stoke City v Wrexham AFC",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "West Ham United v Norwich City",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "efl champ",
+      "event": "Wolverhampton Wanderers v Swansea City",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Bradford City v Stockport County FC",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Burton Albion v Sheffield Wednesday",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Doncaster Rovers v Wigan Athletic",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Huddersfield Town v Blackpool",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Leicester City v Wimbledon",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Luton v Bromley FC",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Mansfield Town v Barnsley",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Milton Keynes Dons v Leyton Orient",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Notts County v Cambridge United",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Oxford United v Plymouth Argyle",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Peterborough United v Wycombe Wanderers",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league1",
+      "event": "Stevenage v Reading",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Barnet v Colchester United",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Bristol Rovers v Walsall",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Cheltenham Town v Port Vale",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Chesterfield FC v Northampton Town",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Crawley Town v Gillingham",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Exeter City v Newport County",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Fleetwood Town v Crewe Alexandra",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Oldham Athletic v York City",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Rotherham United v Rochdale",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Salford City v Grimsby Town",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Shrewsbury Town v Swindon Town",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "england league2",
+      "event": "Tranmere Rovers v Accrington Stanley",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "epl",
+      "event": "Everton v Sunderland",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "epl",
+      "event": "Fulham v Brighton and Hove Albion",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "epl",
+      "event": "Ipswich Town v Brentford",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "epl",
+      "event": "Tottenham Hotspur v Bournemouth",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "Celtic v Motherwell",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "Dundee FC v St Mirren",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "Falkirk F.C. v Dundee United",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "15:00",
+      "league": "spl",
+      "event": "St Johnstone v Aberdeen",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "16:15",
+      "league": "italy serie b",
+      "event": "Avellino v Juve Stabia",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "17:15",
+      "league": "belgium first div",
+      "event": "Leuven v Westerlo",
+      "in_priority_scan": false
+    },
+    {
+      "kickoff_london": "17:30",
+      "league": "epl",
+      "event": "Hull City v Liverpool",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "17:45",
+      "league": "spl",
+      "event": "Kilmarnock v Rangers",
+      "in_priority_scan": true
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "belgium first div",
+      "event": "RAAL La Louvière v SK Beveren",
+      "in_priority_scan": false
+    },
+    {
+      "kickoff_london": "19:45",
+      "league": "belgium first div",
+      "event": "Standard Liege v Union Saint-Gilloise",
+      "in_priority_scan": false
+    },
+    {
+      "kickoff_london": "20:00",
+      "league": "epl",
+      "event": "Newcastle United v Manchester City",
+      "in_priority_scan": true
+    }
+  ],
+  "scan_schedule_london": [
+    "11:45",
+    "13:45",
+    "16:45",
+    "18:45"
+  ],
+  "checks": [
+    {
+      "area": "Ledger",
+      "result": "OK: today loss £0.00 / 6.67u, week loss £0.00 / 15u. Wallet stops: day £+0.00 (limit £−20), week £−2.40 (limit £−45), month drawdown 3.8% (limit 25%) → OK."
+    },
+    {
+      "area": "Football",
+      "result": "Free fixture list only (scan.py --date today --budget 0, Odds API events endpoint, 0 credits, fetched 07:27 London): 49 fixtures in the priority scan set. Premier League 7, Championship 12, League One 12, League Two 12, Scottish Premiership 5, Serie B 1. Windows: 12:30 (Aston Villa v Leeds United, Bolton Wanderers v Burnley, Sheffield United v Middlesbrough), 15:00 (the bulk of the card), 16:15 Serie B Avellino v Juve Stabia, 17:30 Hull City v Liverpool, 17:45 Kilmarnock v Rangers, 20:00 Newcastle United v Manchester City. A separate free events check at 07:28 London also lists Australia A-League, Western Sydney Wanderers v Newcastle Jets, 08:40 London, and Belgium First Division (5), outside the priority scan set. Early prices not refreshed, so no value call. Daily floor: not checked this morning (odds not fetched). It is not last chance yet: 49 scanned fixtures kick off today after 12:00. Last chance is the 18:45 scan, which can still see the 20:00 kick-off. With a full card through the evening, a floor candidate (EV −2% or better, odds 4.0 or less) is likely if nothing else is logged, but that is not confirmed without prices."
+    },
+    {
+      "area": "Offers",
+      "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Paddy Power, Sky Bet, bet365, Coral, Betfred, William Hill, Ladbrokes and BoyleSports promotions pages returned 403 from this network (07:28 London). The Unibet promotions page loaded (200) but its offers are filled in by scripts ('Loading promotions'), so no offer there was verified."
+    },
+    {
+      "area": "Racing",
+      "result": "Extra-place watch list only: 19 races still to run with an extra place or a better fraction (KTB, 77 races watched, terms as at 07:28 London). Meetings on Sporting Life (07:28 London) include Kempton, Aintree, Wetherby, Wincanton, Market Rasen, Fontwell, Lingfield, Wolverhampton, Leopardstown, Limerick and Down Royal. Highlight: 13:45 Leopardstown Sandyford House/Panacea Novice Handicap Hurdle, 21 runners, 5 places at 1/5 against a standard of 4 places at 1/4, at 14 books. No liquid exchange market checked, so no value call."
+    }
+  ],
+  "notes": [
+    "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+    "Wallet £288.65 (£300 monthly budget). Month-to-date from 10 Dec: £−11.35 (core £+0.36, learning £−9.31, daily £−2.40). Odds API credits left: 219.",
+    "No stop rule in force.",
+    "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
+    "Confirm E/W terms on the bookie race page; they change during the day."
+  ],
+  "updated_london": "2026-12-26 07:30",
+  "value_picks": [],
+  "paper_bets": []
+}
