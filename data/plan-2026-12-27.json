@@ -2,8 +2,8 @@
   "date": "2026-12-27",
   "day": "Sunday",
   "status": "pending",
-  "headline": "Morning plan: no value call yet (early prices not refreshed). 14 priority fixtures, 17 extra-place races on watch. Wallet £285.89.",
-  "summary": "Free fixture list only, no prices fetched this morning, so no value call yet. 14 fixtures in the priority scan set on Sunday 27 December, kicking off from 11:30 to 19:00 London: Serie B 9, Premier League 3, Scottish Premiership 1, Portugal Primeira Liga 1. Scans run at 11:45, 13:45, 16:45 and 18:45 London. The 11:30 Serie B match Modena v Palermo kicks off before the first scan. The 18:45 scan is the last chance for the daily floor and can still see 19:00 Crystal Palace v Arsenal, so a floor candidate is possible if nothing else is logged, but that is not confirmed without prices. 17 extra-place races on watch. No matched-betting offer verified. Model estimates. Practice money only.",
+  "headline": "0 core + 2 learning paper bets",
+  "summary": "0 core + 2 learning paper bets logged. Closest: Virtus Entella v Benevento · Draw @ 3.2 (grosvenor) · fair 3.176 · EV +0.77% (core bar 5.0%). 1 scan(s) today, latest 2026-12-27 11:53 London, 10 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -597,7 +597,189 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-27 07:29",
+  "updated_london": "2026-12-27 11:53",
   "value_picks": [],
-  "paper_bets": []
+  "paper_bets": [
+    {
+      "id": "PB0060",
+      "date": "2026-12-27",
+      "tier": "learning",
+      "event": "Virtus Entella v Benevento",
+      "event_id": "0d2f647dc5341d3308dfff76d331634f",
+      "league": "soccer_italy_serie_b",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-27 14:00",
+      "book": "grosvenor",
+      "odds": 3.2,
+      "fair": 3.176,
+      "p_est": 0.3149,
+      "ev": 0.0077,
+      "ev_pct": 0.77,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-27 11:53",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    },
+    {
+      "id": "PB0061",
+      "date": "2026-12-27",
+      "tier": "learning",
+      "event": "Südtirol v Carrarese",
+      "event_id": "ed51126bb981ccdc5f5eb1ce0a811f95",
+      "league": "soccer_italy_serie_b",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2026-12-27 14:00",
+      "book": "grosvenor",
+      "odds": 2.95,
+      "fair": 2.928,
+      "p_est": 0.3416,
+      "ev": 0.0077,
+      "ev_pct": 0.77,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-27 11:53",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "closest_candidates": [
+    {
+      "event": "Virtus Entella v Benevento",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-27 14:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.2,
+      "fair": 3.176,
+      "best_ev_pct": 0.77,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Südtirol v Carrarese",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-27 14:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 2.95,
+      "fair": 2.928,
+      "best_ev_pct": 0.77,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Arezzo v Vicenza",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-27 14:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.25,
+      "fair": 3.241,
+      "best_ev_pct": 0.26,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Cremonese v Ascoli",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-27 14:00",
+      "selection": "Draw",
+      "book": "grosvenor",
+      "odds": 3.7,
+      "fair": 3.731,
+      "best_ev_pct": -0.83,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Cesena FC v Pisa",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-27 16:15",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 3.4,
+      "fair": 3.438,
+      "best_ev_pct": -1.12,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Mantova v Padova",
+      "market": "1X2",
+      "league": "soccer_italy_serie_b",
+      "kickoff_london": "2026-12-27 14:00",
+      "selection": "Mantova (home)",
+      "book": "grosvenor",
+      "odds": 1.47,
+      "fair": 1.493,
+      "best_ev_pct": -1.56,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Manchester United v Nottingham Forest",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2026-12-27 16:30",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 3.75,
+      "fair": 3.817,
+      "best_ev_pct": -1.75,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Coventry City v Chelsea",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2026-12-27 14:00",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 4.25,
+      "fair": 4.326,
+      "best_ev_pct": -1.76,
+      "core_bar_pct": 3.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2026-12-27 11:53",
+      "window_london": [
+        "Sun 27 Dec 12:02",
+        "Sun 27 Dec 16:52"
+      ],
+      "credits_spent": 3,
+      "event_markets": 10,
+      "with_betfair_ref": 10,
+      "core_candidates": 0,
+      "learning_candidates": 2,
+      "best_ev_pct": 0.77,
+      "daily_floor": "has-bet"
+    }
+  ],
+  "tier_counts": {
+    "core": 0,
+    "learning": 2,
+    "daily": 0
+  }
 }
