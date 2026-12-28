@@ -2,6 +2,16 @@
   "latest": "2026-12-28",
   "days": [
     {
+      "date": "2026-12-28",
+      "status": "settled",
+      "headline": "1 paper bets (0 core, 1 learning), day P&L £+0.39, wallet £277.28",
+      "bets": 1,
+      "pnl": 0.39,
+      "core_bets": 0,
+      "learning_bets": 1,
+      "daily_bets": 0
+    },
+    {
       "date": "2026-12-27",
       "status": "settled",
       "headline": "3 paper bets (0 core, 3 learning), day P&L £-9.00, wallet £276.89",
@@ -263,16 +273,6 @@
       "headline": "No-value night, 0 bets (football + greyhound checks)",
       "bets": 0,
       "pnl": 0
-    },
-    {
-      "date": "2026-12-28",
-      "status": "pending",
-      "headline": "0 core + 1 learning paper bets",
-      "bets": 1,
-      "pnl": 0,
-      "core_bets": 0,
-      "learning_bets": 0,
-      "daily_bets": 0
     }
   ]
 }

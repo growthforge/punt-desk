@@ -2,9 +2,9 @@
   "currency": "GBP",
   "start_balance": 100,
   "start_date": "2026-11-23",
-  "balance": 276.89,
+  "balance": 277.28,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-28 17:00",
+  "updated_london": "2026-12-28 22:42",
   "bets": [
     {
       "id": "PB0001",
@@ -2503,15 +2503,24 @@
       "stake": 3.0,
       "fetched_london": "2026-12-28 17:00",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.39,
+      "closing_fair": 1.123,
+      "clv": 0.0062,
+      "result_source": "ESPN por.1",
+      "score": "3-1",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2026-12-28 22:42",
+      "closing_scan_london": "2026-12-28 18:54",
+      "hedge_pnl": -0.007,
+      "hedge_lay_odds": 1.13,
+      "hedge_lay_stake": 3.054,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-28 18:54",
+      "hedge_mins_before_ko": 110,
+      "hedge_note": null
     }
   ],
   "days": [
@@ -2900,6 +2909,24 @@
         "bets": 0,
         "pnl": 0
       }
+    },
+    {
+      "date": "2026-12-28",
+      "bets": 1,
+      "pnl": 0.39,
+      "balance": 277.28,
+      "core": {
+        "bets": 0,
+        "pnl": 0
+      },
+      "learning": {
+        "bets": 1,
+        "pnl": 0.39
+      },
+      "daily": {
+        "bets": 0,
+        "pnl": 0
+      }
     }
   ],
   "tiers": {
@@ -2917,17 +2944,17 @@
       "clv_n": 4
     },
     "learning": {
-      "bets": 55,
-      "settled": 55,
+      "bets": 56,
+      "settled": 56,
       "open": 0,
       "void": 1,
-      "won": 20,
+      "won": 21,
       "lost": 35,
-      "staked": 121.0,
-      "pnl": -21.92,
-      "roi_pct": -18.1,
-      "avg_clv_pct": 1.37,
-      "clv_n": 55
+      "staked": 124.0,
+      "pnl": -21.53,
+      "roi_pct": -17.4,
+      "avg_clv_pct": 1.36,
+      "clv_n": 56
     },
     "daily": {
       "bets": 2,
@@ -2943,12 +2970,12 @@
       "clv_n": 2
     },
     "back_to_lay": {
-      "bets": 61,
-      "settled": 61,
+      "bets": 62,
+      "settled": 62,
       "missing_lay": 0,
-      "total_hedged_pnl": -0.7967,
-      "avg_hedged_pnl": -0.0131,
-      "unhedged_pnl_same_bets": -22.46,
+      "total_hedged_pnl": -0.8037,
+      "avg_hedged_pnl": -0.013,
+      "unhedged_pnl_same_bets": -22.07,
       "commission_pct": 2.0,
       "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
     },
@@ -2964,12 +2991,12 @@
         "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
       },
       "learning": {
-        "bets": 55,
-        "settled": 55,
+        "bets": 56,
+        "settled": 56,
         "missing_lay": 0,
-        "total_hedged_pnl": -0.8725,
-        "avg_hedged_pnl": -0.0159,
-        "unhedged_pnl_same_bets": -21.92,
+        "total_hedged_pnl": -0.8795,
+        "avg_hedged_pnl": -0.0157,
+        "unhedged_pnl_same_bets": -21.53,
         "commission_pct": 2.0,
         "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
       },
@@ -3082,12 +3109,12 @@
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": 0,
+    "day_pnl": 0.39,
     "day_limit": -20.0,
-    "week_pnl": 0,
+    "week_pnl": 0.39,
     "week_limit": -45.0,
-    "month_pnl": -23.11,
-    "month_drawdown_pct": 7.7,
+    "month_pnl": -22.72,
+    "month_drawdown_pct": 7.6,
     "month_limit_pct": 25.0,
     "week_start": "2026-12-28",
     "month_start": "2026-12-10"
