@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 276.89,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2026-12-27 22:45",
+  "updated_london": "2026-12-28 17:00",
   "bets": [
     {
       "id": "PB0001",
@@ -2481,6 +2481,37 @@
       "hedge_lay_scan_london": "2026-12-27 16:56",
       "hedge_mins_before_ko": 93,
       "hedge_note": null
+    },
+    {
+      "id": "PB0063",
+      "date": "2026-12-28",
+      "tier": "learning",
+      "event": "FC Porto v Nacional",
+      "event_id": "fdb2a62776da25e9c6cfea171b08cec0",
+      "league": "soccer_portugal_primeira_liga",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "FC Porto (home)",
+      "kickoff_london": "2026-12-28 20:45",
+      "book": "ladbrokes_uk",
+      "odds": 1.13,
+      "fair": 1.12,
+      "p_est": 0.8928,
+      "ev": 0.0089,
+      "ev_pct": 0.89,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2026-12-28 17:00",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "days": [
@@ -3046,19 +3077,19 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2026-12-27",
+    "as_of": "2026-12-28",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": -9.0,
+    "day_pnl": 0,
     "day_limit": -20.0,
-    "week_pnl": -14.16,
+    "week_pnl": 0,
     "week_limit": -45.0,
     "month_pnl": -23.11,
     "month_drawdown_pct": 7.7,
     "month_limit_pct": 25.0,
-    "week_start": "2026-12-21",
+    "week_start": "2026-12-28",
     "month_start": "2026-12-10"
   },
   "skips": [
