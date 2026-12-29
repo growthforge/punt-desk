@@ -1,6 +1,16 @@
 {
-  "latest": "2026-12-28",
+  "latest": "2026-12-29",
   "days": [
+    {
+      "date": "2026-12-29",
+      "status": "open",
+      "headline": "Morning plan: 41 priority football fixtures, 14 extra-place races on watch. No paper bets yet.",
+      "bets": 0,
+      "pnl": 0,
+      "core_bets": 0,
+      "learning_bets": 0,
+      "daily_bets": 0
+    },
     {
       "date": "2026-12-28",
       "status": "settled",
