@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
   "day": "Wednesday",
-  "status": "open",
-  "headline": "0 core + 1 learning paper bets",
+  "status": "settled",
+  "headline": "1 paper bets (0 core, 1 learning), day P&L £-3.00, wallet £271.13",
   "summary": "0 core + 1 learning paper bets logged. Closest: Fulham v Arsenal · Draw @ 4.25 (unibet_uk) · fair 4.228 · EV +0.53% (core bar 3.0%). 2 scan(s) today, latest 2026-12-30 18:50 London, 14 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
@@ -378,7 +378,7 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2026-12-30 18:50",
+  "updated_london": "2026-12-30 22:38",
   "value_picks": [],
   "paper_bets": [
     {
@@ -402,15 +402,24 @@
       "stake": 3.0,
       "fetched_london": "2026-12-30 18:50",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -3.0,
+      "closing_fair": 4.228,
+      "clv": 0.0052,
+      "result_source": "ESPN eng.1",
+      "score": "1-2",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2026-12-30 22:38",
+      "closing_scan_london": "2026-12-30 18:50",
+      "hedge_pnl": -0.0806,
+      "hedge_lay_odds": 4.3,
+      "hedge_lay_stake": 2.979,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-30 18:50",
+      "hedge_mins_before_ko": 39,
+      "hedge_note": null
     }
   ],
   "scans": [
@@ -545,5 +554,136 @@
       "best_ev_pct": -1.54,
       "core_bar_pct": 3.0
     }
-  ]
+  ],
+  "settlement": {
+    "settled_london": "2026-12-30 22:38",
+    "day_pnl": -3.0,
+    "wallet_balance": 271.13,
+    "tiers": {
+      "core": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "learning": {
+        "bets": 1,
+        "settled": 1,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 1,
+        "staked": 3.0,
+        "pnl": -3.0,
+        "roi_pct": -100.0,
+        "avg_clv_pct": 0.52,
+        "clv_n": 1
+      },
+      "daily": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 5,
+        "settled": 5,
+        "open": 0,
+        "void": 0,
+        "won": 2,
+        "lost": 3,
+        "staked": 10.7,
+        "pnl": -1.14,
+        "roi_pct": -10.7,
+        "avg_clv_pct": 6.68,
+        "clv_n": 5
+      },
+      "learning": {
+        "bets": 65,
+        "settled": 65,
+        "open": 0,
+        "void": 1,
+        "won": 23,
+        "lost": 42,
+        "staked": 151.0,
+        "pnl": -24.68,
+        "roi_pct": -16.3,
+        "avg_clv_pct": 1.09,
+        "clv_n": 65
+      },
+      "daily": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "void": 0,
+        "won": 1,
+        "lost": 1,
+        "staked": 6.0,
+        "pnl": -2.4,
+        "roi_pct": -40.0,
+        "avg_clv_pct": -0.57,
+        "clv_n": 2
+      },
+      "back_to_lay": {
+        "bets": 72,
+        "settled": 72,
+        "missing_lay": 0,
+        "total_hedged_pnl": -1.4301,
+        "avg_hedged_pnl": -0.0199,
+        "unhedged_pnl_same_bets": -28.22,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "back_to_lay_by_tier": {
+        "core": {
+          "bets": 5,
+          "settled": 5,
+          "missing_lay": 0,
+          "total_hedged_pnl": 0.3822,
+          "avg_hedged_pnl": 0.0764,
+          "unhedged_pnl_same_bets": -1.14,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "learning": {
+          "bets": 65,
+          "settled": 65,
+          "missing_lay": 0,
+          "total_hedged_pnl": -1.6943,
+          "avg_hedged_pnl": -0.0261,
+          "unhedged_pnl_same_bets": -24.68,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "daily": {
+          "bets": 2,
+          "settled": 2,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.118,
+          "avg_hedged_pnl": -0.059,
+          "unhedged_pnl_same_bets": -2.4,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        }
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+  }
 }
