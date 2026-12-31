@@ -1,9 +1,9 @@
 {
   "date": "2026-12-31",
   "day": "Thursday",
-  "status": "planned",
-  "headline": "1 core + 0 learning paper bets",
-  "summary": "1 core + 0 learning paper bets logged. Closest: Al-Ittihad v Al-Taawoun · Al-Taawoun (away) @ 7.0 (betfair_sb_uk) · fair 6.516 · EV +7.42% (core bar 5.0%). 1 scan(s) today, latest 2026-12-31 07:40 London, 4 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "status": "settled",
+  "headline": "1 paper bets (1 core, 0 learning), day P&L £-3.00, wallet £268.13",
+  "summary": "1 core + 0 learning paper bets logged. Closest: Al-Ittihad v Al-Taawoun · Al-Ittihad (home) @ 1.5 (unibet_uk) · fair 1.534 · EV -2.24% (core bar 5.0%). 3 scan(s) today, latest 2026-12-31 13:52 London, 2 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -413,7 +413,7 @@
     "Confirm E/W terms on the bookie race page; they change during the day.",
     "From 31 Dec, future default scans automatically use other football competitions when no priority fixture remains today."
   ],
-  "updated_london": "2026-12-31 07:45",
+  "updated_london": "2026-12-31 22:41",
   "value_picks": [
     {
       "event": "Al-Ittihad v Al-Taawoun",
@@ -453,15 +453,24 @@
       "stake": 3.0,
       "fetched_london": "2026-12-31 07:40",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -3.0,
+      "closing_fair": 6.662,
+      "clv": 0.0507,
+      "result_source": "ESPN ksa.1",
+      "score": "2-2",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2026-12-31 22:41",
+      "closing_scan_london": "2026-12-31 13:52",
+      "hedge_pnl": -0.0516,
+      "hedge_lay_odds": 7.0,
+      "hedge_lay_stake": 3.009,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2026-12-31 13:52",
+      "hedge_mins_before_ko": 187,
+      "hedge_note": null
     }
   ],
   "scans": [
@@ -477,6 +486,34 @@
       "core_candidates": 1,
       "learning_candidates": 0,
       "best_ev_pct": 7.42
+    },
+    {
+      "scan_london": "2026-12-31 11:57",
+      "window_london": [
+        "Thu 31 Dec 12:05",
+        "Fri 01 Jan 00:00"
+      ],
+      "credits_spent": 1,
+      "event_markets": 3,
+      "with_betfair_ref": 3,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -2.24,
+      "daily_floor": "has-bet"
+    },
+    {
+      "scan_london": "2026-12-31 13:52",
+      "window_london": [
+        "Thu 31 Dec 14:01",
+        "Fri 01 Jan 00:00"
+      ],
+      "credits_spent": 1,
+      "event_markets": 2,
+      "with_betfair_ref": 2,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -2.24,
+      "daily_floor": "has-bet"
     }
   ],
   "tier_counts": {
@@ -490,35 +527,11 @@
       "market": "1X2",
       "league": "soccer_saudi_arabia_pro_league",
       "kickoff_london": "2026-12-31 17:00",
-      "selection": "Al-Taawoun (away)",
-      "book": "betfair_sb_uk",
-      "odds": 7.0,
-      "fair": 6.516,
-      "best_ev_pct": 7.42,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Central Coast Mariners v Melbourne City",
-      "market": "1X2",
-      "league": "soccer_australia_aleague",
-      "kickoff_london": "2026-12-31 08:00",
-      "selection": "Melbourne City (away)",
-      "book": "grosvenor",
-      "odds": 1.68,
-      "fair": 1.693,
-      "best_ev_pct": -0.76,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Al-Ettifaq v Al-Fayha",
-      "market": "1X2",
-      "league": "soccer_saudi_arabia_pro_league",
-      "kickoff_london": "2026-12-31 13:10",
-      "selection": "Al-Fayha (away)",
-      "book": "betfair_sb_uk",
-      "odds": 3.9,
-      "fair": 3.965,
-      "best_ev_pct": -1.63,
+      "selection": "Al-Ittihad (home)",
+      "book": "unibet_uk",
+      "odds": 1.5,
+      "fair": 1.534,
+      "best_ev_pct": -2.24,
       "core_bar_pct": 5.0
     },
     {
@@ -526,16 +539,147 @@
       "market": "1X2",
       "league": "soccer_saudi_arabia_pro_league",
       "kickoff_london": "2026-12-31 15:10",
-      "selection": "Al-Hazem (away)",
-      "book": "paddypower",
-      "odds": 3.4,
-      "fair": 3.465,
-      "best_ev_pct": -1.86,
+      "selection": "Al-Kholood (home)",
+      "book": "betfred_uk",
+      "odds": 2.15,
+      "fair": 2.2,
+      "best_ev_pct": -2.28,
       "core_bar_pct": 5.0
     }
   ],
   "fallback": {
     "active": true,
     "reason": "No priority fixtures today; scanned A-League and Saudi Pro League."
+  },
+  "settlement": {
+    "settled_london": "2026-12-31 22:41",
+    "day_pnl": -3.0,
+    "wallet_balance": 268.13,
+    "tiers": {
+      "core": {
+        "bets": 1,
+        "settled": 1,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 1,
+        "staked": 3.0,
+        "pnl": -3.0,
+        "roi_pct": -100.0,
+        "avg_clv_pct": 5.07,
+        "clv_n": 1
+      },
+      "learning": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      },
+      "daily": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 6,
+        "settled": 6,
+        "open": 0,
+        "void": 0,
+        "won": 2,
+        "lost": 4,
+        "staked": 13.7,
+        "pnl": -4.14,
+        "roi_pct": -30.2,
+        "avg_clv_pct": 6.41,
+        "clv_n": 6
+      },
+      "learning": {
+        "bets": 65,
+        "settled": 65,
+        "open": 0,
+        "void": 1,
+        "won": 23,
+        "lost": 42,
+        "staked": 151.0,
+        "pnl": -24.68,
+        "roi_pct": -16.3,
+        "avg_clv_pct": 1.09,
+        "clv_n": 65
+      },
+      "daily": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "void": 0,
+        "won": 1,
+        "lost": 1,
+        "staked": 6.0,
+        "pnl": -2.4,
+        "roi_pct": -40.0,
+        "avg_clv_pct": -0.57,
+        "clv_n": 2
+      },
+      "back_to_lay": {
+        "bets": 73,
+        "settled": 73,
+        "missing_lay": 0,
+        "total_hedged_pnl": -1.4817,
+        "avg_hedged_pnl": -0.0203,
+        "unhedged_pnl_same_bets": -31.22,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "back_to_lay_by_tier": {
+        "core": {
+          "bets": 6,
+          "settled": 6,
+          "missing_lay": 0,
+          "total_hedged_pnl": 0.3306,
+          "avg_hedged_pnl": 0.0551,
+          "unhedged_pnl_same_bets": -4.14,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "learning": {
+          "bets": 65,
+          "settled": 65,
+          "missing_lay": 0,
+          "total_hedged_pnl": -1.6943,
+          "avg_hedged_pnl": -0.0261,
+          "unhedged_pnl_same_bets": -24.68,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "daily": {
+          "bets": 2,
+          "settled": 2,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.118,
+          "avg_hedged_pnl": -0.059,
+          "unhedged_pnl_same_bets": -2.4,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        }
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
   }
 }
