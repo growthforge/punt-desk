@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-31",
+ "day": "Thursday",
+ "status": "planned",
+ "headline": "Morning plan: no priority-scan football today, no value call, 11 extra-place races on watch",
+ "summary": "Free fixture list only (scan.py --date today --budget 0, 0 Odds API credits, 07:35 London): 0 fixtures in the priority scan set. No value call. Daily floor unlikely to have candidates. 11 extra-place races on watch. No matched-betting or free-bet offer verified on a bookie site. Model estimates. Practice money only.",
+ "matched_betting": [],
+ "extra_place": [
+  {
+   "time": "11:10",
+   "race": "Lingfield (AW) Midnite, Building The Future Of Betting Handicap",
+   "book": "Bet365, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "12 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Unibet",
+      "Virgin Bet",
+      "BoyleSports",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "12:56",
+   "race": "Punchestown Celebrate The New Year With Tote Handicap Chase",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "14 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Bet Victor",
+      "Virgin Bet",
+      "BoyleSports",
+      "Betano",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "13:15",
+   "race": "Warwick Moore & Tibbits Solicitors New Year's Eve Novices' Handicap Hurdle",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "14 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Bet Victor",
+      "Virgin Bet",
+      "BoyleSports",
+      "Betano",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "13:40",
+   "race": "Uttoxeter Feast Streat Great Tasting Food Handicap Hurdle",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "14 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Virgin Bet",
+      "BoyleSports",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "14:15",
+   "race": "Uttoxeter Malcolm Harrison Handicap Hurdle",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "12 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Virgin Bet",
+      "BoyleSports",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "14:25",
+   "race": "Warwick Moore & Tibbits Solicitors \"In With The New\" Handicap Hurdle (Challenger Stayers' Hurdle Series Qualifier)",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "13 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Bet Victor",
+      "Virgin Bet",
+      "BoyleSports",
+      "Betano",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "14:50",
+   "race": "Uttoxeter M A Equestrian Midnight Handicap Chase",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "15 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Virgin Bet",
+      "BoyleSports",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "15:00",
+   "race": "Warwick M&T's New Years Honours Handicap Chase",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "14 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Bet Victor",
+      "Virgin Bet",
+      "BoyleSports",
+      "Betano",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "15:10",
+   "race": "Lingfield (AW) ARC All Weather Bonus Is Back Handicap (GBBPlus Race)",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Spreadex, Sporting Index",
+   "places": "3 places at 1/5, Extra place, smaller fraction",
+   "standard": "2 places at 1/4 (5 to 7 runners)",
+   "runners": "7 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "3 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Spreadex",
+      "Sporting Index"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "15:16",
+   "race": "Punchestown Adare Manor Opportunity Handicap Hurdle",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "6 places at 1/5, Extra place, smaller fraction (Bet365); 5 places at 1/5, Extra place, smaller fraction (Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet)",
+   "standard": "4 places at 1/4 (a handicap of 16 or more runners)",
+   "runners": "23 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "6 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365"
+     ]
+    },
+    {
+     "terms": "5 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Bet Victor",
+      "Virgin Bet",
+      "BoyleSports",
+      "Betano",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  },
+  {
+   "time": "15:40",
+   "race": "Lingfield (AW) Midnite It's Actually Pretty Good Handicap",
+   "book": "Bet365, Ladbrokes, Coral, Betfred, Unibet, Virgin Bet, BoyleSports, Midnite, Spreadex, Sporting Index, BetMGM, 10Bet",
+   "places": "4 places at 1/5, Extra place, smaller fraction",
+   "standard": "3 places at 1/4 (a handicap of 12 to 15 runners)",
+   "runners": "13 runners",
+   "note": "Watch only. Back E/W only if each-way EV vs a liquid Betfair Exchange win market is at least 2% about 15-30 min before the off; take an early BOG price, never SP.",
+   "source": "kickthebookies.com extra-places tracker",
+   "fetched_london": "07:37",
+   "terms_by_group": [
+    {
+     "terms": "4 places at 1/5",
+     "against": "Extra place, smaller fraction",
+     "books": [
+      "Bet365",
+      "Ladbrokes",
+      "Coral",
+      "Betfred",
+      "Unibet",
+      "Virgin Bet",
+      "BoyleSports",
+      "Midnite",
+      "Spreadex",
+      "Sporting Index",
+      "BetMGM",
+      "10Bet"
+     ]
+    }
+   ]
+  }
+ ],
+ "football_fixtures": [],
+ "scan_schedule_london": [
+  "11:45",
+  "13:45",
+  "16:45",
+  "18:45"
+ ],
+ "checks": [
+  {
+   "area": "Ledger",
+   "result": "OK: today loss £0.00 / 6.67u, week loss £0.00 / 15u. Wallet stops: day £+0.00 so far today (limit £−20; yesterday settled £−3.00), week £−5.76 so far this Mon–Sun week from 28 Dec (limit £−45), month drawdown 9.6% (limit 25%) → OK."
+  },
+  {
+   "area": "Football",
+   "result": "Free fixture list only (scan.py --date today --budget 0, Odds API events endpoint, 0 credits, fetched 07:35 London): 0 fixtures in the priority scan set for Thursday 31 December. ESPN scoreboards for the Premier League, EFL, Scottish Premiership and other major European leagues also show 0 matches on 31 Dec. Outside the priority scan set, The Odds API lists A-League Central Coast Mariners v Melbourne City at 08:00 London and three Saudi Pro League matches at 13:10, 15:10 and 17:00 London; those are not scanned by the default priority list. Early prices not refreshed, so no value call. Daily floor: the morning scan reports no candidate, and last chance because no scanned fixture kicks off today after 12:00. A floor candidate is unlikely unless a priority-scan fixture is added later."
+  },
+  {
+   "area": "Offers",
+   "result": "No matched-betting/free-bet offer verified on a bookie site today; none listed. Paddy Power, Sky Bet, Coral, Betfred, William Hill, Ladbrokes and BoyleSports promotions pages were blocked or geo-restricted from this network (07:38 London). The bet365 request returned a challenge page, not a promotions page. The Unibet promotions page loaded (200) but showed \"Loading promotions\" instead of offers, so no offer there was verified."
+  },
+  {
+   "area": "Racing",
+   "result": "Extra-place watch list only: 11 races still to run with an extra place or a better fraction (KTB, terms checked 07:33, page as at 07:37, fetched 07:37 London). Meetings on Sporting Life (07:37 London): Warwick, Uttoxeter, Lingfield and Punchestown, plus French and US cards. Highlight: 15:16 Punchestown Adare Manor Opportunity Handicap Hurdle, 23 runners, Bet365 6 places at 1/5, and Ladbrokes, Coral, Betfred, Unibet, Bet Victor, Virgin Bet, BoyleSports, Betano, Midnite, Spreadex, Sporting Index, BetMGM and 10Bet 5 places at 1/5, against a standard of 4 places at 1/4. No liquid exchange market checked, so no value call."
+  }
+ ],
+ "notes": [
+  "Every probability is a model estimate. Re-check live prices before staking. No guaranteed wins.",
+  "Wallet £271.13 (£300 monthly budget). Month-to-date from 10 Dec: £−28.87 (core £−2.64, learning £−23.83, daily £−2.40). Odds API credits left: 175.",
+  "No stop rule in force.",
+  "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
+  "Confirm E/W terms on the bookie race page; they change during the day."
+ ],
+ "updated_london": "2026-12-31 07:40",
+ "value_picks": [],
+ "paper_bets": [],
+ "scans": [],
+ "tier_counts": {
+  "core": 0,
+  "learning": 0,
+  "daily": 0
+ },
+ "closest_candidates": []
+}
