@@ -2,8 +2,8 @@
   "date": "2027-01-01",
   "day": "Friday",
   "status": "open",
-  "headline": "Morning plan: 32 priority football fixtures, no bets logged yet; 16 extra-place races on watch",
-  "summary": "Free fixture list only (0 Odds API credits). No value call this morning: early prices were not refreshed. Bets are logged by the pre-kick-off scans at 11:45, 13:45, 16:45 and 18:45 London. 32 priority fixtures: 12:30 (1), 15:00 (29), 17:30 (1), 20:00 (1). Daily floor is likely to have candidates if nothing is logged earlier, because the 15:00 card and Leeds United v Everton at 20:00 give the last-chance scan a large pool. Model estimates. Practice money only.",
+  "headline": "0 core + 1 learning paper bets",
+  "summary": "0 core + 1 learning paper bets logged. Closest: Millwall v Wolverhampton Wanderers · Wolverhampton Wanderers (away) @ 2.3 (betfred_uk) · fair 2.243 · EV +2.56% (core bar 5.0%). 1 scan(s) today, latest 2027-01-01 11:53 London, 11 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -664,13 +664,60 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2027-01-01 07:38",
+  "updated_london": "2027-01-01 11:53",
   "value_picks": [],
-  "paper_bets": [],
-  "scans": [],
+  "paper_bets": [
+    {
+      "id": "PB0075",
+      "date": "2027-01-01",
+      "tier": "learning",
+      "event": "Millwall v Wolverhampton Wanderers",
+      "event_id": "3db4d9ab526996b32653b5a59ab623f0",
+      "league": "soccer_efl_champ",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Wolverhampton Wanderers (away)",
+      "kickoff_london": "2027-01-01 12:30",
+      "book": "betfred_uk",
+      "odds": 2.3,
+      "fair": 2.243,
+      "p_est": 0.4459,
+      "ev": 0.0256,
+      "ev_pct": 2.56,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2027-01-01 11:53",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
+    }
+  ],
+  "scans": [
+    {
+      "scan_london": "2027-01-01 11:53",
+      "window_london": [
+        "Fri 01 Jan 12:02",
+        "Fri 01 Jan 16:52"
+      ],
+      "credits_spent": 1,
+      "event_markets": 11,
+      "with_betfair_ref": 11,
+      "core_candidates": 0,
+      "learning_candidates": 1,
+      "best_ev_pct": 2.56,
+      "daily_floor": "has-bet"
+    }
+  ],
   "tier_counts": {
     "core": 0,
-    "learning": 0,
+    "learning": 1,
     "daily": 0
   },
   "monthly_rollover": {
@@ -681,5 +728,103 @@
     "B": 300.0,
     "unit": 3.0,
     "month_key": "2027-01"
-  }
+  },
+  "closest_candidates": [
+    {
+      "event": "Millwall v Wolverhampton Wanderers",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 12:30",
+      "selection": "Wolverhampton Wanderers (away)",
+      "book": "betfred_uk",
+      "odds": 2.3,
+      "fair": 2.243,
+      "best_ev_pct": 2.56,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Swansea City v Charlton Athletic",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 15:00",
+      "selection": "Draw",
+      "book": "coral",
+      "odds": 4.33,
+      "fair": 4.339,
+      "best_ev_pct": -0.2,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "West Bromwich Albion v Stoke City",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 15:00",
+      "selection": "West Bromwich Albion (home)",
+      "book": "leovegas",
+      "odds": 2.25,
+      "fair": 2.274,
+      "best_ev_pct": -1.07,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Birmingham City v Portsmouth",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 15:00",
+      "selection": "Birmingham City (home)",
+      "book": "leovegas",
+      "odds": 1.75,
+      "fair": 1.776,
+      "best_ev_pct": -1.46,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Bristol City v West Ham United",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 15:00",
+      "selection": "West Ham United (away)",
+      "book": "leovegas",
+      "odds": 1.68,
+      "fair": 1.708,
+      "best_ev_pct": -1.66,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Southampton v Cardiff City",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 15:00",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 4.25,
+      "fair": 4.328,
+      "best_ev_pct": -1.8,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Watford v Queens Park Rangers",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 15:00",
+      "selection": "Draw",
+      "book": "leovegas",
+      "odds": 3.55,
+      "fair": 3.625,
+      "best_ev_pct": -2.06,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Wrexham AFC v Bolton Wanderers",
+      "market": "1X2",
+      "league": "soccer_efl_champ",
+      "kickoff_london": "2027-01-01 15:00",
+      "selection": "Draw",
+      "book": "virginbet",
+      "odds": 3.4,
+      "fair": 3.475,
+      "best_ev_pct": -2.15,
+      "core_bar_pct": 5.0
+    }
+  ]
 }

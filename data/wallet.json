@@ -3,8 +3,8 @@
   "start_balance": 100,
   "start_date": "2026-11-23",
   "balance": 300.0,
-  "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. \u00a3300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (\u00a3100 practice).",
-  "updated_london": "2027-01-01 07:38",
+  "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
+  "updated_london": "2027-01-01 11:53",
   "bets": [
     {
       "id": "PB0001",
@@ -130,7 +130,7 @@
       "id": "PB0004",
       "date": "2026-12-09",
       "tier": "learning",
-      "event": "Empoli v S\u00fcdtirol",
+      "event": "Empoli v Südtirol",
       "event_id": "f7673435cdb3937617979d5c19766268",
       "league": "soccer_italy_serie_b",
       "market": "1X2",
@@ -170,7 +170,7 @@
       "id": "PB0005",
       "date": "2026-12-09",
       "tier": "learning",
-      "event": "RC Lens v Bod\u00f8/Glimt",
+      "event": "RC Lens v Bodø/Glimt",
       "event_id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
       "league": "soccer_uefa_champs_league",
       "market": "1X2",
@@ -250,7 +250,7 @@
       "id": "PB0007",
       "date": "2026-12-09",
       "tier": "learning",
-      "event": "PSV Eindhoven v Atl\u00e9tico Madrid",
+      "event": "PSV Eindhoven v Atlético Madrid",
       "event_id": "30e99708798a975dc6d3c7ae8f72062f",
       "league": "soccer_uefa_champs_league",
       "market": "1X2",
@@ -772,7 +772,7 @@
       "id": "PB0020",
       "date": "2026-12-12",
       "tier": "learning",
-      "event": "M\u00e1laga v Barcelona",
+      "event": "Málaga v Barcelona",
       "event_id": "a0779dbc294bff027431b9ab20c1ef45",
       "league": "soccer_spain_la_liga",
       "market": "1X2",
@@ -2406,7 +2406,7 @@
       "id": "PB0061",
       "date": "2026-12-27",
       "tier": "learning",
-      "event": "S\u00fcdtirol v Carrarese",
+      "event": "Südtirol v Carrarese",
       "event_id": "ed51126bb981ccdc5f5eb1ce0a811f95",
       "league": "soccer_italy_serie_b",
       "market": "1X2",
@@ -2961,6 +2961,37 @@
       "hedge_lay_scan_london": "2026-12-31 13:52",
       "hedge_mins_before_ko": 187,
       "hedge_note": null
+    },
+    {
+      "id": "PB0075",
+      "date": "2027-01-01",
+      "tier": "learning",
+      "event": "Millwall v Wolverhampton Wanderers",
+      "event_id": "3db4d9ab526996b32653b5a59ab623f0",
+      "league": "soccer_efl_champ",
+      "market": "1X2",
+      "selection": "A",
+      "selection_label": "Wolverhampton Wanderers (away)",
+      "kickoff_london": "2027-01-01 12:30",
+      "book": "betfred_uk",
+      "odds": 2.3,
+      "fair": 2.243,
+      "p_est": 0.4459,
+      "ev": 0.0256,
+      "ev_pct": 2.56,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2027-01-01 11:53",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "days": [
@@ -3512,22 +3543,22 @@
     "unit": 3.0,
     "unit_pct": 0.01,
     "phase": 2,
-    "phase_label": "\u00a3300 monthly budget",
+    "phase_label": "£300 monthly budget",
     "active_from": "2026-12-10",
     "month_key": "2027-01",
     "month_start_date": "2027-01-01",
     "switch_date": "2026-12-10",
     "switched_london": "2026-12-09 22:46",
     "rules": [
-      "Bankroll B = \u00a3300 a month from Thu 10 Dec 2026; unit = 1% of B (\u00a33), recalculated only on the 1st of each month from the balance then.",
-      "Top-up only on the 1st, back up to \u00a3300 (never more than \u00a3300 new money a month; none if the balance is already \u00a3300 or more).",
-      "From Wed 16 Dec 2026 ( at least one bet every day, and never fewer than one every two days; \u00a3300 total, allocation up to the desk).",
-      "Core: EV \u2265 3% (main football) / 5% (racing, lower leagues, props), odds \u2264 8.0, \u00bc Kelly clamped to 1-3.33% of B (\u00a33.00-\u00a310.00), rounded down to 10p.",
-      "Learning: EV +0.5% up to the core bar, flat 1% of B (\u00a33.00), max 10 a day.",
-      "Daily floor: if no bet of any tier is logged for the London date by the last-chance scan (no scanned fixture kicks off later today than the next scheduled scan + 15 min; scans 11:45, 13:45, 16:45, 18:45; after 18:45 = last), log exactly one bet: the 1X2 / O-U price with a liquid Betfair reference, fresh (\u2264 6 h), EV \u2265 -2%, odds \u2264 4.0, kicking off in the scan window, with the highest EV (tie: shortest odds), flat \u00a33, tier 'daily'. Stops and caps still apply.",
-      "Max 5% of B on one event (\u00a315); at most 10 new bets a day; total new stakes per day \u2264 10 units (\u00a330); one bet per event+market.",
-      "Stop rules (settled results): day \u2264 -\u00a320 (6.67 units) = no more bets that day; Mon-Sun week \u2264 -\u00a345 (15 units) = none until Monday; month drawdown \u2265 25% of B (\u00a375) = pause.",
-      "Fun pot: 10% of B (\u00a330) tracked separately, accas / Lucky 15s only, max 1 unit a week. No bets yet.",
+      "Bankroll B = £300 a month from Thu 10 Dec 2026; unit = 1% of B (£3), recalculated only on the 1st of each month from the balance then.",
+      "Top-up only on the 1st, back up to £300 (never more than £300 new money a month; none if the balance is already £300 or more).",
+      "From Wed 16 Dec 2026 ( at least one bet every day, and never fewer than one every two days; £300 total, allocation up to the desk).",
+      "Core: EV ≥ 3% (main football) / 5% (racing, lower leagues, props), odds ≤ 8.0, ¼ Kelly clamped to 1-3.33% of B (£3.00-£10.00), rounded down to 10p.",
+      "Learning: EV +0.5% up to the core bar, flat 1% of B (£3.00), max 10 a day.",
+      "Daily floor: if no bet of any tier is logged for the London date by the last-chance scan (no scanned fixture kicks off later today than the next scheduled scan + 15 min; scans 11:45, 13:45, 16:45, 18:45; after 18:45 = last), log exactly one bet: the 1X2 / O-U price with a liquid Betfair reference, fresh (≤ 6 h), EV ≥ -2%, odds ≤ 4.0, kicking off in the scan window, with the highest EV (tie: shortest odds), flat £3, tier 'daily'. Stops and caps still apply.",
+      "Max 5% of B on one event (£15); at most 10 new bets a day; total new stakes per day ≤ 10 units (£30); one bet per event+market.",
+      "Stop rules (settled results): day ≤ -£20 (6.67 units) = no more bets that day; Mon-Sun week ≤ -£45 (15 units) = none until Monday; month drawdown ≥ 25% of B (£75) = pause.",
+      "Fun pot: 10% of B (£30) tracked separately, accas / Lucky 15s only, max 1 unit a week. No bets yet.",
       "Back-to-lay test (paper, no extra stake): each settled bet is also scored as if laid at the last pre-kick-off Betfair lay price (2% commission, equal-profit hedge)."
     ],
     "stop_rules": {
@@ -3538,9 +3569,9 @@
       "week_gbp_at_B": -45.0
     },
     "staking": {
-      "core": "\u00bc Kelly, clamped 1-3.33% of B (\u00a33-\u00a310 at B=300), down to 10p",
-      "learning": "flat 1% of B (\u00a33)",
-      "daily": "flat 1% of B (\u00a33), at most one a day, last-chance scan only",
+      "core": "¼ Kelly, clamped 1-3.33% of B (£3-£10 at B=300), down to 10p",
+      "learning": "flat 1% of B (£3)",
+      "daily": "flat 1% of B (£3), at most one a day, last-chance scan only",
       "core_min_pct": 1.0,
       "core_max_pct": 3.3333,
       "learning_pct": 1.0,
@@ -3554,7 +3585,7 @@
     "rule_changes": [
       {
         "date": "2026-12-16",
-        "change": "2026-12-16: daily floor + stakes \u00a33 learning / \u00a33\u201310 core, day cap \u00a330, stops \u2212\u00a320/\u2212\u00a345/\u2212\u00a375"
+        "change": "2026-12-16: daily floor + stakes £3 learning / £3–10 core, day cap £30, stops −£20/−£45/−£75"
       }
     ]
   },
@@ -3566,7 +3597,7 @@
       "amount": 199.35,
       "balance_before": 100.65,
       "balance_after": 300.0,
-      "note": "Start of \u00a3300 monthly budget. Phase-1 final balance and profit are recorded separately in phase1."
+      "note": "Start of £300 monthly budget. Phase-1 final balance and profit are recorded separately in phase1."
     },
     {
       "date": "2027-01-01 07:38",
@@ -3575,11 +3606,11 @@
       "amount": 31.87,
       "balance_before": 268.13,
       "balance_after": 300.0,
-      "note": "Top-up back to \u00a3300."
+      "note": "Top-up back to £300."
     }
   ],
   "phase1": {
-    "label": "phase 1 (\u00a3100 practice)",
+    "label": "phase 1 (£100 practice)",
     "start_date": "2026-11-23",
     "start_balance": 100,
     "status": "closed",
@@ -3604,7 +3635,7 @@
     "bets": [],
     "staked": 0,
     "pnl": 0,
-    "note": "Earmarked 10% of B inside the \u00a3300 budget (not extra money). Tracked separately from the main balance. No bets yet."
+    "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
     "as_of": "2027-01-01",
