@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '1.2.1';
+const VERSION = '1.3.0';
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const gbp = n => (n < 0 ? '-£' : '£') + Math.abs(Number(n) || 0).toFixed(2);
@@ -18,10 +18,71 @@ const isVoid = b => b && b.status === 'void';
 const tierName = t => t === 'learning' ? 'Learning' : t === 'daily' ? 'Daily floor' : t === 'fun' ? 'Fun pot' : t === 'b2l' ? 'Back-to-lay' : 'Core';
 const tierPill = t => t ? `<span class="pill tier-${esc(t)}">${tierName(t)}</span>` : '';
 const sgn = (n, d = 2) => n == null ? '—' : (n > 0 ? '+' : '') + Number(n).toFixed(d);
+
+const validClv = b => {
+  if (!b || !['won','lost'].includes(b.status) || b.clv == null || !(Number(b.closing_fair) > 1)) return false;
+  if (b.clv_status === 'excluded' || !b.fetched_london || !b.kickoff_london) return false;
+  const entry = b.fetched_london.slice(0,16), ko = b.kickoff_london.slice(0,16), close = (b.closing_scan_london || '').slice(0,16);
+  if (entry >= ko) return false;
+  if (b.clv_status === 'closing') return !!b.closing_source;
+  return !!close && close > entry && close < ko;
+};
+function clvStats(bets) {
+  const settled = (bets || []).filter(b => b.status === 'won' || b.status === 'lost');
+  const vals = settled.filter(validClv).map(b => Number(b.clv));
+  const n = vals.length, m = n ? vals.reduce((a,b) => a+b,0)/n : null;
+  const se = n > 1 ? Math.sqrt(vals.reduce((a,v) => a+(v-m)*(v-m),0)/(n-1)/n) : null;
+  return {n:n, excluded:settled.length-n, avg:m == null ? null : 100*m, se:se == null ? null : 100*se,
+    closing:settled.filter(b => validClv(b) && b.clv_status === 'closing').length};
+}
+function clvText(c) {
+  const avg = c.n ? sgn(c.avg) + '%' + (c.se != null ? ' ± ' + c.se.toFixed(2) + '% SE' : '') : 'not available';
+  return 'CLV ' + avg + ' · ' + c.n + ' included · ' + c.excluded + ' excluded';
+}
+function clvDetail(b) {
+  if (!b || !['won','lost'].includes(b.status)) return '';
+  if (!validClv(b)) return 'CLV excluded: no separate later pre-match price';
+  const closing = b.clv_status === 'closing';
+  const time = closing
+    ? ' · retrieved ' + esc(b.closing_retrieved_london || '—') + ' London (exact closing capture time not published)'
+    : ' · captured ' + esc(b.closing_scan_london) + ' London';
+  return 'CLV ' + sgn(100*b.clv) + '% vs ' + (closing ? 'closing' : 'later pre-match') + ' fair ' + esc(b.closing_fair)
+    + ' · ' + esc(b.closing_source || 'saved later pre-match Betfair Exchange price') + time;
+}
+function clvCard(w) {
+  const bets = w.bets || [], all = clvStats(bets);
+  const weeks = {};
+  for (const b of bets) {
+    if (!['won','lost'].includes(b.status) || !b.date) continue;
+    const d = new Date(b.date.slice(0,10) + 'T12:00:00Z');
+    d.setUTCDate(d.getUTCDate() - ((d.getUTCDay()+6)%7));
+    const k = d.toISOString().slice(0,10);
+    (weeks[k] ||= []).push(b);
+  }
+  const rows = Object.keys(weeks).sort().reverse().map(k => {
+    const c = clvStats(weeks[k]);
+    return '<tr><td>' + esc(k) + '</td><td>' + (c.n ? sgn(c.avg)+'%' : '—') + '</td><td>' +
+      (c.se != null ? '±'+c.se.toFixed(2)+'%' : '—') + '</td><td>' + c.n + '</td><td>' + c.excluded + '</td></tr>';
+  }).join('');
+  return '<h3>Closing line value (all-time)</h3><div class="card"><p><b>' + esc(clvText(all)) + '</b></p>' +
+    '<div class="muted">' + all.closing + ' final closing prices from football-data.co.uk; ' + (all.n-all.closing) +
+    ' later pre-match scan prices, which are not final closing prices. Both use de-vigged Betfair Exchange odds. Bets without a separate later pre-match price are excluded from the average and standard error. ' +
+    (all.n < 200 ? 'Under 200 bets: too early to tell.' : '') + '</div>' +
+    (rows ? '<table><tr><th>Week from</th><th>Avg CLV</th><th>SE</th><th>Included</th><th>Excluded</th></tr>' + rows + '</table>' : '') + '</div>';
+}
+function currentClvTiers(ts, bets) {
+  const out = Object.assign({}, ts);
+  for (const k of ['core','learning','daily']) {
+    if (!ts[k]) continue;
+    const c = clvStats(bets.filter(b => (b.tier || 'core') === k));
+    out[k] = Object.assign({}, ts[k], {avg_clv_pct:c.avg, clv_n:c.n, clv_excluded:c.excluded, clv_se_pct:c.se});
+  }
+  return out;
+}
 function tierTable(ts, title, w) {
   if (!ts) return '';
   const row = (k, s) => s ? `<tr><td><span class="pill tier-${k}">${tierName(k)}</span></td><td>${s.bets}</td><td>${s.won}-${s.lost}${s.open ? ` <span class="muted">(${s.open} open)</span>` : ''}</td>
-    <td>${gbp(s.staked)}</td><td class="${sign(s.pnl)}">${gbp(s.pnl)}</td><td>${s.avg_clv_pct == null ? '—' : (s.avg_clv_pct > 0 ? '+' : '') + s.avg_clv_pct.toFixed(2) + '%'}</td></tr>` : '';
+    <td>${gbp(s.staked)}</td><td class="${sign(s.pnl)}">${gbp(s.pnl)}</td><td>${s.avg_clv_pct == null ? '—' : (s.avg_clv_pct > 0 ? '+' : '') + s.avg_clv_pct.toFixed(2) + '%'}${s.clv_excluded != null ? '<div class="muted">' + (s.clv_n || 0) + ' included · ' + s.clv_excluded + ' excluded</div>' : ''}</td></tr>` : '';
   const fp = w && w.fun_pot;
   const fun = fp ? `<tr><td><span class="pill tier-fun">Fun pot</span></td><td>${(fp.bets || []).length}</td><td>—</td><td>${gbp(fp.staked || 0)}</td><td class="${sign(fp.pnl || 0)}">${gbp(fp.pnl || 0)}</td><td>—</td></tr>` : '';
   return `<h3>${esc(title)}</h3><div class="card"><table><tr><th>Tier</th><th>Bets</th><th>W-L</th><th>Staked</th><th>P&amp;L</th><th>Avg CLV</th></tr>${row('core', ts.core)}${row('learning', ts.learning)}${row('daily', ts.daily)}${fun}</table>
@@ -96,10 +157,13 @@ function renderPlan(p) {
       <div><b>${gbp(b.stake)}</b><span>paper stake</span></div><div><b>${esc((b.kickoff_london || '').slice(11))}</b><span>kick-off</span></div>
       <div><b>${b.status === 'open' ? 'open' : esc(b.status) + (b.score && !isVoid(b) ? ' ' + esc(b.score) : '')}</b><span>status</span></div><div><b class="${isVoid(b) ? '' : sign(b.pnl)}">${b.status === 'open' ? '—' : isVoid(b) ? '£0.00' : gbp(b.pnl)}</b><span>P&amp;L</span></div></div>
       ${isVoid(b) && b.void_reason ? `<div class="muted">Void: ${esc(b.void_reason)}</div>` : ''}
-      <div class="muted">Fetched ${esc(b.fetched_london || '—')} London${b.clv != null ? ` · CLV ${(100 * b.clv > 0 ? '+' : '') + (100 * b.clv).toFixed(2)}% vs close ${esc(b.closing_fair)}` : ''}${b.result_source ? ` · result: ${esc(b.result_source)}` : ''}</div></div>`).join('')
+      <div class="muted">Fetched ${esc(b.fetched_london || '—')} London${clvDetail(b) ? ' · ' + clvDetail(b) : ''}${b.result_source ? ` · result: ${esc(b.result_source)}` : ''}</div></div>`).join('')
       : '<div class="card muted">No paper bets: no candidate reached +0.5% EV against the de-vigged Betfair price.</div>';
   }
-  if (p.settlement?.tiers) h += tierTable(p.settlement.tiers, 'Day result by tier');
+  if (p.settlement?.tiers) {
+    h += tierTable(p.paper_bets ? currentClvTiers(p.settlement.tiers, p.paper_bets) : p.settlement.tiers, 'Day result by tier');
+    if (p.paper_bets?.length) h += '<div class="muted">' + esc(clvText(clvStats(p.paper_bets))) + '. Excluded bets have no separate later pre-match price.</div>';
+  }
   if (p.closest_candidates?.length) {
     h += '<h3>Closest candidates (best bookie price vs Betfair fair)</h3><div class="card"><table><tr><th>Kick-off</th><th>Event · selection</th><th>Odds</th><th>Fair</th><th>EV</th></tr>' +
       p.closest_candidates.map(c => c.best_ev_pct == null ? '' : `<tr><td>${esc((c.kickoff_london || '').slice(11))}</td><td>${esc(c.event)}<div class="muted">${esc(c.market)} · ${esc(c.selection)} (${esc(c.book)})</div></td><td>${esc(c.odds)}</td><td>${esc(c.fair)}</td>
@@ -139,6 +203,7 @@ function renderWallet(w) {
   <div class="muted">Updated ${esc(w.updated_london)} London</div></div>
   <div class="card">${chart(w.days, w.start_balance)}</div>`;
   const row = b => `<tr><td>${esc(b.date)}<div>${tierPill(b.tier)}</div></td><td>${esc(b.event)}<div class="muted">${esc(b.selection_label || b.selection)} @ ${esc(b.odds)} (${esc(b.book)})</div><div class="muted">fair ${esc(b.fair ?? '—')} · EV ${b.ev_pct != null ? (b.ev_pct > 0 ? '+' : '') + Number(b.ev_pct).toFixed(2) + '%' : '—'}${b.phase === 1 ? ' · phase 1' : ''}</div>
+    ${clvDetail(b) ? '<div class="muted">' + clvDetail(b) + '</div>' : ''}
     ${b.status !== 'open' && !isVoid(b) ? `<div class="muted">back-to-lay: ${b.hedge_pnl == null ? 'no lay price' : `<span class="${sign(b.hedge_pnl)}">${sgn(b.hedge_pnl, 3)}</span> @ lay ${esc(b.hedge_lay_odds)} (${esc(b.hedge_mins_before_ko)} min before KO)`}</div>` : ''}</td><td>${gbp(b.stake)}</td>
     <td>${b.status === 'open' ? '<span class="pill warn">open</span>' : isVoid(b) ? `<span class="pill">void</span><div>£0.00</div>` : `<span class="pill ${b.status === 'won' ? 'ok' : b.status === 'lost' ? 'bad' : ''}">${esc(b.status)}</span><div class="${sign(b.pnl)}">${gbp(b.pnl)}</div>`}</td></tr>`;
   h += '<h3>Open paper bets</h3>' + (open.length ? `<div class="card"><table>${open.map(row).join('')}</table></div>` : '<div class="card muted">None.</div>');
@@ -146,11 +211,12 @@ function renderWallet(w) {
   if (voided.length) h += '<h3>Void (not counted, £0 P&amp;L)</h3><div class="card"><table>' + voided.map(row).join('') + '</table>' +
     voided.filter(b => b.void_reason).map(b => `<div class="muted">${esc(b.id)}: ${esc(b.void_reason)}</div>`).join('') + '</div>';
   const tiers = w.tiers || (() => { const o = {}; for (const k of ['core', 'learning']) { const tb = w.bets.filter(b => (b.tier || 'core') === k && !isVoid(b)); const st = tb.filter(b => b.status === 'won' || b.status === 'lost');
-      const stk = st.reduce((a, b) => a + b.stake, 0), pnl = st.reduce((a, b) => a + (b.pnl || 0), 0); const cl = tb.filter(b => b.clv != null).map(b => b.clv);
+      const stk = st.reduce((a, b) => a + b.stake, 0), pnl = st.reduce((a, b) => a + (b.pnl || 0), 0); const cl = tb.filter(validClv).map(b => b.clv);
       o[k] = {bets: tb.length, settled: st.length, open: tb.filter(b => b.status === 'open').length, won: st.filter(b => b.status === 'won').length, lost: st.filter(b => b.status === 'lost').length,
         staked: stk, pnl, roi_pct: stk ? 100 * pnl / stk : 0, avg_clv_pct: cl.length ? 100 * cl.reduce((a, b) => a + b, 0) / cl.length : null, clv_n: cl.length}; } return o; })();
   h += bankrollCards(w);
-  h += tierTable(tiers, 'By tier (all-time)', w);
+  h += clvCard(w);
+  h += tierTable(currentClvTiers(tiers, w.bets || []), 'By tier (all-time)', w);
   h += b2lCard((w.tiers || {}).back_to_lay, (w.tiers || {}).back_to_lay_by_tier);
   h += '<h3>Daily P&amp;L</h3>' + (w.days.length ? `<div class="card"><table><tr><th>Date</th><th>Bets</th><th>P&amp;L</th><th>Core</th><th>Learning</th><th>Daily</th><th>Balance</th></tr>${w.days.map(d => `<tr><td>${esc(d.date)}</td><td>${d.bets}</td><td class="${sign(d.pnl)}">${gbp(d.pnl)}</td><td>${d.core ? `${d.core.bets} · <span class="${sign(d.core.pnl)}">${gbp(d.core.pnl)}</span>` : '—'}</td><td>${d.learning ? `${d.learning.bets} · <span class="${sign(d.learning.pnl)}">${gbp(d.learning.pnl)}</span>` : '—'}</td><td>${d.daily && d.daily.bets ? `${d.daily.bets} · <span class="${sign(d.daily.pnl)}">${gbp(d.daily.pnl)}</span>` : '—'}</td><td>${gbp(d.balance)}</td></tr>`).join('')}</table></div>` : '<div class="card muted">No settled days yet.</div>');
   return h;

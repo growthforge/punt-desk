@@ -213,12 +213,27 @@
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
       "status": "won",
       "pnl": 0.6,
-      "closing_fair": 2.177,
-      "clv": 0.0106,
+      "closing_fair": 2.228,
+      "clv": -0.0126,
       "result_source": "ESPN ita.2",
       "score": "1-4",
       "settled_london": "2026-12-08 22:44",
-      "closing_scan_london": "2026-12-08 11:56"
+      "closing_scan_london": null,
+      "clv_status": "closing",
+      "closing_source": "football-data.co.uk I2 closing Betfair Exchange (BFECA), proportional de-vig",
+      "closing_source_url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+      "closing_retrieved_london": "2027-01-01 22:46",
+      "closing_raw_odds": {
+        "H": 3.8,
+        "D": 3.45,
+        "A": 2.22
+      },
+      "clv_original": {
+        "closing_fair": 2.177,
+        "closing_scan_london": "2026-12-08 11:56",
+        "clv": 0.0106,
+        "missing_fields": []
+      }
     },
     {
       "id": "PB0002",
@@ -243,12 +258,27 @@
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
       "status": "lost",
       "pnl": -0.5,
-      "closing_fair": 3.235,
-      "clv": 0.0201,
+      "closing_fair": 3.221,
+      "clv": 0.0245,
       "result_source": "ESPN ita.2",
       "score": "1-0",
       "settled_london": "2026-12-08 22:44",
-      "closing_scan_london": "2026-12-08 16:50"
+      "closing_scan_london": null,
+      "clv_status": "closing",
+      "closing_source": "football-data.co.uk I2 closing Betfair Exchange (BFECD), proportional de-vig",
+      "closing_source_url": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+      "closing_retrieved_london": "2027-01-01 22:46",
+      "closing_raw_odds": {
+        "H": 3.8,
+        "D": 3.2,
+        "A": 2.32
+      },
+      "clv_original": {
+        "closing_fair": 3.235,
+        "closing_scan_london": "2026-12-08 16:50",
+        "clv": 0.0201,
+        "missing_fields": []
+      }
     },
     {
       "id": "PB0003",
@@ -273,12 +303,21 @@
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
       "status": "won",
       "pnl": 1.5,
-      "closing_fair": 3.869,
-      "clv": 0.0339,
+      "closing_fair": null,
+      "clv": null,
       "result_source": "ESPN uefa.champions",
       "score": "1-1",
       "settled_london": "2026-12-08 22:44",
-      "closing_scan_london": "2026-12-08 18:57"
+      "closing_scan_london": null,
+      "clv_status": "excluded",
+      "closing_source": null,
+      "clv_exclusion_reason": "no separate later pre-match Betfair Exchange price; no football-data.co.uk Betfair Exchange closing data for this competition or market",
+      "clv_original": {
+        "closing_fair": 3.869,
+        "closing_scan_london": "2026-12-08 18:57",
+        "clv": 0.0339,
+        "missing_fields": []
+      }
     }
   ],
   "scans": [
@@ -599,8 +638,10 @@
         "staked": 0.5,
         "pnl": 1.5,
         "roi_pct": 300.0,
-        "avg_clv_pct": 3.39,
-        "clv_n": 1
+        "avg_clv_pct": null,
+        "clv_n": 0,
+        "clv_excluded": 1,
+        "clv_se_pct": null
       },
       "learning": {
         "bets": 2,
@@ -611,8 +652,10 @@
         "staked": 1.0,
         "pnl": 0.1,
         "roi_pct": 10.0,
-        "avg_clv_pct": 1.53,
-        "clv_n": 2
+        "avg_clv_pct": 0.6,
+        "clv_n": 2,
+        "clv_excluded": 0,
+        "clv_se_pct": 1.85
       }
     },
     "all_time_tiers": {
@@ -625,8 +668,10 @@
         "staked": 0.5,
         "pnl": 1.5,
         "roi_pct": 300.0,
-        "avg_clv_pct": 3.39,
-        "clv_n": 1
+        "avg_clv_pct": null,
+        "clv_n": 0,
+        "clv_excluded": 1,
+        "clv_se_pct": null
       },
       "learning": {
         "bets": 2,
@@ -637,11 +682,33 @@
         "staked": 1.0,
         "pnl": 0.1,
         "roi_pct": 10.0,
-        "avg_clv_pct": 1.53,
-        "clv_n": 2
+        "avg_clv_pct": 0.6,
+        "clv_n": 2,
+        "clv_excluded": 0,
+        "clv_se_pct": 1.85
       }
     },
     "pending": [],
-    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)",
+    "clv_summary": {
+      "n": 2,
+      "settled": 3,
+      "excluded": 1,
+      "avg_clv_pct": 0.6,
+      "se_pct": 1.85,
+      "beat_close_pct": 50.0,
+      "closing_n": 2,
+      "later_scan_n": 0
+    },
+    "all_time_clv_summary": {
+      "n": 2,
+      "settled": 3,
+      "excluded": 1,
+      "avg_clv_pct": 0.6,
+      "se_pct": 1.85,
+      "beat_close_pct": 50.0,
+      "closing_n": 2,
+      "later_scan_n": 0
+    }
   }
 }

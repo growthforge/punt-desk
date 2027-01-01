@@ -522,22 +522,37 @@
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
       "status": "lost",
       "pnl": -3.0,
-      "closing_fair": 3.017,
-      "clv": 0.0275,
+      "closing_fair": 3.323,
+      "clv": -0.0671,
       "result_source": "ESPN eng.4",
       "score": "0-1",
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0,
       "settled_london": "2026-12-20 22:41",
-      "closing_scan_london": "2026-12-20 11:56",
+      "closing_scan_london": null,
       "hedge_pnl": 0.0079,
       "hedge_lay_odds": 3.05,
       "hedge_lay_stake": 3.069,
       "hedge_commission": 0.02,
       "hedge_lay_scan_london": "2026-12-20 11:56",
       "hedge_mins_before_ko": 63,
-      "hedge_note": null
+      "hedge_note": null,
+      "clv_status": "closing",
+      "closing_source": "football-data.co.uk E3 closing Betfair Exchange (BFECH), proportional de-vig",
+      "closing_source_url": "https://www.football-data.co.uk/mmz4281/2627/E3.csv",
+      "closing_retrieved_london": "2027-01-01 22:46",
+      "closing_raw_odds": {
+        "H": 3.3,
+        "D": 3.4,
+        "A": 2.44
+      },
+      "clv_original": {
+        "closing_fair": 3.017,
+        "closing_scan_london": "2026-12-20 11:56",
+        "clv": 0.0275,
+        "missing_fields": []
+      }
     },
     {
       "id": "PB0046",
@@ -562,22 +577,37 @@
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
       "status": "lost",
       "pnl": -3.0,
-      "closing_fair": 3.375,
-      "clv": 0.0074,
+      "closing_fair": 3.316,
+      "clv": 0.0253,
       "result_source": "ESPN eng.1",
       "score": "2-1",
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0,
       "settled_london": "2026-12-20 22:41",
-      "closing_scan_london": "2026-12-20 11:56",
+      "closing_scan_london": null,
       "hedge_pnl": -0.0426,
       "hedge_lay_odds": 3.4,
       "hedge_lay_stake": 3.018,
       "hedge_commission": 0.02,
       "hedge_lay_scan_london": "2026-12-20 11:56",
       "hedge_mins_before_ko": 123,
-      "hedge_note": null
+      "hedge_note": null,
+      "clv_status": "closing",
+      "closing_source": "football-data.co.uk E0 closing Betfair Exchange (BFECD), proportional de-vig",
+      "closing_source_url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+      "closing_retrieved_london": "2027-01-01 22:46",
+      "closing_raw_odds": {
+        "H": 2.48,
+        "D": 3.3,
+        "A": 3.35
+      },
+      "clv_original": {
+        "closing_fair": 3.375,
+        "closing_scan_london": "2026-12-20 11:56",
+        "clv": 0.0074,
+        "missing_fields": []
+      }
     },
     {
       "id": "PB0047",
@@ -602,22 +632,37 @@
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
       "status": "lost",
       "pnl": -3.0,
-      "closing_fair": 3.18,
-      "clv": 0.0063,
+      "closing_fair": 3.058,
+      "clv": 0.0464,
       "result_source": "ESPN eng.1",
       "score": "2-2",
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0,
       "settled_london": "2026-12-20 22:41",
-      "closing_scan_london": "2026-12-20 11:56",
+      "closing_scan_london": null,
       "hedge_pnl": -0.0415,
       "hedge_lay_odds": 3.2,
       "hedge_lay_stake": 3.019,
       "hedge_commission": 0.02,
       "hedge_lay_scan_london": "2026-12-20 11:56",
       "hedge_mins_before_ko": 123,
-      "hedge_note": null
+      "hedge_note": null,
+      "clv_status": "closing",
+      "closing_source": "football-data.co.uk E0 closing Betfair Exchange (BFECA), proportional de-vig",
+      "closing_source_url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+      "closing_retrieved_london": "2027-01-01 22:46",
+      "closing_raw_odds": {
+        "H": 2.76,
+        "D": 3.2,
+        "A": 3.05
+      },
+      "clv_original": {
+        "closing_fair": 3.18,
+        "closing_scan_london": "2026-12-20 11:56",
+        "clv": 0.0063,
+        "missing_fields": []
+      }
     }
   ],
   "closest_candidates": [
@@ -749,7 +794,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       },
       "learning": {
         "bets": 3,
@@ -761,8 +808,10 @@
         "staked": 9.0,
         "pnl": -9.0,
         "roi_pct": -100.0,
-        "avg_clv_pct": 1.37,
-        "clv_n": 3
+        "avg_clv_pct": 0.15,
+        "clv_n": 3,
+        "clv_excluded": 0,
+        "clv_se_pct": 3.49
       },
       "daily": {
         "bets": 0,
@@ -775,7 +824,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       }
     },
     "all_time_tiers": {
@@ -789,8 +840,10 @@
         "staked": 7.7,
         "pnl": 1.86,
         "roi_pct": 24.2,
-        "avg_clv_pct": 5.38,
-        "clv_n": 4
+        "avg_clv_pct": 5.78,
+        "clv_n": 2,
+        "clv_excluded": 2,
+        "clv_se_pct": 0.28
       },
       "learning": {
         "bets": 42,
@@ -802,8 +855,10 @@
         "staked": 82.0,
         "pnl": -10.16,
         "roi_pct": -12.4,
-        "avg_clv_pct": 1.5,
-        "clv_n": 42
+        "avg_clv_pct": 0.84,
+        "clv_n": 36,
+        "clv_excluded": 6,
+        "clv_se_pct": 0.64
       },
       "daily": {
         "bets": 0,
@@ -816,7 +871,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       },
       "back_to_lay": {
         "bets": 46,
@@ -862,6 +919,26 @@
       }
     },
     "pending": [],
-    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)",
+    "clv_summary": {
+      "n": 3,
+      "settled": 3,
+      "excluded": 0,
+      "avg_clv_pct": 0.15,
+      "se_pct": 3.49,
+      "beat_close_pct": 66.7,
+      "closing_n": 3,
+      "later_scan_n": 0
+    },
+    "all_time_clv_summary": {
+      "n": 38,
+      "settled": 46,
+      "excluded": 8,
+      "avg_clv_pct": 1.1,
+      "se_pct": 0.63,
+      "beat_close_pct": 71.1,
+      "closing_n": 36,
+      "later_scan_n": 2
+    }
   }
 }

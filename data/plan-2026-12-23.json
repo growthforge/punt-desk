@@ -63,7 +63,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       },
       "learning": {
         "bets": 0,
@@ -76,7 +78,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       },
       "daily": {
         "bets": 0,
@@ -89,7 +93,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       }
     },
     "all_time_tiers": {
@@ -103,8 +109,10 @@
         "staked": 7.7,
         "pnl": 1.86,
         "roi_pct": 24.2,
-        "avg_clv_pct": 5.38,
-        "clv_n": 4
+        "avg_clv_pct": 5.78,
+        "clv_n": 2,
+        "clv_excluded": 2,
+        "clv_se_pct": 0.28
       },
       "learning": {
         "bets": 42,
@@ -116,8 +124,10 @@
         "staked": 82.0,
         "pnl": -10.16,
         "roi_pct": -12.4,
-        "avg_clv_pct": 1.5,
-        "clv_n": 42
+        "avg_clv_pct": 0.84,
+        "clv_n": 36,
+        "clv_excluded": 6,
+        "clv_se_pct": 0.64
       },
       "daily": {
         "bets": 2,
@@ -129,8 +139,10 @@
         "staked": 6.0,
         "pnl": -2.4,
         "roi_pct": -40.0,
-        "avg_clv_pct": -0.57,
-        "clv_n": 2
+        "avg_clv_pct": -2.15,
+        "clv_n": 2,
+        "clv_excluded": 0,
+        "clv_se_pct": 0.21
       },
       "back_to_lay": {
         "bets": 48,
@@ -176,6 +188,26 @@
       }
     },
     "pending": [],
-    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)",
+    "clv_summary": {
+      "n": 0,
+      "settled": 0,
+      "excluded": 0,
+      "avg_clv_pct": null,
+      "se_pct": null,
+      "beat_close_pct": null,
+      "closing_n": 0,
+      "later_scan_n": 0
+    },
+    "all_time_clv_summary": {
+      "n": 40,
+      "settled": 48,
+      "excluded": 8,
+      "avg_clv_pct": 0.93,
+      "se_pct": 0.61,
+      "beat_close_pct": 67.5,
+      "closing_n": 38,
+      "later_scan_n": 2
+    }
   }
 }

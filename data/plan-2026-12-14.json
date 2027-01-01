@@ -302,7 +302,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       },
       "learning": {
         "bets": 0,
@@ -314,7 +316,9 @@
         "pnl": 0,
         "roi_pct": 0.0,
         "avg_clv_pct": null,
-        "clv_n": 0
+        "clv_n": 0,
+        "clv_excluded": 0,
+        "clv_se_pct": null
       }
     },
     "all_time_tiers": {
@@ -327,8 +331,10 @@
         "staked": 4.7,
         "pnl": 4.86,
         "roi_pct": 103.4,
-        "avg_clv_pct": 4.97,
-        "clv_n": 3
+        "avg_clv_pct": 5.78,
+        "clv_n": 2,
+        "clv_excluded": 1,
+        "clv_se_pct": 0.28
       },
       "learning": {
         "bets": 21,
@@ -339,8 +345,10 @@
         "staked": 23.5,
         "pnl": -5.52,
         "roi_pct": -23.5,
-        "avg_clv_pct": 1.5,
-        "clv_n": 21
+        "avg_clv_pct": 0.19,
+        "clv_n": 17,
+        "clv_excluded": 4,
+        "clv_se_pct": 0.78
       },
       "back_to_lay": {
         "bets": 24,
@@ -354,6 +362,26 @@
       }
     },
     "pending": [],
-    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)",
+    "clv_summary": {
+      "n": 0,
+      "settled": 0,
+      "excluded": 0,
+      "avg_clv_pct": null,
+      "se_pct": null,
+      "beat_close_pct": null,
+      "closing_n": 0,
+      "later_scan_n": 0
+    },
+    "all_time_clv_summary": {
+      "n": 19,
+      "settled": 24,
+      "excluded": 5,
+      "avg_clv_pct": 0.77,
+      "se_pct": 0.81,
+      "beat_close_pct": 68.4,
+      "closing_n": 18,
+      "later_scan_n": 1
+    }
   }
 }
