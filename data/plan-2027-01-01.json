@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
   "day": "Friday",
-  "status": "open",
-  "headline": "1 core + 2 learning paper bets",
-  "summary": "1 core + 2 learning paper bets logged. Closest: Swansea City v Charlton Athletic · Charlton Athletic (away) @ 5.5 (skybet) · fair 5.221 · EV +5.34% (core bar 5.0%). 2 scan(s) today, latest 2027-01-01 13:51 London, 20 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "status": "settled",
+  "headline": "3 paper bets (1 core, 2 learning), day P&L £-9.00, wallet £291.00",
+  "summary": "1 core + 2 learning paper bets logged. Closest: Leeds United v Everton · Leeds United (home) @ 1.85 (livescorebet) · fair 1.903 · EV -2.79% (core bar 3.0%). 4 scan(s) today, latest 2027-01-01 18:54 London, 1 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -664,7 +664,7 @@
     "Rules from 16 Dec: core ¼ Kelly £3–£10; learning flat £3 from +0.5% EV; daily floor £3 at the last-chance scan; caps 10 bets / £30 a day / £15 per event.",
     "Confirm E/W terms on the bookie race page; they change during the day."
   ],
-  "updated_london": "2027-01-01 13:51",
+  "updated_london": "2027-01-01 22:39",
   "value_picks": [
     {
       "event": "Swansea City v Charlton Athletic",
@@ -704,15 +704,24 @@
       "stake": 3.0,
       "fetched_london": "2027-01-01 11:53",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -3.0,
+      "closing_fair": 2.243,
+      "clv": 0.0254,
+      "result_source": "ESPN eng.2",
+      "score": "2-0",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2027-01-01 22:39",
+      "closing_scan_london": "2027-01-01 11:53",
+      "hedge_pnl": 0.0459,
+      "hedge_lay_odds": 2.24,
+      "hedge_lay_stake": 3.108,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2027-01-01 11:53",
+      "hedge_mins_before_ko": 36,
+      "hedge_note": null
     },
     {
       "id": "PB0076",
@@ -735,15 +744,24 @@
       "stake": 3.0,
       "fetched_london": "2027-01-01 13:51",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -3.0,
+      "closing_fair": 5.221,
+      "clv": 0.0534,
+      "result_source": "ESPN eng.2",
+      "score": "3-1",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2027-01-01 22:39",
+      "closing_scan_london": "2027-01-01 13:51",
+      "hedge_pnl": 0.0625,
+      "hedge_lay_odds": 5.3,
+      "hedge_lay_stake": 3.125,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2027-01-01 13:51",
+      "hedge_mins_before_ko": 68,
+      "hedge_note": null
     },
     {
       "id": "PB0077",
@@ -766,15 +784,24 @@
       "stake": 3.0,
       "fetched_london": "2027-01-01 13:51",
       "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
-      "status": "open",
-      "pnl": 0,
-      "closing_fair": null,
-      "clv": null,
-      "result_source": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -3.0,
+      "closing_fair": 3.63,
+      "clv": 0.0055,
+      "result_source": "ESPN eng.3",
+      "score": "0-1",
       "phase": 2,
       "bankroll_B": 300.0,
-      "unit": 3.0
+      "unit": 3.0,
+      "settled_london": "2027-01-01 22:39",
+      "closing_scan_london": "2027-01-01 13:51",
+      "hedge_pnl": -0.0438,
+      "hedge_lay_odds": 3.65,
+      "hedge_lay_stake": 3.017,
+      "hedge_commission": 0.02,
+      "hedge_lay_scan_london": "2027-01-01 13:51",
+      "hedge_mins_before_ko": 68,
+      "hedge_note": null
     }
   ],
   "scans": [
@@ -805,6 +832,34 @@
       "learning_candidates": 1,
       "best_ev_pct": 5.34,
       "daily_floor": "has-bet"
+    },
+    {
+      "scan_london": "2027-01-01 17:00",
+      "window_london": [
+        "Fri 01 Jan 17:08",
+        "Fri 01 Jan 21:58"
+      ],
+      "credits_spent": 2,
+      "event_markets": 2,
+      "with_betfair_ref": 2,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -1.48,
+      "daily_floor": "has-bet"
+    },
+    {
+      "scan_london": "2027-01-01 18:54",
+      "window_london": [
+        "Fri 01 Jan 19:04",
+        "Fri 01 Jan 23:54"
+      ],
+      "credits_spent": 1,
+      "event_markets": 1,
+      "with_betfair_ref": 1,
+      "core_candidates": 0,
+      "learning_candidates": 0,
+      "best_ev_pct": -2.79,
+      "daily_floor": "has-bet"
     }
   ],
   "tier_counts": {
@@ -823,100 +878,147 @@
   },
   "closest_candidates": [
     {
-      "event": "Swansea City v Charlton Athletic",
+      "event": "Leeds United v Everton",
       "market": "1X2",
-      "league": "soccer_efl_champ",
-      "kickoff_london": "2027-01-01 15:00",
-      "selection": "Charlton Athletic (away)",
-      "book": "skybet",
-      "odds": 5.5,
-      "fair": 5.221,
-      "best_ev_pct": 5.34,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Reading v Milton Keynes Dons",
-      "market": "1X2",
-      "league": "soccer_england_league1",
-      "kickoff_london": "2027-01-01 15:00",
-      "selection": "Draw",
+      "league": "soccer_epl",
+      "kickoff_london": "2027-01-01 20:00",
+      "selection": "Leeds United (home)",
       "book": "livescorebet",
-      "odds": 3.65,
-      "fair": 3.63,
-      "best_ev_pct": 0.56,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "West Bromwich Albion v Stoke City",
-      "market": "1X2",
-      "league": "soccer_efl_champ",
-      "kickoff_london": "2027-01-01 15:00",
-      "selection": "West Bromwich Albion (home)",
-      "book": "grosvenor",
-      "odds": 2.2,
-      "fair": 2.189,
-      "best_ev_pct": 0.5,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Southampton v Cardiff City",
-      "market": "1X2",
-      "league": "soccer_efl_champ",
-      "kickoff_london": "2027-01-01 15:00",
-      "selection": "Southampton (home)",
-      "book": "leovegas",
-      "odds": 1.95,
-      "fair": 1.944,
-      "best_ev_pct": 0.33,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Wimbledon v Peterborough United",
-      "market": "1X2",
-      "league": "soccer_england_league1",
-      "kickoff_london": "2027-01-01 15:00",
-      "selection": "Draw",
-      "book": "skybet",
-      "odds": 3.75,
-      "fair": 3.761,
-      "best_ev_pct": -0.3,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Sheffield Wednesday v Huddersfield Town",
-      "market": "1X2",
-      "league": "soccer_england_league1",
-      "kickoff_london": "2027-01-01 15:00",
-      "selection": "Sheffield Wednesday (home)",
-      "book": "livescorebet",
-      "odds": 3.15,
-      "fair": 3.164,
-      "best_ev_pct": -0.43,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Leyton Orient v Oxford United",
-      "market": "1X2",
-      "league": "soccer_england_league1",
-      "kickoff_london": "2027-01-01 15:00",
-      "selection": "Draw",
-      "book": "skybet",
-      "odds": 3.7,
-      "fair": 3.721,
-      "best_ev_pct": -0.56,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Burnley v Sheffield United",
-      "market": "1X2",
-      "league": "soccer_efl_champ",
-      "kickoff_london": "2027-01-01 17:30",
-      "selection": "Draw",
-      "book": "leovegas",
-      "odds": 3.45,
-      "fair": 3.471,
-      "best_ev_pct": -0.61,
-      "core_bar_pct": 5.0
+      "odds": 1.85,
+      "fair": 1.903,
+      "best_ev_pct": -2.79,
+      "core_bar_pct": 3.0
     }
-  ]
+  ],
+  "settlement": {
+    "settled_london": "2027-01-01 22:39",
+    "day_pnl": -9.0,
+    "wallet_balance": 291.0,
+    "tiers": {
+      "core": {
+        "bets": 1,
+        "settled": 1,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 1,
+        "staked": 3.0,
+        "pnl": -3.0,
+        "roi_pct": -100.0,
+        "avg_clv_pct": 5.34,
+        "clv_n": 1
+      },
+      "learning": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 2,
+        "staked": 6.0,
+        "pnl": -6.0,
+        "roi_pct": -100.0,
+        "avg_clv_pct": 1.54,
+        "clv_n": 2
+      },
+      "daily": {
+        "bets": 0,
+        "settled": 0,
+        "open": 0,
+        "void": 0,
+        "won": 0,
+        "lost": 0,
+        "staked": 0,
+        "pnl": 0,
+        "roi_pct": 0.0,
+        "avg_clv_pct": null,
+        "clv_n": 0
+      }
+    },
+    "all_time_tiers": {
+      "core": {
+        "bets": 7,
+        "settled": 7,
+        "open": 0,
+        "void": 0,
+        "won": 2,
+        "lost": 5,
+        "staked": 16.7,
+        "pnl": -7.14,
+        "roi_pct": -42.8,
+        "avg_clv_pct": 6.26,
+        "clv_n": 7
+      },
+      "learning": {
+        "bets": 67,
+        "settled": 67,
+        "open": 0,
+        "void": 1,
+        "won": 23,
+        "lost": 44,
+        "staked": 157.0,
+        "pnl": -30.68,
+        "roi_pct": -19.5,
+        "avg_clv_pct": 1.11,
+        "clv_n": 67
+      },
+      "daily": {
+        "bets": 2,
+        "settled": 2,
+        "open": 0,
+        "void": 0,
+        "won": 1,
+        "lost": 1,
+        "staked": 6.0,
+        "pnl": -2.4,
+        "roi_pct": -40.0,
+        "avg_clv_pct": -0.57,
+        "clv_n": 2
+      },
+      "back_to_lay": {
+        "bets": 76,
+        "settled": 76,
+        "missing_lay": 0,
+        "total_hedged_pnl": -1.4171,
+        "avg_hedged_pnl": -0.0186,
+        "unhedged_pnl_same_bets": -40.22,
+        "commission_pct": 2.0,
+        "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+      },
+      "back_to_lay_by_tier": {
+        "core": {
+          "bets": 7,
+          "settled": 7,
+          "missing_lay": 0,
+          "total_hedged_pnl": 0.3931,
+          "avg_hedged_pnl": 0.0562,
+          "unhedged_pnl_same_bets": -7.14,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "learning": {
+          "bets": 67,
+          "settled": 67,
+          "missing_lay": 0,
+          "total_hedged_pnl": -1.6922,
+          "avg_hedged_pnl": -0.0253,
+          "unhedged_pnl_same_bets": -30.68,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        },
+        "daily": {
+          "bets": 2,
+          "settled": 2,
+          "missing_lay": 0,
+          "total_hedged_pnl": -0.118,
+          "avg_hedged_pnl": -0.059,
+          "unhedged_pnl_same_bets": -2.4,
+          "commission_pct": 2.0,
+          "note": "Paper-only: back bet laid at the last pre-kick-off Betfair lay price we hold (2% commission, equal-profit hedge). No extra stake."
+        }
+      }
+    },
+    "pending": [],
+    "results_sources": "football-data.co.uk season CSVs + ESPN public scoreboard (free)"
+  }
 }

@@ -3,12 +3,12 @@
   "days": [
     {
       "date": "2027-01-01",
-      "status": "open",
-      "headline": "1 core + 2 learning paper bets",
+      "status": "settled",
+      "headline": "3 paper bets (1 core, 2 learning), day P&L £-9.00, wallet £291.00",
       "bets": 3,
-      "pnl": 0,
-      "core_bets": 0,
-      "learning_bets": 0,
+      "pnl": -9.0,
+      "core_bets": 1,
+      "learning_bets": 2,
       "daily_bets": 0
     },
     {
