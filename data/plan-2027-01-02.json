@@ -2,8 +2,8 @@
   "date": "2027-01-02",
   "day": "Saturday",
   "status": "planned",
-  "headline": "0 core + 1 learning paper bets",
-  "summary": "0 core + 1 learning paper bets logged. Closest: Gillingham v Exeter City · Gillingham (home) @ 2.3 (virginbet) · fair 2.271 · EV +1.28% (core bar 5.0%). 1 scan(s) today, latest 2027-01-02 11:54 London, 11 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
+  "headline": "1 core + 1 learning paper bets",
+  "summary": "1 core + 1 learning paper bets logged. Closest: Hearts v Kilmarnock · Draw @ 6.0 (skybet) · fair 5.681 · EV +5.62% (core bar 5.0%). 2 scan(s) today, latest 2027-01-02 14:00 London, 14 event-markets vs de-vigged Betfair Exchange. Model estimates. Practice money only.",
   "matched_betting": [],
   "extra_place": [
     {
@@ -598,8 +598,24 @@
     "Confirm E/W terms on the bookie race page; they change during the day.",
     "Daily floor: likely to have candidates if needed, because 41 fixtures include a 15:00 card and evening kick-offs through 20:30, so the 18:45 scan is the last chance. Prices were not fetched this morning."
   ],
-  "updated_london": "2027-01-02 11:54",
-  "value_picks": [],
+  "updated_london": "2027-01-02 14:00",
+  "value_picks": [
+    {
+      "event": "Hearts v Kilmarnock",
+      "selection": "Draw",
+      "odds": 6.0,
+      "book": "skybet",
+      "fair": 5.681,
+      "p_est": 0.176,
+      "ev": 0.0562,
+      "stake": "£3.00",
+      "tier": "core",
+      "min_odds": 5.97,
+      "recheck_by": "15:00",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "fetched_london": "2027-01-02 14:00"
+    }
+  ],
   "paper_bets": [
     {
       "id": "PB0078",
@@ -631,9 +647,52 @@
       "phase": 2,
       "bankroll_B": 300.0,
       "unit": 3.0
+    },
+    {
+      "id": "PB0079",
+      "date": "2027-01-02",
+      "tier": "core",
+      "event": "Hearts v Kilmarnock",
+      "event_id": "04357cc76f851e944bfa1720de056416",
+      "league": "soccer_spl",
+      "market": "1X2",
+      "selection": "D",
+      "selection_label": "Draw",
+      "kickoff_london": "2027-01-02 15:00",
+      "book": "skybet",
+      "odds": 6.0,
+      "fair": 5.681,
+      "p_est": 0.176,
+      "ev": 0.0562,
+      "ev_pct": 5.62,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2027-01-02 14:00",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "closest_candidates": [
+    {
+      "event": "Hearts v Kilmarnock",
+      "market": "1X2",
+      "league": "soccer_spl",
+      "kickoff_london": "2027-01-02 15:00",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 6.0,
+      "fair": 5.681,
+      "best_ev_pct": 5.62,
+      "core_bar_pct": 5.0
+    },
     {
       "event": "Gillingham v Exeter City",
       "market": "1X2",
@@ -642,80 +701,8 @@
       "selection": "Gillingham (home)",
       "book": "virginbet",
       "odds": 2.3,
-      "fair": 2.271,
-      "best_ev_pct": 1.28,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Arsenal v Ipswich Town",
-      "market": "1X2",
-      "league": "soccer_epl",
-      "kickoff_london": "2027-01-02 15:00",
-      "selection": "Arsenal (home)",
-      "book": "ladbrokes_uk",
-      "odds": 1.17,
-      "fair": 1.168,
-      "best_ev_pct": 0.17,
-      "core_bar_pct": 3.0
-    },
-    {
-      "event": "Brentford v Crystal Palace",
-      "market": "1X2",
-      "league": "soccer_epl",
-      "kickoff_london": "2027-01-02 15:00",
-      "selection": "Draw",
-      "book": "grosvenor",
-      "odds": 4.5,
-      "fair": 4.533,
-      "best_ev_pct": -0.73,
-      "core_bar_pct": 3.0
-    },
-    {
-      "event": "Nottingham Forest v Fulham",
-      "market": "1X2",
-      "league": "soccer_epl",
-      "kickoff_london": "2027-01-02 15:00",
-      "selection": "Draw",
-      "book": "grosvenor",
-      "odds": 3.55,
-      "fair": 3.585,
-      "best_ev_pct": -0.98,
-      "core_bar_pct": 3.0
-    },
-    {
-      "event": "Cambridge United v Mansfield Town",
-      "market": "1X2",
-      "league": "soccer_england_league1",
-      "kickoff_london": "2027-01-02 15:00",
-      "selection": "Draw",
-      "book": "skybet",
-      "odds": 3.4,
-      "fair": 3.438,
-      "best_ev_pct": -1.12,
-      "core_bar_pct": 5.0
-    },
-    {
-      "event": "Sunderland v Hull City",
-      "market": "1X2",
-      "league": "soccer_epl",
-      "kickoff_london": "2027-01-02 15:00",
-      "selection": "Draw",
-      "book": "betfred_uk",
-      "odds": 3.2,
-      "fair": 3.237,
-      "best_ev_pct": -1.13,
-      "core_bar_pct": 3.0
-    },
-    {
-      "event": "Northampton Town v Bristol Rovers",
-      "market": "1X2",
-      "league": "soccer_england_league2",
-      "kickoff_london": "2027-01-02 15:00",
-      "selection": "Draw",
-      "book": "virginbet",
-      "odds": 3.2,
-      "fair": 3.239,
-      "best_ev_pct": -1.2,
+      "fair": 2.273,
+      "best_ev_pct": 1.17,
       "core_bar_pct": 5.0
     },
     {
@@ -724,11 +711,71 @@
       "league": "soccer_epl",
       "kickoff_london": "2027-01-02 15:00",
       "selection": "Liverpool (home)",
-      "book": "williamhill",
+      "book": "coral",
       "odds": 1.25,
-      "fair": 1.271,
-      "best_ev_pct": -1.66,
+      "fair": 1.251,
+      "best_ev_pct": -0.07,
       "core_bar_pct": 3.0
+    },
+    {
+      "event": "Nottingham Forest v Fulham",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2027-01-02 15:00",
+      "selection": "Draw",
+      "book": "unibet_uk",
+      "odds": 3.5,
+      "fair": 3.512,
+      "best_ev_pct": -0.35,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Arsenal v Ipswich Town",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2027-01-02 15:00",
+      "selection": "Arsenal (home)",
+      "book": "ladbrokes_uk",
+      "odds": 1.2,
+      "fair": 1.206,
+      "best_ev_pct": -0.53,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Falkirk F.C. v Hibernian",
+      "market": "1X2",
+      "league": "soccer_spl",
+      "kickoff_london": "2027-01-02 15:00",
+      "selection": "Falkirk F.C. (home)",
+      "book": "livescorebet",
+      "odds": 2.8,
+      "fair": 2.817,
+      "best_ev_pct": -0.62,
+      "core_bar_pct": 5.0
+    },
+    {
+      "event": "Brentford v Crystal Palace",
+      "market": "1X2",
+      "league": "soccer_epl",
+      "kickoff_london": "2027-01-02 15:00",
+      "selection": "Brentford (home)",
+      "book": "unibet_uk",
+      "odds": 1.58,
+      "fair": 1.59,
+      "best_ev_pct": -0.65,
+      "core_bar_pct": 3.0
+    },
+    {
+      "event": "Plymouth Argyle v Luton",
+      "market": "1X2",
+      "league": "soccer_england_league1",
+      "kickoff_london": "2027-01-02 15:00",
+      "selection": "Draw",
+      "book": "skybet",
+      "odds": 4.0,
+      "fair": 4.047,
+      "best_ev_pct": -1.16,
+      "core_bar_pct": 5.0
     }
   ],
   "scans": [
@@ -745,10 +792,24 @@
       "learning_candidates": 1,
       "best_ev_pct": 1.28,
       "daily_floor": "has-bet"
+    },
+    {
+      "scan_london": "2027-01-02 14:00",
+      "window_london": [
+        "Sat 02 Jan 14:09",
+        "Sat 02 Jan 18:59"
+      ],
+      "credits_spent": 4,
+      "event_markets": 14,
+      "with_betfair_ref": 14,
+      "core_candidates": 1,
+      "learning_candidates": 1,
+      "best_ev_pct": 5.62,
+      "daily_floor": "has-bet"
     }
   ],
   "tier_counts": {
-    "core": 0,
+    "core": 1,
     "learning": 1,
     "daily": 0
   }
