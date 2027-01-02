@@ -4,7 +4,7 @@
   "start_date": "2026-11-23",
   "balance": 291.0,
   "note": "Main betting pot: tracked (paper) bets only, the desk never places real bets. £300 monthly budget from 10 Dec 2026; 23 Nov-9 Dec was phase 1 (£100 practice).",
-  "updated_london": "2027-01-01 22:39",
+  "updated_london": "2027-01-02 11:54",
   "bets": [
     {
       "id": "PB0001",
@@ -4134,6 +4134,37 @@
         "clv": 0.0055,
         "missing_fields": []
       }
+    },
+    {
+      "id": "PB0078",
+      "date": "2027-01-02",
+      "tier": "learning",
+      "event": "Gillingham v Exeter City",
+      "event_id": "39c1a250d86349b3724f0c6c111d5219",
+      "league": "soccer_england_league2",
+      "market": "1X2",
+      "selection": "H",
+      "selection_label": "Gillingham (home)",
+      "kickoff_london": "2027-01-02 15:00",
+      "book": "virginbet",
+      "odds": 2.3,
+      "fair": 2.271,
+      "p_est": 0.4403,
+      "ev": 0.0128,
+      "ev_pct": 1.28,
+      "core_bar_pct": 5.0,
+      "stake": 3.0,
+      "fetched_london": "2027-01-02 11:54",
+      "source": "The Odds API (UK books vs de-vigged Betfair Exchange)",
+      "status": "open",
+      "pnl": 0,
+      "closing_fair": null,
+      "clv": null,
+      "result_source": null,
+      "score": null,
+      "phase": 2,
+      "bankroll_B": 300.0,
+      "unit": 3.0
     }
   ],
   "days": [
@@ -4804,12 +4835,12 @@
     "note": "Earmarked 10% of B inside the £300 budget (not extra money). Tracked separately from the main balance. No bets yet."
   },
   "stop_status": {
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "B": 300.0,
     "unit": 3.0,
     "blocked": false,
     "reasons": [],
-    "day_pnl": -9.0,
+    "day_pnl": 0,
     "day_limit": -20.0,
     "week_pnl": -17.76,
     "week_limit": -45.0,
